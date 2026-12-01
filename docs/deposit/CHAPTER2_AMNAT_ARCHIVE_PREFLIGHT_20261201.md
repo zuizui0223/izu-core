@@ -1,6 +1,6 @@
 # AmNat author-side archive intake — 2026-12-01
 
-**Status: PARTIAL SOURCE INTAKE ONLY — NOT READY TO SUBMIT OR UPLOAD.** This author-side checkpoint is pinned to main `0a020ed606b4a5448e30e5ea548cd76b6c7f79c5`. PRs #658–660 are merged, with CI and scientific-gate success. The AmNat-first / JEB sequential fallback remains unchanged. No biological analysis, regeneration of an original source archive, external upload, DOI publication, or author approval was performed in this checkpoint.
+**Status: PARTIAL SOURCE INTAKE ONLY — NOT READY TO SUBMIT OR UPLOAD.** Q1 originals were recovered after this initial intake; see the recovery follow-up below and its [byte-verification receipt](chapter2_amnat_q1_original_recovery_20261201.json). Earlier missing-original statements and the 124-asset inventory are dated historical snapshots. This author-side checkpoint is pinned to main `0a020ed606b4a5448e30e5ea548cd76b6c7f79c5`. PRs #658–660 are merged, with CI and scientific-gate success. The AmNat-first / JEB sequential fallback remains unchanged. No biological analysis, regeneration of an original source archive, external upload, DOI publication, or author approval was performed in this checkpoint.
 
 ## Review surface
 
