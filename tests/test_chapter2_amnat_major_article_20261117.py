@@ -130,6 +130,31 @@ def test_fresh_founder_estimands_and_archive_boundary():
     assert audit["submission_ready"] is False
     assert "fixed-A far-minus-near investment contrast was negative for all eight founder means" in article
     assert "62–64 of 64 crossed cells negative" in article
-    assert "original trajectories are not presently available for renewed verification" in article
+    # The preceding audit is a historical aggregate-only snapshot, not the current archive state.
+    recovery = json.loads((DOCS / "deposit/chapter2_amnat_q1_original_recovery_20261201.json").read_text())
+    assert recovery["original_raw_recovered"] is True
+    original = recovery["original_archive"]
+    assert original["bytes"] == 47405526
+    assert original["sha256"] == "5ef0cdd2355c175ce05c981039f5ba406e27a18679dc71c0d6f41662186d3301"
+    assert original["all_32_original_shard_sha256_and_size_match"] is True
+    assert recovery["private_preservation"]["retrieved_copy_sha256"] == original["sha256"]
+    readback = recovery["readback"]
+    assert readback["cases_reverified"] == 1088
+    assert readback["original_shards"] == 32
+    assert readback["exact_null_pairs_reverified"] == 32
+    assert readback["main_initial_genomes_checked"] == 1024
+    assert readback["independent_founder_genomes"] == 8
+    assert len(readback["sha256_original_shard_zip_files"]) == 32
+    assert len(set(x["sha256"] for x in readback["sha256_original_shard_zip_files"])) == 32
+    for setting, row in readback["fixed_far_change_from_actual_founder"].items():
+        assert row["n"] == 64
+        assert row["negative"] == old[setting]["negative_far_change_cases"]
+        assert abs(row["mean"] - old[setting]["fixed_far_change_from_actual_founder_mean"]) < 1e-12
+    assert readback["registered_verdict"] == audit["registered_verdict"]
+    assert recovery["new_biological_simulation"] is False
+    assert recovery["external_deposit"] is False
+    assert recovery["submission_ready"] is False
+    assert "rechecking all original trajectories after archive recovery reproduced these estimates" in article
+    assert "original trajectories are not presently available for renewed verification" not in article
     assert "fixed-A investment change from the actual founder was negative for all eight founder-averaged outcomes" not in article
     assert "regenerate and screen the new PDF before submission" in route

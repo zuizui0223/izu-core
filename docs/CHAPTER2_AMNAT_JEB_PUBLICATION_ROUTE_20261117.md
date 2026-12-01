@@ -2,7 +2,7 @@
 
 **Author-side publication route, 2026-11-17.** One biological manuscript, not simultaneous submissions, an archival upload, author approval or a journal decision.
 
-> **2026-12-01 source correction and archive boundary:** [Q1 aggregate readback](deposit/CHAPTER2_AMNAT_Q1_AGGREGATE_READBACK_20261201.md) reproduces the registered 3/4 setting result, not the absent original trajectories. The active source separates R1 far-minus-near founder counts from actual-founder-relative changes. The existing `submission/amnat/Manuscript.pdf` predates this wording correction; regenerate and screen the new PDF before submission. Anonymous original-data/code access remains unverified.
+> **2026-12-01 source correction and archive recovery:** [Original Q1 recovery receipt](deposit/chapter2_amnat_q1_original_recovery_20261201.json) verifies all 32 original shards and 1,088 raw paths, including the retrospective R1 actual-founder-relative changes. The [earlier aggregate-only readback](deposit/CHAPTER2_AMNAT_Q1_AGGREGATE_READBACK_20261201.md) is a dated partial-scope checkpoint. The registered 3/4 setting / overall inconclusive verdict is unchanged. The existing `submission/amnat/Manuscript.pdf` predates this wording correction; regenerate and screen the new PDF before submission. Anonymous original-data/code access remains unverified.
 
 ## Primary paper and evidence
 

@@ -1,6 +1,6 @@
 # AmNat author-side archive intake — 2026-12-01
 
-**Status: PARTIAL SOURCE INTAKE ONLY — NOT READY TO SUBMIT OR UPLOAD.** This author-side checkpoint is pinned to main `0a020ed606b4a5448e30e5ea548cd76b6c7f79c5`. PRs #658–660 are merged, with CI and scientific-gate success. The AmNat-first / JEB sequential fallback remains unchanged. No biological analysis, regeneration of an original source archive, external upload, DOI publication, or author approval was performed in this checkpoint.
+**Status: PARTIAL SOURCE INTAKE ONLY — NOT READY TO SUBMIT OR UPLOAD.** Q1 originals were recovered after this initial intake; see the recovery follow-up below and its [byte-verification receipt](chapter2_amnat_q1_original_recovery_20261201.json). Earlier missing-original statements and the 124-asset inventory are dated historical snapshots. This author-side checkpoint is pinned to main `0a020ed606b4a5448e30e5ea548cd76b6c7f79c5`. PRs #658–660 are merged, with CI and scientific-gate success. The AmNat-first / JEB sequential fallback remains unchanged. No biological analysis, regeneration of an original source archive, external upload, DOI publication, or author approval was performed in this checkpoint.
 
 ## Review surface
 
@@ -47,3 +47,10 @@ See [the aggregate recheck](CHAPTER2_AMNAT_Q1_AGGREGATE_READBACK_20261201.md) an
 ## Remaining release gate
 
 Obtain approval of creator order and identifiers, data/code licences and host access/disclosure; complete source-scope reconciliation and fresh byte checks; assemble a comprehensive anonymous reviewer dataset/code package with a clear README; check anonymous access and external readback; visually check the final PDFs and citations and obtain all-author signoff. Only then prepare initial AmNat submission. Public DOI remains a later verified publication requirement. JEB remains the sequential fallback. The existing Issues #436 and #621 remain open; R2 prospective expansion stays HOLD.
+
+
+## Later 2026-12-01 recovery — original Q1 archive restored
+
+The original October 16 author backup was located and re-uploaded, **47,405,526 bytes**, SHA-256 `5ef0cdd2355c175ce05c981039f5ba406e27a18679dc71c0d6f41662186d3301`, matching the historical recorded hash exactly. Outer and all inner ZIP CRC/checksum checks passed. All 32 original shard ZIP digests and byte sizes match the historical independent inventory. The original 1,088-case readback (1,024 mutation-active, 64 technical nulls, 32 exact pairs) was repeated from the original bytes and reproduced the historical verification JSON exactly; all 1,024 initial full diploid genomes match their eight distinct founder identities. The founder-relative R1 changes were independently recomputed from raw trajectories, matching the historical receipt to floating-point roundoff, including 63/64, 64/64, 64/64 and 62/64 negative cells in registered setting order. The registered fresh-founder verdict remains inconclusive (3/4 settings pass). A private author-library copy was saved and retrieved with identical byte length, SHA-256 and CRC.
+
+See the [recovery receipt](chapter2_amnat_q1_original_recovery_20261201.json). This supersedes the unresolved Q1 raw-original status of the earlier **dated** intake and aggregate-only snapshots, which remain historical records. No new simulation was run; no new biological cohort, public deposit, DOI or anonymous reviewer access is claimed. Other source-scope, licence, host, PDF and author signoff gates remain; submission-ready is still false.

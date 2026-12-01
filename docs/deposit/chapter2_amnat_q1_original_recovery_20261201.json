@@ -1,0 +1,283 @@
+{
+  "schema": "q1_original_archive_recovery_20261201",
+  "recovery_date": "2026-12-01",
+  "status": "ORIGINAL_ARCHIVE_RECOVERED_AND_VERIFIED",
+  "original_raw_recovered": true,
+  "original_archive": {
+    "filename": "izu_core_q1_1088_original_raw_backup_20261016.zip",
+    "bytes": 47405526,
+    "sha256": "5ef0cdd2355c175ce05c981039f5ba406e27a18679dc71c0d6f41662186d3301",
+    "original_sha256_record_matched": true,
+    "outer_crc_pass": true,
+    "internal_manifest_checksums_pass": true,
+    "all_32_original_shard_sha256_and_size_match": true,
+    "original_readout_artifact_sha256": "c5221caf1295f388a113fe18c059d44dccf139e3ce8782f7a54b96ff38294f0f"
+  },
+  "source": "Author re-upload of the byte-identical October 16 backup; not an Actions regeneration.",
+  "private_preservation": {
+    "author_library_copy_saved": true,
+    "retrieved_copy_bytes": 47405526,
+    "retrieved_copy_sha256": "5ef0cdd2355c175ce05c981039f5ba406e27a18679dc71c0d6f41662186d3301",
+    "retrieved_copy_outer_crc_pass": true
+  },
+  "readback": {
+    "status": "INDEPENDENT_RAW_SHARD_AND_READOUT_RECHECK_PASSED",
+    "run_id": 38853989138,
+    "original_run_sha": "0e5424f8ce47401a1a5049613a39021392d4a2bb",
+    "design_sha256": "270802afdf5c0114bc01e4e2879e095cef102c4c4b99c93bf3828bca62498325",
+    "registered_readout_sha256": "142ba43d1b510a6b9201ad687e0db901e46628ea8d46dd38dd8499b5cdd43c6a",
+    "cases_reverified": 1088,
+    "mutation_active": 1024,
+    "null": 64,
+    "exact_null_pairs_reverified": 32,
+    "original_shards": 32,
+    "source_manifest_sha256": "e84c11ed68b5c267f5ea530371b056efd60bd148f85d8e2eaa9481a7e06414e0",
+    "per_setting": [
+      {
+        "setting": "delayed_control",
+        "D": 0.09612172296330863,
+        "interval95": [
+          0.02201964857215239,
+          0.16860743202546297
+        ],
+        "positive_founders": 8,
+        "supported": true
+      },
+      {
+        "setting": "prior_selfing",
+        "D": 0.1924651667465477,
+        "interval95": [
+          0.11075597420349503,
+          0.27558889974580625
+        ],
+        "positive_founders": 8,
+        "supported": true
+      },
+      {
+        "setting": "pollen_discount",
+        "D": 0.16301179218475836,
+        "interval95": [
+          0.047328698844637536,
+          0.27369049484768204
+        ],
+        "positive_founders": 7,
+        "supported": true
+      },
+      {
+        "setting": "assurance_cost",
+        "D": 0.04427079114203726,
+        "interval95": [
+          -0.04406478047975595,
+          0.13083733087450233
+        ],
+        "positive_founders": 6,
+        "supported": false
+      }
+    ],
+    "sha256_original_shard_zip_files": [
+      {
+        "file": "q1-new-founder-shard-0.zip",
+        "sha256": "f49246e2ed8ddeda8aea12df5054e14b91186b5175a78efdc9a0a4754129885f",
+        "bytes": 1245605
+      },
+      {
+        "file": "q1-new-founder-shard-1.zip",
+        "sha256": "04c7c1511d4fd8cdedc33307dfe30a85dc824384929444d9660f0a842d4f8d61",
+        "bytes": 1740551
+      },
+      {
+        "file": "q1-new-founder-shard-2.zip",
+        "sha256": "a9a552a366367bdff7dba46b3788ccdaaac318998c01e907c34989557ac12559",
+        "bytes": 1220369
+      },
+      {
+        "file": "q1-new-founder-shard-3.zip",
+        "sha256": "adb3f9ddd533f299ca50ee7335a67991ba9a2f8fc3122984fce31c822d5e82a3",
+        "bytes": 1709884
+      },
+      {
+        "file": "q1-new-founder-shard-4.zip",
+        "sha256": "f684883e8dd9592f97eeb1b34b40390c1578c951d6c566cd1b9cb621f29cc42d",
+        "bytes": 1241551
+      },
+      {
+        "file": "q1-new-founder-shard-5.zip",
+        "sha256": "bdd49764df8a9aab53f0c0acb57eb7f07978e843b3bfee1b2f28e9e8aba47bf6",
+        "bytes": 1736385
+      },
+      {
+        "file": "q1-new-founder-shard-6.zip",
+        "sha256": "1ce676b54c5d7748b7908e5137c3f136403cf2a782e2d576355bdd2f51353fd5",
+        "bytes": 1223491
+      },
+      {
+        "file": "q1-new-founder-shard-7.zip",
+        "sha256": "abb1c9cdd5c700299f3e22f27248f2f0d38f9777908713ac74a3dfb985db7c8f",
+        "bytes": 1718139
+      },
+      {
+        "file": "q1-new-founder-shard-8.zip",
+        "sha256": "fb3b0b6d03fb1cfd42a9e5213d72cc655a8420a08cd9375f864c541bc616a4bb",
+        "bytes": 1243483
+      },
+      {
+        "file": "q1-new-founder-shard-9.zip",
+        "sha256": "f3a3bfd581c9a6a0342904ae3ae604b23476fcaf5d86992e39519a3da1111de4",
+        "bytes": 1738272
+      },
+      {
+        "file": "q1-new-founder-shard-10.zip",
+        "sha256": "89484132647d5d04f64c444386c60e88ea70fdd6cdcc796cd27048414afb85ef",
+        "bytes": 1228147
+      },
+      {
+        "file": "q1-new-founder-shard-11.zip",
+        "sha256": "c7b481ec9ca85d6581ecf9a7abe9f6c482ca87fd51e542a57d1d5dc70faae237",
+        "bytes": 1714669
+      },
+      {
+        "file": "q1-new-founder-shard-12.zip",
+        "sha256": "0090a24dc49a6e0205a56841583635309e9ec7d0aa2766422e30d14009c033d6",
+        "bytes": 1240403
+      },
+      {
+        "file": "q1-new-founder-shard-13.zip",
+        "sha256": "86a2f9567319deaf0674a5f5e81c7cf8643849793af4869607392f06f78a6a26",
+        "bytes": 1738369
+      },
+      {
+        "file": "q1-new-founder-shard-14.zip",
+        "sha256": "2cd30598e7fff5c1e7ac3a15d46ad51a0173ce4a9277a0dd2a1d5f7d5ace306e",
+        "bytes": 1225958
+      },
+      {
+        "file": "q1-new-founder-shard-15.zip",
+        "sha256": "e690606d308894d19f6940d1d95d4af72281a0711c4cf3df9fd81931949a266d",
+        "bytes": 1721605
+      },
+      {
+        "file": "q1-new-founder-shard-16.zip",
+        "sha256": "a342532b847b3cb8e6e2826f6bb5d955cbf47d5e6ea139be6c491b62b6b5a059",
+        "bytes": 1242302
+      },
+      {
+        "file": "q1-new-founder-shard-17.zip",
+        "sha256": "e1081dc9d312435cfffde23cf9d7e4442dbbab918ff48fd38e2b9eafc8f1e4e1",
+        "bytes": 1736614
+      },
+      {
+        "file": "q1-new-founder-shard-18.zip",
+        "sha256": "68f15518a4db09fd3373bd02fc6cc28fbfb539aa9444e75933baaecc47c2bf1b",
+        "bytes": 1220174
+      },
+      {
+        "file": "q1-new-founder-shard-19.zip",
+        "sha256": "a7633dade153af9525aa9924623a3d555788aaf13de5539922d00327640a9252",
+        "bytes": 1714376
+      },
+      {
+        "file": "q1-new-founder-shard-20.zip",
+        "sha256": "6a06ca966030ffadf11a2fd02e8b7e25125cf17bc39490a907d7e1b34b719e07",
+        "bytes": 1239648
+      },
+      {
+        "file": "q1-new-founder-shard-21.zip",
+        "sha256": "e5e920a642d2130be8a0b1e104c7081a2de6da045b90fd9c872c3913a0eb4b2a",
+        "bytes": 1737682
+      },
+      {
+        "file": "q1-new-founder-shard-22.zip",
+        "sha256": "6273ad233bba1b3cbf18905cd1e48a2dc6cbca37bcbb8eb1087653f92681ae68",
+        "bytes": 1225025
+      },
+      {
+        "file": "q1-new-founder-shard-23.zip",
+        "sha256": "4f8f865b743b9ec44a28e772e670de0936a52db46b412eff7ace7fc0d78615ca",
+        "bytes": 1719046
+      },
+      {
+        "file": "q1-new-founder-shard-24.zip",
+        "sha256": "007222e4306e6b4dca6c7265dd250156692a953daaa7bfc09bd8d12664f89dc8",
+        "bytes": 1246790
+      },
+      {
+        "file": "q1-new-founder-shard-25.zip",
+        "sha256": "50e48adbd23cb0778a2c1951680a1f15e7c58eaa72979abaf26aa0b1b2e7a565",
+        "bytes": 1739869
+      },
+      {
+        "file": "q1-new-founder-shard-26.zip",
+        "sha256": "97db78d5e4e352c5b1ded2fb4e355925d28fffe83a237e739ee9fb3d668c385c",
+        "bytes": 1232803
+      },
+      {
+        "file": "q1-new-founder-shard-27.zip",
+        "sha256": "c6be812877e034e39051adcdf76f87ae4aaf9886cb78a020b2edc4d1c67dbb70",
+        "bytes": 1717947
+      },
+      {
+        "file": "q1-new-founder-shard-28.zip",
+        "sha256": "a97b76ab7b12e35e1555b8bad3fe359291c6290c025cbae5b972e8fcb0f2d783",
+        "bytes": 1241536
+      },
+      {
+        "file": "q1-new-founder-shard-29.zip",
+        "sha256": "aaf373e4239e2ca689679b2a0ad16acab8cacd284ad385bb0ddb31a8352b761d",
+        "bytes": 1735778
+      },
+      {
+        "file": "q1-new-founder-shard-30.zip",
+        "sha256": "0c9c5af7bfb9d97fb2770724bcfb2339d45d67225bd0131e4edf9f02932e6df4",
+        "bytes": 1223157
+      },
+      {
+        "file": "q1-new-founder-shard-31.zip",
+        "sha256": "d198b9f71b81fae5445133fa3260c41f909f74dd3336632757bff737e05d93da",
+        "bytes": 1714253
+      }
+    ],
+    "scientific_scope": "Original source-matching readback, not second independent genetic evolution simulation.",
+    "historical_independent_report_exact_match": true,
+    "main_initial_genomes_checked": 1024,
+    "independent_founder_genomes": 8,
+    "founder_genome_sha256": {
+      "560201": "e7021e63b4f6d4d110f746f9dcbf52ac1c9dcca9ddd706be00e6c3e3ab8e808a",
+      "560202": "7b13488b55df2845de4ebba950e5dc83d5d71963c1afeb55874de8ae902f890d",
+      "560203": "471bc8c75e38d73b4ed56fbee33480c5496c86cb9507e5ef3381e0197939b2b1",
+      "560204": "e01953a24430e9b949908d215b989695fc3a7cd82b38677d3c0c3cc91b753ca2",
+      "560205": "635c4079a4b22f03344b8f214d486b980bc40d2e51a06e16afb695011217951b",
+      "560206": "d1a17ddf726321a5772cb03218583c21a75848b0c281c2b59202376c41c4617e",
+      "560207": "63ddfab5464f29682ef62b29bfa3209f836e93580ea4d404ce3ccb20ffa2d34c",
+      "560208": "0693b74f768c196879e1067db32038441fa5fc55eb085d0a6a6b3bd28fba4041"
+    },
+    "fixed_far_change_from_actual_founder": {
+      "delayed_control": {
+        "mean": -0.21747828953491283,
+        "negative": 63,
+        "n": 64
+      },
+      "prior_selfing": {
+        "mean": -0.2778023732791604,
+        "negative": 64,
+        "n": 64
+      },
+      "pollen_discount": {
+        "mean": -0.2868655296600111,
+        "negative": 64,
+        "n": 64
+      },
+      "assurance_cost": {
+        "mean": -0.21904719753411,
+        "negative": 62,
+        "n": 64
+      }
+    },
+    "registered_verdict": "fresh_founder_4setting_inconclusive"
+  },
+  "new_biological_simulation": false,
+  "replay_dispatched": false,
+  "external_deposit": false,
+  "anonymous_reviewer_access_verified": false,
+  "submission_ready": false,
+  "scope": "Supersedes the missing-Q1-originals status in the earlier dated December 1 snapshots; preserves original scientific verdicts. No public deposit or submission authorization."
+}
