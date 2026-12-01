@@ -1,0 +1,105 @@
+{
+  "schema": "amnat_q1_aggregate_readback_v1",
+  "date": "2026-12-01",
+  "source_commit": "9892cf9222bcc1e01c52cf11563ebbf886abe2b4",
+  "original_run": 38853989138,
+  "archive_artifact_id": 12026417015,
+  "archive_bytes": 6237,
+  "archive_sha256": "c5221caf1295f388a113fe18c059d44dccf139e3ce8782f7a54b96ff38294f0f",
+  "original_design_git_blob": "3e1719c10ecf03ac79482e713d85c0b5a8eae9be",
+  "original_design_commit": "0e5424f8ce47401a1a5049613a39021392d4a2bb",
+  "embedded_design_sha256": "270802afdf5c0114bc01e4e2879e095cef102c4c4b99c93bf3828bca62498325",
+  "bootstrap": {
+    "seed": 5606162026,
+    "draws": 9999,
+    "source_axes": [
+      8,
+      8
+    ],
+    "numpy_version": "2.3.5",
+    "absolute_tolerance": 1e-12
+  },
+  "readback_scope": "D matrices, crossed percentile intervals, row/column means, positive-founder counts, two scalar D identities and recorded setting decisions; recorded occupancy and null flags are not independently re-admitted",
+  "rows": [
+    {
+      "setting": "delayed_control",
+      "D_mean": 0.09612172296330863,
+      "interval95": [
+        0.02201964857215239,
+        0.16860743202546297
+      ],
+      "positive_founders": 8,
+      "setting_pass": true,
+      "maximum_abs_difference": 1.3877787807814457e-17,
+      "negative_fixed_far_minus_near_founder_means": 8,
+      "reported_fixed_far_change_from_actual_founder_mean": -0.21747828953491283,
+      "reported_negative_far_change_cells": 63
+    },
+    {
+      "setting": "prior_selfing",
+      "D_mean": 0.1924651667465477,
+      "interval95": [
+        0.11075597420349503,
+        0.27558889974580625
+      ],
+      "positive_founders": 8,
+      "setting_pass": true,
+      "maximum_abs_difference": 2.7755575615628914e-17,
+      "negative_fixed_far_minus_near_founder_means": 8,
+      "reported_fixed_far_change_from_actual_founder_mean": -0.27780237327916046,
+      "reported_negative_far_change_cells": 64
+    },
+    {
+      "setting": "pollen_discount",
+      "D_mean": 0.16301179218475836,
+      "interval95": [
+        0.047328698844637536,
+        0.27369049484768204
+      ],
+      "positive_founders": 7,
+      "setting_pass": true,
+      "maximum_abs_difference": 0,
+      "negative_fixed_far_minus_near_founder_means": 8,
+      "reported_fixed_far_change_from_actual_founder_mean": -0.2868655296600111,
+      "reported_negative_far_change_cells": 64
+    },
+    {
+      "setting": "assurance_cost",
+      "D_mean": 0.04427079114203726,
+      "interval95": [
+        -0.04406478047975595,
+        0.13083733087450233
+      ],
+      "positive_founders": 6,
+      "setting_pass": false,
+      "maximum_abs_difference": 4.163336342344337e-17,
+      "negative_fixed_far_minus_near_founder_means": 8,
+      "reported_fixed_far_change_from_actual_founder_mean": -0.21904719753411,
+      "reported_negative_far_change_cells": 62
+    }
+  ],
+  "registered_verdict": "fresh_founder_4setting_inconclusive",
+  "raw_shards_recovered": 0,
+  "raw_shards_expected": 32,
+  "raw_trajectories_reverified": 0,
+  "recorded_original_cases": 1088,
+  "absolute_founder_relative_R1_recomputed": false,
+  "prior_R1_receipt": "docs/CHAPTER2_TWO_PROPOSITION_EVIDENCE_RECEIPT_20261016.json",
+  "prior_R1_audit_script": "scripts/audit_chapter2_two_propositions_20261016.py",
+  "search_scope": [
+    "GitHub original run and release metadata (prior intake)",
+    "available Project/Library title search",
+    "accessible Google Drive filename search"
+  ],
+  "search_outcome": "No original shard copy located in these searches. Not proof of irreversible loss.",
+  "private_bundle_readback": {
+    "bytes": 99997,
+    "sha256": "02f30bc579be90ac8502d9e488a2024a96764e16a4091f0a18d42e8d6207071f",
+    "identical_sha256_and_size": true,
+    "outer_crc_pass": true
+  },
+  "external_deposit": false,
+  "anonymous_reviewer_access_verified": false,
+  "submission_ready": false,
+  "existing_manuscript_pdf_superseded_for_new_source": true
+}
