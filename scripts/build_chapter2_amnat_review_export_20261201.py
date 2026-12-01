@@ -220,6 +220,9 @@ def make_supplement(text, path):
     heading = ParagraphStyle("heading", parent=style, fontName=FONTS["bold"],
                              fontSize=13, leading=18, spaceBefore=8, keepWithNext=True)
     title = ParagraphStyle("title", parent=heading, fontSize=16, leading=21)
+    # Keeping a heading with a multi-page LongTable can strand the intro on
+    # its own page. Allow the table to split after its repeated header.
+    table_heading = ParagraphStyle("table_heading", parent=heading, keepWithNext=False)
     cell = ParagraphStyle("cell", parent=style, fontSize=9.3, leading=12.4,
                           spaceAfter=0)
     cell_head = ParagraphStyle("cellhead", parent=cell, fontName=FONTS["bold"])
@@ -257,7 +260,8 @@ def make_supplement(text, path):
             expected.extend(plain(value) for value in row)
         else:
             flush()
-            st = title if level == 1 else heading if level else style
+            st = (title if level == 1 else table_heading
+                  if raw.startswith("Supplementary Table S1.") else heading if level else style)
             story.append(Paragraph(markup(raw), st))
             expected.append(plain(raw))
     flush()
@@ -352,6 +356,9 @@ def main():
     expected_supp = make_supplement(sup_text, review / "Supplement.pdf")
     line_count = check_manuscript(review / "Manuscript.pdf", expected_lines)
     supplement_count = check_supplement(review / "Supplement.pdf", expected_supp)
+    first_supp_page = normalized(extract(review / "Supplement.pdf", "-raw").split("\f")[0])
+    if normalized("Private maternal-return pilot, first Results section") not in first_supp_page:
+        raise ValueError("Supplementary cohort table does not begin on its first page")
     if set(focus) != {"R1", "availability"}:
         raise ValueError("Missing focus page markers")
 
@@ -371,7 +378,7 @@ def main():
     pages = sorted({1, *focus.values(), by_name["Manuscript.pdf"]["pages"]})
     for n in pages:
         preview(review / "Manuscript.pdf", qa, n)
-    for n in sorted({1, by_name["Supplement.pdf"]["pages"]}):
+    for n in range(1, by_name["Supplement.pdf"]["pages"] + 1):
         preview(review / "Supplement.pdf", qa, n)
     for n in range(1, 7):
         preview(review / f"Figure{n}.pdf", qa, 1)
