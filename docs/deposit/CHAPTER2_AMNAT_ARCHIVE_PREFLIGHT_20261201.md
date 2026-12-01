@@ -40,6 +40,10 @@ python -m scripts.check_chapter2_amnat_archive_intake_20261201 --repo-root . --a
 
 The checker verifies lengths and Git blob identities for tracked files and plain-file SHA-256 for supplied original files, producing JSON with per-file missing/mismatch/match statuses. Missing archive-root means NOT_BYTE_CHECKED, never 124 verified originals. Input byte mismatches return nonzero. Even a complete match of the listed assets **retains** unresolved scope and reviewer-access gates, and `submission_ready=false`. Exact byte verification is not independent biological-model validation. This manifest is an author-side inventory with identifying source information: do not give it or the account-identifying GitHub history to anonymous reviewers.
 
+## Follow-up: Q1 aggregate readback and R1 wording correction
+
+See [the aggregate recheck](CHAPTER2_AMNAT_Q1_AGGREGATE_READBACK_20261201.md) and its [receipt](chapter2_amnat_q1_aggregate_readback_20261201.json). The original four-setting arithmetic and registered verdict reproduce. No additional original source shards were recovered. The private preservation bundle readback matches the original outer SHA-256. The tracked review manifest above remains a **historical pinned snapshot**; after the R1 wording correction the current manuscript source and old PDF are not interchangeable. Regenerate the PDF and create a new pinned surface only after production QA.
+
 ## Remaining release gate
 
 Obtain approval of creator order and identifiers, data/code licences and host access/disclosure; complete source-scope reconciliation and fresh byte checks; assemble a comprehensive anonymous reviewer dataset/code package with a clear README; check anonymous access and external readback; visually check the final PDFs and citations and obtain all-author signoff. Only then prepare initial AmNat submission. Public DOI remains a later verified publication requirement. JEB remains the sequential fallback. The existing Issues #436 and #621 remain open; R2 prospective expansion stays HOLD.

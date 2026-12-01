@@ -108,3 +108,28 @@ def test_blinded_supplement_preserves_cohort_units_and_no_repository_owner():
     assert "double anonymous" in route.lower()
     assert "not simultaneous submissions" in route.lower()
     assert "HOLD / NO DISPATCH" in route
+
+
+def test_fresh_founder_estimands_and_archive_boundary():
+    import json
+    article, _, _, route = contents()
+    previous = json.loads((DOCS / "CHAPTER2_TWO_PROPOSITION_EVIDENCE_RECEIPT_20261016.json").read_text())
+    audit = json.loads((DOCS / "deposit/chapter2_amnat_q1_aggregate_readback_20261201.json").read_text())
+    old = {r["setting"]: r for r in previous["fresh_founder_q1"]["settings"]}
+    for row in audit["rows"]:
+        ref = old[row["setting"]]
+        assert abs(row["D_mean"] - ref["original_D"]) < 1e-12
+        assert row["negative_fixed_far_minus_near_founder_means"] == ref["negative_fixed_founder_means"]
+        assert row["reported_negative_far_change_cells"] == ref["negative_far_change_cases"]
+        assert row["reported_fixed_far_change_from_actual_founder_mean"] == ref["fixed_far_change_from_actual_founder_mean"]
+        assert row["maximum_abs_difference"] < 1e-12
+    assert sum(r["setting_pass"] for r in audit["rows"]) == 3
+    assert audit["registered_verdict"] == "fresh_founder_4setting_inconclusive"
+    assert audit["raw_shards_recovered"] == 0
+    assert audit["absolute_founder_relative_R1_recomputed"] is False
+    assert audit["submission_ready"] is False
+    assert "fixed-A far-minus-near investment contrast was negative for all eight founder means" in article
+    assert "62–64 of 64 crossed cells negative" in article
+    assert "original trajectories are not presently available for renewed verification" in article
+    assert "fixed-A investment change from the actual founder was negative for all eight founder-averaged outcomes" not in article
+    assert "regenerate and screen the new PDF before submission" in route
