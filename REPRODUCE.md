@@ -1,4 +1,7 @@
 # Reproducing the current Chapter 2 submission state
+
+> **2026-12-01 current publication override:** [The American Naturalist Major Article](docs/CHAPTER2_AMNAT_MAJOR_ARTICLE_DRAFT_20261117.md) is the first-target author-review draft; JEB is a sequential fallback. PR #660 created the eight review PDFs in `submission/amnat/`. The [new author-side archive-intake procedure](docs/deposit/CHAPTER2_AMNAT_ARCHIVE_PREFLIGHT_20261201.md) verifies the pinned review surface and supplied authorized original bytes without starting biological runs or uploading anything. The NEE and Ecology Letters instructions below are historical reproduction surfaces, not the active submission package. Full original-file scope, anonymous reviewer access, licences and author approval remain open.
+
 > **現行の投稿ルート上書き（2026-10-17）：** [単一NEE Article開発ルート](docs/audits/CHAPTER2_NEE_ACTIVE_PUBLICATION_ROUTE_20261017.json)、[NEE作業原稿](docs/CHAPTER2_UNIFIED_NEE_ARTICLE_WORKING_20261017.md)。以下のEcology Letters用再現手順は**歴史的な原本再現専用**で、現在の投稿用NEEパッケージを構築しません。回復可能性の新しい結果・外部DOI保存は未完了です。
 
 The active Chapter 2 paper uses **one nested Model 3**. Older response-geometry / synthetic-`k` analyses are historical legacy provenance under `legacy/model2/`; they are excluded from the current manuscript, Supporting Information and reviewer archive.
