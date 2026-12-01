@@ -1,0 +1,359 @@
+{
+  "schema": "chapter2_amnat_tracked_review_surface_v1",
+  "source_commit": "0a020ed606b4a5448e30e5ea548cd76b6c7f79c5",
+  "snapshot_date": "2026-12-01",
+  "scope": "Pinned tracked review PDFs, actual six artwork sources, two November endpoint tables and selected code/text source files. Git blob identity and length from repository metadata; not a full dependency closure, newly verified raw-byte archive, PDF visual inspection, or anonymity certification.",
+  "groups": {
+    "review_pdfs": 8,
+    "current_figure_source": 6,
+    "core_model_source": 21,
+    "new_pilot_endpoints": 2,
+    "current_manuscript_and_pilot_sources": 5,
+    "selected_reproduction_entrypoints": 14
+  },
+  "expected_files": 56,
+  "expected_bytes": 1262696,
+  "files": [
+    {
+      "group": "new_pilot_endpoints",
+      "path": "data/results/chapter2_common_cohort_bridge_20261112.csv.gz",
+      "bytes": 12432,
+      "git_blob_sha1": "d1d38ae672dd0c36ba8f7bb8f85b0d9fcff65f3e"
+    },
+    {
+      "group": "new_pilot_endpoints",
+      "path": "data/results/chapter2_direct_return_order_pilot_20261112.csv.gz",
+      "bytes": 418,
+      "git_blob_sha1": "e15d963c5bbf5fc66285ebd16b7eb0a0be9db7fa"
+    },
+    {
+      "group": "current_manuscript_and_pilot_sources",
+      "path": "docs/CHAPTER2_AMNAT_JEB_PUBLICATION_ROUTE_20261117.md",
+      "bytes": 7184,
+      "git_blob_sha1": "53e377d456bf8c8011e70200d21c06510051c3a2"
+    },
+    {
+      "group": "current_manuscript_and_pilot_sources",
+      "path": "docs/CHAPTER2_AMNAT_MAJOR_ARTICLE_DRAFT_20261117.md",
+      "bytes": 49342,
+      "git_blob_sha1": "00c25f8744fde46f6838e2575be020cadb49163f"
+    },
+    {
+      "group": "current_manuscript_and_pilot_sources",
+      "path": "docs/CHAPTER2_AMNAT_SUPPLEMENT_SOURCE_TABLES_20261117.md",
+      "bytes": 11126,
+      "git_blob_sha1": "4259964be26baeee89e6e66405bd13d9a638b25f"
+    },
+    {
+      "group": "current_manuscript_and_pilot_sources",
+      "path": "docs/CHAPTER2_COMMON_COHORT_BRIDGE_20261112.md",
+      "bytes": 7448,
+      "git_blob_sha1": "c89615b37f577bf2beba16676d6c6606d52178c9"
+    },
+    {
+      "group": "current_manuscript_and_pilot_sources",
+      "path": "docs/CHAPTER2_DIRECT_RETURN_ORDER_PILOT_20261112.md",
+      "bytes": 3827,
+      "git_blob_sha1": "d3e6f9cbf15a7da880fdfffd15e384fb3cd917f9"
+    },
+    {
+      "group": "current_figure_source",
+      "path": "figures/chapter2_amnat/figure_01_order.svg",
+      "bytes": 16039,
+      "git_blob_sha1": "6cfa379e76ffd29e0922afccc05164407fdd4db7"
+    },
+    {
+      "group": "current_figure_source",
+      "path": "figures/chapter2_amnat/figure_03_investment_gap.svg",
+      "bytes": 16008,
+      "git_blob_sha1": "bb67a5b2eb6f5ee0633f82bede07dbd7caceb338"
+    },
+    {
+      "group": "current_figure_source",
+      "path": "figures/chapter2_nee_five_results/figure_02_independent_decline.svg",
+      "bytes": 8136,
+      "git_blob_sha1": "92f080acc7c23149ec66eae8da1dc19fe4416a06"
+    },
+    {
+      "group": "current_figure_source",
+      "path": "figures/chapter2_nee_five_results/figure_04_predictability.svg",
+      "bytes": 5325,
+      "git_blob_sha1": "03be55619e3f9110a979b7ef7eefe2c451817b66"
+    },
+    {
+      "group": "current_figure_source",
+      "path": "figures/chapter2_nee_five_results/figure_05_persistence_options.svg",
+      "bytes": 18282,
+      "git_blob_sha1": "f5838dc6d74d9907ced0c7cb14b9193a4e662859"
+    },
+    {
+      "group": "current_figure_source",
+      "path": "figures/chapter2_nee_five_results/figure_06_transfer.svg",
+      "bytes": 12186,
+      "git_blob_sha1": "dc55105d5a00ca461ee262d44a085949c0e1437a"
+    },
+    {
+      "group": "selected_reproduction_entrypoints",
+      "path": "scripts/assemble_chapter2_five_result_figures_20261021.py",
+      "bytes": 6066,
+      "git_blob_sha1": "4dbe3e7d2c59d52fc4623fc2baf3b8d64d4c052c"
+    },
+    {
+      "group": "selected_reproduction_entrypoints",
+      "path": "scripts/audit_q3_confirm160_raw_20261019.py",
+      "bytes": 21440,
+      "git_blob_sha1": "29b9d95ebc8484465609a999c0c47be7b0de768c"
+    },
+    {
+      "group": "selected_reproduction_entrypoints",
+      "path": "scripts/chapter2_common_cohort_bridge.py",
+      "bytes": 3213,
+      "git_blob_sha1": "7c40656a786657f580ff06322dbc7a2aadd87e25"
+    },
+    {
+      "group": "selected_reproduction_entrypoints",
+      "path": "scripts/chapter2_direct_return_order_pilot.py",
+      "bytes": 2253,
+      "git_blob_sha1": "58ff8a1900002e1b1ec9d2382a29c94b63b09bb6"
+    },
+    {
+      "group": "core_model_source",
+      "path": "scripts/model3_island/__init__.py",
+      "bytes": 80,
+      "git_blob_sha1": "b385daf32fb3d1a2435ef97fce62f47c8f56e81f"
+    },
+    {
+      "group": "core_model_source",
+      "path": "scripts/model3_island/assays.py",
+      "bytes": 2493,
+      "git_blob_sha1": "7f7f62b47b0dbde3260eecea897424916939ae48"
+    },
+    {
+      "group": "core_model_source",
+      "path": "scripts/model3_island/audit.py",
+      "bytes": 7363,
+      "git_blob_sha1": "17a33d13e6d0c37d5ce3848b3ef3409698a62b0c"
+    },
+    {
+      "group": "core_model_source",
+      "path": "scripts/model3_island/birth_diffusion.py",
+      "bytes": 1219,
+      "git_blob_sha1": "fc1f1c637b205f5c902a1663b24ce53833ea9e37"
+    },
+    {
+      "group": "core_model_source",
+      "path": "scripts/model3_island/campaign.py",
+      "bytes": 10794,
+      "git_blob_sha1": "7bf4c114f2e1e49f9c53e98f7c25e082cd2775a4"
+    },
+    {
+      "group": "core_model_source",
+      "path": "scripts/model3_island/density.py",
+      "bytes": 11047,
+      "git_blob_sha1": "14309131c078aee4ef759f45b6bc7013729b99f4"
+    },
+    {
+      "group": "core_model_source",
+      "path": "scripts/model3_island/design.py",
+      "bytes": 12181,
+      "git_blob_sha1": "c57b49995bbc7cafc8366653e4df5f1e2bb60b71"
+    },
+    {
+      "group": "core_model_source",
+      "path": "scripts/model3_island/expectation.py",
+      "bytes": 1979,
+      "git_blob_sha1": "9bd891c21f72c704be9d3a2c1da802cc1df1624a"
+    },
+    {
+      "group": "core_model_source",
+      "path": "scripts/model3_island/finite_audit.py",
+      "bytes": 3930,
+      "git_blob_sha1": "ebe6524e85ad75016d58968e58b4f91b2cf465de"
+    },
+    {
+      "group": "core_model_source",
+      "path": "scripts/model3_island/history.py",
+      "bytes": 6091,
+      "git_blob_sha1": "0c58aee6f73ae133d96d8da4dd6678886ff3061c"
+    },
+    {
+      "group": "core_model_source",
+      "path": "scripts/model3_island/plot.py",
+      "bytes": 3806,
+      "git_blob_sha1": "7d06cf13553a58910d726c5467353fb6969c0e4e"
+    },
+    {
+      "group": "core_model_source",
+      "path": "scripts/model3_island/population.py",
+      "bytes": 6128,
+      "git_blob_sha1": "20e90f249f63e9f37e8801d19d9b75cade2fe193"
+    },
+    {
+      "group": "core_model_source",
+      "path": "scripts/model3_island/randomness.py",
+      "bytes": 873,
+      "git_blob_sha1": "46f1ee55899e729cdd09d9dbb9332694ef1e2071"
+    },
+    {
+      "group": "core_model_source",
+      "path": "scripts/model3_island/reproduction.py",
+      "bytes": 3263,
+      "git_blob_sha1": "95314698a3296b6f13b8c053c36f2df0b7b744ca"
+    },
+    {
+      "group": "core_model_source",
+      "path": "scripts/model3_island/run.py",
+      "bytes": 10802,
+      "git_blob_sha1": "c11cff5375a38d93e2a778ff69e1a9efee632200"
+    },
+    {
+      "group": "core_model_source",
+      "path": "scripts/model3_island/selection.py",
+      "bytes": 5133,
+      "git_blob_sha1": "17f384c75696fcca7bbe9a5d0f9f302c63c36f3a"
+    },
+    {
+      "group": "core_model_source",
+      "path": "scripts/model3_island/simulate.py",
+      "bytes": 7050,
+      "git_blob_sha1": "b49e42fbeb851fd2170e1dbd66d70583c266d673"
+    },
+    {
+      "group": "core_model_source",
+      "path": "scripts/model3_island/storage.py",
+      "bytes": 1816,
+      "git_blob_sha1": "19c4b42e319279686eef6cbd243a22f534a52b1d"
+    },
+    {
+      "group": "core_model_source",
+      "path": "scripts/model3_island/summarize.py",
+      "bytes": 18256,
+      "git_blob_sha1": "b899b1d47d76739a7739334e82f31c7f0d6a553c"
+    },
+    {
+      "group": "core_model_source",
+      "path": "scripts/model3_island/tensor_density.py",
+      "bytes": 3104,
+      "git_blob_sha1": "5941c8aa3f24d1ef79d420b3519778d22d6f0602"
+    },
+    {
+      "group": "core_model_source",
+      "path": "scripts/model3_island/types.py",
+      "bytes": 8610,
+      "git_blob_sha1": "0bc427b3261e7baf1651648ee879b368f9bf935b"
+    },
+    {
+      "group": "selected_reproduction_entrypoints",
+      "path": "scripts/q3_native_runner_20261019.py",
+      "bytes": 17057,
+      "git_blob_sha1": "9c8ba3297df8c5a7655e0c5d1590af84de6858bd"
+    },
+    {
+      "group": "selected_reproduction_entrypoints",
+      "path": "scripts/readaptation_campaign_20261019.py",
+      "bytes": 10265,
+      "git_blob_sha1": "422aa8607f86549edcd9753e2769b2dff7159884"
+    },
+    {
+      "group": "selected_reproduction_entrypoints",
+      "path": "scripts/readaptation_contract_20261019.py",
+      "bytes": 6602,
+      "git_blob_sha1": "5cf139485f504daaaaf9a3eee783e42f452a0f55"
+    },
+    {
+      "group": "selected_reproduction_entrypoints",
+      "path": "scripts/readaptation_futures_20261019.py",
+      "bytes": 4738,
+      "git_blob_sha1": "1cb51217e9b0880286b7e94cef226c955d0d0b99"
+    },
+    {
+      "group": "selected_reproduction_entrypoints",
+      "path": "scripts/readaptation_sources_20261019.py",
+      "bytes": 4199,
+      "git_blob_sha1": "fc6cef21d22f4d87436e91665fd56fe3b2cab7be"
+    },
+    {
+      "group": "selected_reproduction_entrypoints",
+      "path": "scripts/render_chapter2_amnat_editorial_figures.py",
+      "bytes": 3156,
+      "git_blob_sha1": "ce27b8a9b95022499871e9c21af4c8efb6a4b7cd"
+    },
+    {
+      "group": "selected_reproduction_entrypoints",
+      "path": "scripts/report_chapter2_common_cohort_bridge.py",
+      "bytes": 3553,
+      "git_blob_sha1": "83b2629d99eed9915c757f5586ba901ee566a963"
+    },
+    {
+      "group": "selected_reproduction_entrypoints",
+      "path": "scripts/run_chapter2_q1_fresh_founders_20261016.py",
+      "bytes": 10154,
+      "git_blob_sha1": "181fce92ffe376e4970518adc12f3d42eede76fa"
+    },
+    {
+      "group": "selected_reproduction_entrypoints",
+      "path": "scripts/summarize_chapter2_q1_fresh_founders_20261016.py",
+      "bytes": 14488,
+      "git_blob_sha1": "ca6e81dfade36f35015a69f89dee830dfdaa8fbd"
+    },
+    {
+      "group": "selected_reproduction_entrypoints",
+      "path": "scripts/verify_chapter2_computational_reporting_20261022.py",
+      "bytes": 10495,
+      "git_blob_sha1": "ff28b2da849a3c1dcf8e78a1aed0a05fe55c13a9"
+    },
+    {
+      "group": "review_pdfs",
+      "path": "submission/amnat/Figure1.pdf",
+      "bytes": 19891,
+      "git_blob_sha1": "f360133624081081da68d8239dca63ff61ffc983"
+    },
+    {
+      "group": "review_pdfs",
+      "path": "submission/amnat/Figure2.pdf",
+      "bytes": 41958,
+      "git_blob_sha1": "9a2660607609286d268f087924df6d438ba94979"
+    },
+    {
+      "group": "review_pdfs",
+      "path": "submission/amnat/Figure3.pdf",
+      "bytes": 21752,
+      "git_blob_sha1": "5585e67670d6c292fa93940c1ca492b55e5084bd"
+    },
+    {
+      "group": "review_pdfs",
+      "path": "submission/amnat/Figure4.pdf",
+      "bytes": 30685,
+      "git_blob_sha1": "7c1112f844e6bc81cb10a8a8dca1ef2953309ad4"
+    },
+    {
+      "group": "review_pdfs",
+      "path": "submission/amnat/Figure5.pdf",
+      "bytes": 58635,
+      "git_blob_sha1": "65eeef352fc1d123f2976116616fec9b2ee48988"
+    },
+    {
+      "group": "review_pdfs",
+      "path": "submission/amnat/Figure6.pdf",
+      "bytes": 23460,
+      "git_blob_sha1": "1f4faeb366b1a433b3c09cf538ab61bd88afca67"
+    },
+    {
+      "group": "review_pdfs",
+      "path": "submission/amnat/Manuscript.pdf",
+      "bytes": 397387,
+      "git_blob_sha1": "0750f6fa97eb963afdf2281bf6dd1fc998c0e10b"
+    },
+    {
+      "group": "review_pdfs",
+      "path": "submission/amnat/Supplement.pdf",
+      "bytes": 257478,
+      "git_blob_sha1": "a37fce8d1c8ae2e797defed5cd0537198c00e0de"
+    }
+  ],
+  "notes": [
+    "The two November pilot endpoints are tracked lossless gzip tables; they are not raw trajectory replacements for other studies.",
+    "A git blob SHA-1 identifies the tracked content using the Git blob header; it is not a plain-file SHA-1 or a SHA-256.",
+    "Selected reproduction entrypoints are not a complete transitive dependency inventory. Do not upload this metadata or the identifying repository history as an anonymous reviewer package."
+  ]
+}
