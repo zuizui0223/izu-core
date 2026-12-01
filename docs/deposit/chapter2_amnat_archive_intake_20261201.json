@@ -1897,7 +1897,15 @@
       "expected_original_shards_from_report": 32,
       "visible_artifacts": 1,
       "visible_readout_artifact_id": 12026417015,
-      "detail": "Only aggregate registered readout ZIP is currently listed. Full 1,088-path source shards may exist elsewhere; no alternate byte source admitted here. Do not substitute aggregate readout or new reruns for missing originals."
+      "detail": "Only the aggregate registered readout ZIP is currently listed. The original workflow assigned 30-day retention to the 32 source shards and 90 days to the aggregate readout, consistent with expiration of the shard artifacts. Repository release metadata and targeted available-file title search did not identify another admitted source in this review. Full 1,088-path originals may exist elsewhere; irretrievable loss is not established. Do not substitute aggregate readout or a new rerun for original bytes.",
+      "original_workflow": {
+        "path": ".github/workflows/chapter2-fresh-founders-q1-20261016.yml",
+        "commit": "0e5424f8ce47401a1a5049613a39021392d4a2bb",
+        "git_blob_sha1": "68a066a8c5a38a3d92916a6e15cdbce16fd02a98",
+        "shard_artifact_pattern": "q1-new-founder-shard-*",
+        "shard_retention_days": 30,
+        "readout_retention_days": 90
+      }
     },
     {
       "cohort": "remaining original and extended-evidence families",
