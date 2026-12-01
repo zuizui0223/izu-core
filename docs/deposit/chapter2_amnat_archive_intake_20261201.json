@@ -1,0 +1,1920 @@
+{
+  "schema": "chapter2_amnat_author_archive_intake_v1",
+  "snapshot_date": "2026-12-01",
+  "source_commit": "0a020ed606b4a5448e30e5ea548cd76b6c7f79c5",
+  "scope": "Author-side partial original-file intake list. Not a complete manuscript archive, anonymous reviewer package, external deposit, or permission to upload.",
+  "metadata_only": true,
+  "external_uploads_performed": false,
+  "external_reviewer_access_verified": false,
+  "raw_bytes_freshly_verified": false,
+  "submission_ready": false,
+  "historical_four_cohorts": {
+    "original_zip_count": 521,
+    "private_external_copy_last_verified": "520/521 (historical receipt; not reverified)",
+    "blocked_provider_transfer_do_not_bypass": true
+  },
+  "groups": {
+    "historical_orthogonal": 3,
+    "historical_kb": 3,
+    "historical_fixed_b48": 3,
+    "historical_timed": 3,
+    "registered_confirm160": 97,
+    "bounded_transfer": 9,
+    "pollen_baseline": 1,
+    "fresh_founder_readout": 1,
+    "matched_repeatability": 4
+  },
+  "expected_files": 124,
+  "expected_bytes": 3361189119,
+  "files": [
+    {
+      "group": "bounded_transfer",
+      "relative_path": "bounded_transfer/admitted-interval-differences.json",
+      "bytes": 85622,
+      "sha256": "bd041b0b82e3f41a1bb9289eb5403cc49d1fe93d66d2588cc4dce2731e1f64db",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "readaptation-e6617838-20261019",
+        "release_id": 417008964,
+        "asset_id": 655608160,
+        "draft": true
+      },
+      "role": "original audit companion",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "bounded_transfer",
+      "relative_path": "bounded_transfer/artifact-metadata.json",
+      "bytes": 767,
+      "sha256": "c2ab2034b55314bf978668524cf748fd99d09880a1ad64b20d6c299c2369cedc",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "readaptation-e6617838-20261019",
+        "release_id": 417008964,
+        "asset_id": 655543236,
+        "draft": true
+      },
+      "role": "original audit companion",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "bounded_transfer",
+      "relative_path": "bounded_transfer/independent-audit-receipt.json",
+      "bytes": 922,
+      "sha256": "88f9d1493a6b0301afa7087772967b0c0dd631aeae1d8cc676a7566ab94f28d3",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "readaptation-e6617838-20261019",
+        "release_id": 417008964,
+        "asset_id": 655608162,
+        "draft": true
+      },
+      "role": "original audit companion",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "bounded_transfer",
+      "relative_path": "bounded_transfer/independent-raw-audit.json",
+      "bytes": 12114598,
+      "sha256": "5e221fc9765b3f35742466556a64d97b32b6b4d31d926b18984c77dc3059e9cc",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "readaptation-e6617838-20261019",
+        "release_id": 417008964,
+        "asset_id": 655608163,
+        "draft": true
+      },
+      "role": "original audit companion",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "bounded_transfer",
+      "relative_path": "bounded_transfer/readaptation-checkpoint-1.zip",
+      "bytes": 370674547,
+      "sha256": "3a8014a0706daec862a9dad46a1a211a4032e7872d2dbbc8022222de58cc1399",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "readaptation-e6617838-20261019",
+        "release_id": 417008964,
+        "asset_id": 655543228,
+        "draft": true
+      },
+      "role": "original transfer checkpoint ZIP",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "bounded_transfer",
+      "relative_path": "bounded_transfer/release-readback-receipt.json",
+      "bytes": 257,
+      "sha256": "60211afc43051b82769d3fb3f57e5a9bedd13c93ba359b1c1deead9a0367d59e",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "readaptation-e6617838-20261019",
+        "release_id": 417008964,
+        "asset_id": 655608159,
+        "draft": true
+      },
+      "role": "original audit companion",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "bounded_transfer",
+      "relative_path": "bounded_transfer/run-metadata.json",
+      "bytes": 4245,
+      "sha256": "97a7fee70ee3d9f0fa9c32be5893613a279440bd67f5b5aebbac0ee3a43b6a4c",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "readaptation-e6617838-20261019",
+        "release_id": 417008964,
+        "asset_id": 655543227,
+        "draft": true
+      },
+      "role": "original audit companion",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "bounded_transfer",
+      "relative_path": "bounded_transfer/strict-comparison-failure.json",
+      "bytes": 707,
+      "sha256": "4ba4a0096f6915c700d66a81080931147205b37edd70f3058c5632fcb6f00737",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "readaptation-e6617838-20261019",
+        "release_id": 417008964,
+        "asset_id": 655608166,
+        "draft": true
+      },
+      "role": "original audit companion",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "bounded_transfer",
+      "relative_path": "bounded_transfer/SUMMARY.json",
+      "bytes": 12114729,
+      "sha256": "e6d2cef5cc8963a5debd37b9ad325181becabfefa6d05e43b6ffc0f2b2fe2b03",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "readaptation-e6617838-20261019",
+        "release_id": 417008964,
+        "asset_id": 655608206,
+        "draft": true
+      },
+      "role": "original audit companion",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "fresh_founder_readout",
+      "relative_path": "fresh_founder_readout/q1-new-founder-registered-complete-readout.zip",
+      "bytes": 6237,
+      "sha256": "c5221caf1295f388a113fe18c059d44dccf139e3ce8782f7a54b96ff38294f0f",
+      "source": {
+        "kind": "github_actions_artifact",
+        "run_id": 38853989138,
+        "artifact_id": 12026417015,
+        "expires_at": "2027-01-14T05:05:47Z",
+        "expired_at_snapshot": false
+      },
+      "role": "available aggregate readout; not full source shard",
+      "verification": "metadata_observed_only"
+    },
+    {
+      "group": "historical_fixed_b48",
+      "relative_path": "historical_fixed_b48/chapter2-fixedB48-all-original-131-artifacts.tar",
+      "bytes": 224860160,
+      "sha256": "3e522fc9d8da904ed70cc2213bc3b08816761c4e44a4badc72e0c87ba04bd42c",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "chapter2-fixedB48-raw-20261009-v1",
+        "release_id": 407720483,
+        "asset_id": 624397850,
+        "draft": true
+      },
+      "role": "preserved tar with 131 original ZIPs",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "historical_fixed_b48",
+      "relative_path": "historical_fixed_b48/fixedB48-archive-receipt.json",
+      "bytes": 354,
+      "sha256": "f075d23b115862ea8c966b7a191f311e28f34eb30aa7dc812d9a8dbacc116bd4",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "chapter2-fixedB48-raw-20261009-v1",
+        "release_id": 407720483,
+        "asset_id": 624397845,
+        "draft": true
+      },
+      "role": "companion inventory or receipt",
+      "verification": "metadata_observed_only"
+    },
+    {
+      "group": "historical_fixed_b48",
+      "relative_path": "historical_fixed_b48/fixedB48-original-artifacts-manifest.json",
+      "bytes": 74952,
+      "sha256": "b9702f07e9374bdb038dfdaffb36d88a8c4f44945ebb102b7910eab92a7b944b",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "chapter2-fixedB48-raw-20261009-v1",
+        "release_id": 407720483,
+        "asset_id": 624397843,
+        "draft": true
+      },
+      "role": "companion inventory or receipt",
+      "verification": "metadata_observed_only"
+    },
+    {
+      "group": "historical_kb",
+      "relative_path": "historical_kb/chapter2-kb-130-original-shard-artifacts.tar",
+      "bytes": 226304000,
+      "sha256": "7d367a9e4a9f4f60f25dbee2ccabc84ef0969f5d9b0096c7df07380314dcfff9",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "chapter2-kb-raw-20261009-v1",
+        "release_id": 407724738,
+        "asset_id": 624409583,
+        "draft": true
+      },
+      "role": "preserved tar with 130 original ZIPs",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "historical_kb",
+      "relative_path": "historical_kb/kb-archive-receipt.json",
+      "bytes": 349,
+      "sha256": "005b2b5e6c87c9865a2ecbf9bc8ade1a7d4fb665ed1a6f53e3475766e99ccd2b",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "chapter2-kb-raw-20261009-v1",
+        "release_id": 407724738,
+        "asset_id": 624409590,
+        "draft": true
+      },
+      "role": "companion inventory or receipt",
+      "verification": "metadata_observed_only"
+    },
+    {
+      "group": "historical_kb",
+      "relative_path": "historical_kb/kb-raw-130-manifest.json",
+      "bytes": 62475,
+      "sha256": "6c0f758c544d5c42a6e9ebab7526a191957341ed8d362ddbe0d51fac2d1eb97e",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "chapter2-kb-raw-20261009-v1",
+        "release_id": 407724738,
+        "asset_id": 624409581,
+        "draft": true
+      },
+      "role": "companion inventory or receipt",
+      "verification": "metadata_observed_only"
+    },
+    {
+      "group": "historical_orthogonal",
+      "relative_path": "historical_orthogonal/chapter2-orthogonal-130-original-shard-artifacts.tar",
+      "bytes": 227543040,
+      "sha256": "03e1292511219ea4ee64499d35ac0e5a5f824f1ee0fd420ecd7ca97f4f9ebf65",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "chapter2-orthogonal-raw-20261009-v1",
+        "release_id": 407725260,
+        "asset_id": 624411193,
+        "draft": true
+      },
+      "role": "preserved tar with 130 original ZIPs",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "historical_orthogonal",
+      "relative_path": "historical_orthogonal/orthogonal-archive-receipt.json",
+      "bytes": 365,
+      "sha256": "653fe0953f7585d5642343d41704b5c3bee299619d1f20d8a1a5f0ba8c52c8ca",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "chapter2-orthogonal-raw-20261009-v1",
+        "release_id": 407725260,
+        "asset_id": 624411195,
+        "draft": true
+      },
+      "role": "companion inventory or receipt",
+      "verification": "metadata_observed_only"
+    },
+    {
+      "group": "historical_orthogonal",
+      "relative_path": "historical_orthogonal/orthogonal-raw-130-manifest.json",
+      "bytes": 63607,
+      "sha256": "f58b222fdd9b8720a86140d6bca83b160655bdfb12e44d078de4ac60484e3df2",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "chapter2-orthogonal-raw-20261009-v1",
+        "release_id": 407725260,
+        "asset_id": 624411190,
+        "draft": true
+      },
+      "role": "companion inventory or receipt",
+      "verification": "metadata_observed_only"
+    },
+    {
+      "group": "historical_timed",
+      "relative_path": "historical_timed/chapter2-timed-130-original-shard-artifacts.tar",
+      "bytes": 225617920,
+      "sha256": "b5ab3a99eeaf36da399290508a64fa022cacc734aa1d794cab3b8443707309aa",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "chapter2-timed-self-raw-20261009-v1",
+        "release_id": 408060663,
+        "asset_id": 625388994,
+        "draft": true
+      },
+      "role": "preserved tar with 130 original ZIPs",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "historical_timed",
+      "relative_path": "historical_timed/timed-archive-receipt.json",
+      "bytes": 360,
+      "sha256": "afb608de807d9e0eb0d8e3c5c30beba10be97f0b06817cdb2e337a675d4b1143",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "chapter2-timed-self-raw-20261009-v1",
+        "release_id": 408060663,
+        "asset_id": 625388990,
+        "draft": true
+      },
+      "role": "companion inventory or receipt",
+      "verification": "metadata_observed_only"
+    },
+    {
+      "group": "historical_timed",
+      "relative_path": "historical_timed/timed-raw-130-manifest.json",
+      "bytes": 62890,
+      "sha256": "ade98a9e3916f8d92b4cdc6b3a724fae811fb0696fdbc4bccf6290f0e51586a6",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "chapter2-timed-self-raw-20261009-v1",
+        "release_id": 408060663,
+        "asset_id": 625388987,
+        "draft": true
+      },
+      "role": "companion inventory or receipt",
+      "verification": "metadata_observed_only"
+    },
+    {
+      "group": "matched_repeatability",
+      "relative_path": "matched_repeatability/model3-finite-joint-syndrome-assurance_cost.zip",
+      "bytes": 23754,
+      "sha256": "265ce87e96804df1876036a970fd368625b4f79bd9c95932dd4397a297c20fc6",
+      "source": {
+        "kind": "github_actions_artifact",
+        "run_id": 37186196843,
+        "artifact_id": 11298050071,
+        "expires_at": "2027-01-02T07:34:27Z",
+        "expired_at_snapshot": false
+      },
+      "role": "original endpoint/log ZIP",
+      "verification": "metadata_observed_only"
+    },
+    {
+      "group": "matched_repeatability",
+      "relative_path": "matched_repeatability/model3-finite-joint-syndrome-delayed_control.zip",
+      "bytes": 22128,
+      "sha256": "51262c264d46a0ddab1f36749e274e89fc8cee58acd2fb289fc6095137378d16",
+      "source": {
+        "kind": "github_actions_artifact",
+        "run_id": 37186196843,
+        "artifact_id": 11297775655,
+        "expires_at": "2027-01-02T07:34:27Z",
+        "expired_at_snapshot": false
+      },
+      "role": "original endpoint/log ZIP",
+      "verification": "metadata_observed_only"
+    },
+    {
+      "group": "matched_repeatability",
+      "relative_path": "matched_repeatability/model3-finite-joint-syndrome-pollen_discount.zip",
+      "bytes": 20960,
+      "sha256": "a78735cc4aabeb154a4881b436ba66e1a070ef535f753873f8dee06e5df51ad2",
+      "source": {
+        "kind": "github_actions_artifact",
+        "run_id": 37186196843,
+        "artifact_id": 11297400823,
+        "expires_at": "2027-01-02T07:34:27Z",
+        "expired_at_snapshot": false
+      },
+      "role": "original endpoint/log ZIP",
+      "verification": "metadata_observed_only"
+    },
+    {
+      "group": "matched_repeatability",
+      "relative_path": "matched_repeatability/model3-finite-joint-syndrome-prior_selfing.zip",
+      "bytes": 20212,
+      "sha256": "32478bd9b25da39e65b0b44449232f37556e226a41632cfc75d78804829deb36",
+      "source": {
+        "kind": "github_actions_artifact",
+        "run_id": 37186196843,
+        "artifact_id": 11296974883,
+        "expires_at": "2027-01-02T07:34:27Z",
+        "expired_at_snapshot": false
+      },
+      "role": "original endpoint/log ZIP",
+      "verification": "metadata_observed_only"
+    },
+    {
+      "group": "pollen_baseline",
+      "relative_path": "pollen_baseline/pollen384-retained-39233450099.zip",
+      "bytes": 1857529,
+      "sha256": "10bb8bdd52b53b32429e350c2f392ed2aeaa791683ede1d563ae6627c5ecb35e",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "pollen384-eb785dc6-20261019",
+        "release_id": 417136982,
+        "asset_id": 655882880,
+        "draft": true
+      },
+      "role": "original baseline factorial ZIP",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/hashes-0.txt",
+      "bytes": 160,
+      "sha256": "69a0b513aa5f9ca6559d81c987e6f8ecdacab62319fb87cf93417a7f482948a6",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655104741,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/hashes-1.txt",
+      "bytes": 160,
+      "sha256": "ff00987a44224e21816f653d3f10379ca0643ceac387cb693e5c53e87c3f5ec4",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655102923,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/hashes-10.txt",
+      "bytes": 162,
+      "sha256": "d2a850f59f9f1c0765a3b2897f9bbfe6fb1937937299333ba5d1bae15dbf388e",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655114524,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/hashes-11.txt",
+      "bytes": 162,
+      "sha256": "cb2d1da10320173709d6240a091d19ea9aa56eea5f076cb481f51c8dbb3df3e1",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655115587,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/hashes-12.txt",
+      "bytes": 162,
+      "sha256": "6ff386bf30a3b2a87f06881044e8798c9a8e65087d95508b112025a80b620601",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655114559,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/hashes-13.txt",
+      "bytes": 162,
+      "sha256": "ba8a12e8c44bd629e83b4fe8d22327a2353706d80f94400e749ce0761698f6fa",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655115938,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/hashes-14.txt",
+      "bytes": 162,
+      "sha256": "b7bcb8a3c512212993ae4caf7bdaa8c2071c4dfd7756e7faabaf77c782231ec5",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655113149,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/hashes-15.txt",
+      "bytes": 162,
+      "sha256": "a39e361b91869f2fb9bc6f9345f6249536ba09c16e06e77c3d4336bafd50846c",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655115901,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/hashes-16.txt",
+      "bytes": 162,
+      "sha256": "2c075c2d604736a93408d5fdf3cc811b175b549e82a35165a26deb8e9501fabc",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655119641,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/hashes-17.txt",
+      "bytes": 162,
+      "sha256": "625e4dcb06e811117bac9b2a97ac78ebaf8c6653feff1cbefb78ef2264b75c47",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655122178,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/hashes-18.txt",
+      "bytes": 162,
+      "sha256": "f3ace134f3531c4b3622207e6d7742f353a88fd69274828a1ba75ffa4d9fe5d7",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655123999,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/hashes-19.txt",
+      "bytes": 162,
+      "sha256": "e4ca1cf7103c41c07a646fc6213af8ecbae0c518ef7fb2bb3b9b4a146b49b358",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655124669,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/hashes-2.txt",
+      "bytes": 160,
+      "sha256": "0cb4af88ec4aa3163eeae812b16675685026b5273372221d54e5ff2e056a071b",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655104571,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/hashes-20.txt",
+      "bytes": 162,
+      "sha256": "e5e92193b9df526c00066962997dda65c3b9c65ca0f593328f13e39e3353164a",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655126175,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/hashes-21.txt",
+      "bytes": 162,
+      "sha256": "73993a4ee99c799598ebe31fb54b2285253217b891eaa3a7e59c4918c0c374a5",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655123661,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/hashes-22.txt",
+      "bytes": 162,
+      "sha256": "c54afaa756301136d268d417a9e34a9b51caef3645f4c97ac7a61aff6ef51b21",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655127128,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/hashes-23.txt",
+      "bytes": 162,
+      "sha256": "29808a6e0c856e0508d9a8c0e3eeb63e92c518a74f4a88003807e5b0b0ec1816",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655127044,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/hashes-24.txt",
+      "bytes": 162,
+      "sha256": "a0170ffc3e9ce5d7d9b9fb0415bbba719aebe0c2b395897c8bfdfce4a2d6d71c",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655132086,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/hashes-25.txt",
+      "bytes": 162,
+      "sha256": "88ca71ac458c3da64ad27b8b77c0afe93ff569f5df598e5b858a8585c2ec842f",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655134154,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/hashes-26.txt",
+      "bytes": 162,
+      "sha256": "6c27e9bd59a282a1bc6dcd09783aba0dba4b65d181189e132a323a02cdcb6b84",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655130717,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/hashes-27.txt",
+      "bytes": 162,
+      "sha256": "5c14ad9d61b91da70a5c7662a484267728f3cf5faca6fccebe972a19320cffd3",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655131373,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/hashes-28.txt",
+      "bytes": 162,
+      "sha256": "110c2ec5e04fc2f0b1359ed639d7771d3b8c55daf711ba2e8268dbcfacd28958",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655136347,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/hashes-29.txt",
+      "bytes": 162,
+      "sha256": "db234021d1fa4abca18466479dce16cb206eaacd0bfcc4534fefe4da1104ee8e",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655138165,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/hashes-3.txt",
+      "bytes": 160,
+      "sha256": "1feea8a898193d786107cae1d49d6048302a94e7437de1be974f3211f6f67ab4",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655104298,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/hashes-30.txt",
+      "bytes": 162,
+      "sha256": "5578c2e0fe9c31037c23f284679d42fce9a8ad52b8ab0f9e3180c40755075b64",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655134191,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/hashes-31.txt",
+      "bytes": 162,
+      "sha256": "5cb51b2283068436b1c64547c7adecf1bd0430fcaf849bb5d959a99238f5f734",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655138665,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/hashes-4.txt",
+      "bytes": 160,
+      "sha256": "9534133edd4cf8eb89af397d0e890cb389d02af2c83e00c720ae5d073cc734c6",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655104742,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/hashes-5.txt",
+      "bytes": 160,
+      "sha256": "3746bc70a6b9aa7ff8e6fac28a707efabd280ab028e5af921094ec0c45351373",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655102710,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/hashes-6.txt",
+      "bytes": 160,
+      "sha256": "84a2db778cce497ee8159c0eefb116d5c08ac3f1e700248104203c55e662720b",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655104597,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/hashes-7.txt",
+      "bytes": 160,
+      "sha256": "2f9f1077fcaeff7002adafe43153cb367570c8cad4e69ead8dbcf9302c2e5c36",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655100247,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/hashes-8.txt",
+      "bytes": 160,
+      "sha256": "664294d1c73b33bab914515c1ca76bdffa9f80f8ff7b82b12b67aa582167bf54",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655109106,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/hashes-9.txt",
+      "bytes": 160,
+      "sha256": "a6b41282988a8a6a4891e5f96fb91f0f97e6cb4afee08a2c562204af0202083d",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655111075,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/raw-shard-0.zip",
+      "bytes": 61559531,
+      "sha256": "c48c71e52fab8432de2998e8ab2dccd285aacf22d55ac76b4c57d4dfd324f8d1",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655104537,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/raw-shard-1.zip",
+      "bytes": 60631593,
+      "sha256": "47484093bec46006398aa6e188c884fb18fb6416d6d5193193a781246ebd0044",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655102586,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/raw-shard-10.zip",
+      "bytes": 60310491,
+      "sha256": "29dba82e769b571e05684c9d9e5bb273515336095a22d9aa5ad21f9bf16c9803",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655114245,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/raw-shard-11.zip",
+      "bytes": 61308679,
+      "sha256": "4ff8452fd9f826366b7343a52d54ba68bcf674c07098fbe73f4d4560cf2ed1af",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655115414,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/raw-shard-12.zip",
+      "bytes": 61521937,
+      "sha256": "6a0bae7b870cc65b7d3c13ae67425d48d5a0175f5e975e9a21167c19264f2688",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655114353,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/raw-shard-13.zip",
+      "bytes": 59970886,
+      "sha256": "c53e5d6fb10e4f4f682179ac25dea875135058e0370aee8a2c4766f692506fdc",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655115771,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/raw-shard-14.zip",
+      "bytes": 61803123,
+      "sha256": "e0a60272c7de5678088a0aa7d5720caa3b8502fa4f12e5257b9020410ff1ecce",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655112863,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/raw-shard-15.zip",
+      "bytes": 58928132,
+      "sha256": "04ef57be5f24d45df41411499e8bf1b6d3bc43e43f3b99cc48817a07ac5e96d1",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655115636,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/raw-shard-16.zip",
+      "bytes": 59235941,
+      "sha256": "f18b1b23fc4ade53ba4e345e75bf853184e23350687ae2387c1ec6efb8f09006",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655119458,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/raw-shard-17.zip",
+      "bytes": 59097873,
+      "sha256": "9e73bfd1ff2d69bea6fea38867d3a6663b0540e2f1ab98984f04df6d90bef3e4",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655121854,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/raw-shard-18.zip",
+      "bytes": 58575723,
+      "sha256": "66291893edbc2bf2e4a271b9a0cbd4f9a5a0c4474d2749021db67cd720e36b66",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655123828,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/raw-shard-19.zip",
+      "bytes": 60197134,
+      "sha256": "1fafb7d783ae7739a44a1b1533065d160cfe2ba9fa3faa6671e60b7d1fbcdfba",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655124358,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/raw-shard-2.zip",
+      "bytes": 59208566,
+      "sha256": "ad1422d7dbccd016ce1c96813f67cdfc5b9ee5615e25242e8cc50bb55ec8257d",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655104323,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/raw-shard-20.zip",
+      "bytes": 60128059,
+      "sha256": "91b7961531eb1a4214b01f936f4e0e45f6e64bb48fabb86ba8728d81db5ab0ea",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655125704,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/raw-shard-21.zip",
+      "bytes": 58698710,
+      "sha256": "4a2dbe4027c943d0e3b6960d223015600025ea5a533114d7badb226d2bd1fdf6",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655123331,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/raw-shard-22.zip",
+      "bytes": 59997393,
+      "sha256": "cb3a1365841cfefa14a6e0d1e0a08e5cfe600937840e187d5f00be0b093bd096",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655126942,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/raw-shard-23.zip",
+      "bytes": 60430021,
+      "sha256": "3dada00fe7faa6a8b99e865c87bec38b892a2067778e61b7288610607c153596",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655126881,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/raw-shard-24.zip",
+      "bytes": 60007639,
+      "sha256": "98547c0537e77249f67c66523a990ea43f85995f2ae7c410323f0d3d9ecd903b",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655131743,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/raw-shard-25.zip",
+      "bytes": 59420468,
+      "sha256": "4a2297fec4485befa5dc4d92fa5000adb26f8cfd19fce02881a2af31749d3cb0",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655133987,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/raw-shard-26.zip",
+      "bytes": 58323057,
+      "sha256": "e0f4fb41042aac5029885a4603d0d3cf3d30374cc8cc40c4ef972c1d6bd8f697",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655130428,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/raw-shard-27.zip",
+      "bytes": 60698350,
+      "sha256": "ce55ccdd5e3fa33daf44d322f3b6d61a97ac63e7b970c3094bbbe9def1fd0296",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655131020,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/raw-shard-28.zip",
+      "bytes": 60059152,
+      "sha256": "aad217587cce18c39a5c4dc408435d53dde905847b3158912c2edeaeca9d992c",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655136179,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/raw-shard-29.zip",
+      "bytes": 59939308,
+      "sha256": "6f68d4c64ebd545b578af69089b92275e1593393a219a3e8d7f948621b6b87bf",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655137879,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/raw-shard-3.zip",
+      "bytes": 59415302,
+      "sha256": "bdc28df735eb617b5b6bfcde5960ac8e4df21106b8b2232c5eb0c7ca6ea53b9f",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655104132,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/raw-shard-30.zip",
+      "bytes": 60187784,
+      "sha256": "4b86d6ae714d663447270a625c0d62dcff6ebf8bf97a39662f8573f7657c4316",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655133928,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/raw-shard-31.zip",
+      "bytes": 60019505,
+      "sha256": "9a0b4687e585a390ce3d1a87b27c0782c6aaeaa740f7a1d72bedf92eebaefd9f",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655138458,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/raw-shard-4.zip",
+      "bytes": 59956559,
+      "sha256": "6cca4ded8a7a58cf5bfef7d98f1ff84f040acff22aee8dce277d3d6c11ee62a4",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655104589,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/raw-shard-5.zip",
+      "bytes": 59428609,
+      "sha256": "98d8f073d1c4450d294b296d5740b9f60d944d797f4eb4cffb1279eb39561b3b",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655102504,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/raw-shard-6.zip",
+      "bytes": 60036069,
+      "sha256": "efe4692ffbbcee4e9deea28abb6681c4df7aae1ccab78acdff873e400c849b78",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655104390,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/raw-shard-7.zip",
+      "bytes": 58377958,
+      "sha256": "68cc719f92e493ac8cca970cf165f006a4c0e0bfdb8d26d92e31e3e8a847734b",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655099947,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/raw-shard-8.zip",
+      "bytes": 59193723,
+      "sha256": "e9d65e4dfcbc71137b72af67102aa4cf7d8856eb50f9ab403c04a10188e27538",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655108604,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/raw-shard-9.zip",
+      "bytes": 60544259,
+      "sha256": "c61d5400fd313c9a1ca8e064a5a91206b01577ae29f1c78133826bf7c193115c",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655110850,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/seal-0.json",
+      "bytes": 4444376,
+      "sha256": "47990003dd5b3ba783b54b1cd12c44ef44eef3e8e17dcddbea4f2e21d20c4105",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655104675,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/seal-1.json",
+      "bytes": 4436890,
+      "sha256": "955501318308ca9b942bbc7c4990c36ab7fd5db1f29c97fdcd999dedfbec3daa",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655102821,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/seal-10.json",
+      "bytes": 4432686,
+      "sha256": "3cc798b8e9ae5bc515875540ff6ac47560e0dfe26a870e88582b0ecff3cbcd84",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655114422,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/seal-11.json",
+      "bytes": 4444477,
+      "sha256": "42c6a9798de1af736251f2189a9a52aef11c193de2dfb4c8b77aaa27d92fd50f",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655115529,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/seal-12.json",
+      "bytes": 4442273,
+      "sha256": "492d20f13de40d9f8c81d483b374d69069a1226849bb029fc03e0c078649eb9f",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655114507,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/seal-13.json",
+      "bytes": 4435741,
+      "sha256": "debdd485f396c5000e8578dfc9da44db984cab83005423638583eaa29d7341b2",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655115871,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/seal-14.json",
+      "bytes": 4441153,
+      "sha256": "31438fc7b37d50f8b3029429353ef12530139f4c2136f69ec98b49e6e3e3385b",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655113075,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/seal-15.json",
+      "bytes": 4423794,
+      "sha256": "1db5e8041dfe8b7473c66ad48b6215f8e009cd390ed9b7deef1a9388a9858e9f",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655115818,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/seal-16.json",
+      "bytes": 4429168,
+      "sha256": "f8349347ff12daf8a2067e2880c5f39cca74258171cd718e7ec401aac8309f61",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655119578,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/seal-17.json",
+      "bytes": 4429413,
+      "sha256": "2f527b4f395aa29961b5c87b3a9f2bc38d585c00b19b2b205d3119ac4a133872",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655122048,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/seal-18.json",
+      "bytes": 4431379,
+      "sha256": "d62c3e4deaf0bef7f24062f943b1b7a5b83b73b68a25d626e3674630f0b4f1eb",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655123935,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/seal-19.json",
+      "bytes": 4441613,
+      "sha256": "38d34baa77fbe0c62ed376953aa41fb9c15aa962e3c0831929f58c2b4d21c0e8",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655124539,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/seal-2.json",
+      "bytes": 4430973,
+      "sha256": "a6368e27c6879f598e280599e74629d6f3afba9ed7695167ff8f15c673084a23",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655104496,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/seal-20.json",
+      "bytes": 4439945,
+      "sha256": "8a1d02943529953cb47b030257195a6c5f77c3c6511e66b120484f2c4b3fa56d",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655126004,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/seal-21.json",
+      "bytes": 4432637,
+      "sha256": "ab32c14bfae54ab0b10c4edc551e7b40fae2374e7bf2253a86cf15b623031ca2",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655123541,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/seal-22.json",
+      "bytes": 4435171,
+      "sha256": "21f36c554acc73d262e38d8f8e225715ab7c99ffb052a0db149c9ea438c51d79",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655127056,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/seal-23.json",
+      "bytes": 4435609,
+      "sha256": "f9b429a3febc4a04df7563d12588a051fbc2206c238f83d5e58e524227df6cd2",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655126970,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/seal-24.json",
+      "bytes": 4435754,
+      "sha256": "9ee50fbd41ea1ac5596f7a981edf71c301aa1c2c259b83c05d8b7a1d85b970be",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655132012,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/seal-25.json",
+      "bytes": 4430580,
+      "sha256": "f8641519cc557c052e1105c776cfe2b3f3605b54b7996b9390bd6923836fa4b0",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655134062,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/seal-26.json",
+      "bytes": 4429454,
+      "sha256": "4fad2edc6a687d004acf9eda5f38a04890f6ff99a9bf4921b09aa8d3a941fde7",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655130596,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/seal-27.json",
+      "bytes": 4437178,
+      "sha256": "77c8c39f0cfb895812ecdcd0ceef12e76856f38aaf55e22e8c9d43286b0fdfaa",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655131252,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/seal-28.json",
+      "bytes": 4434660,
+      "sha256": "c280f8df4b255840ae56e3b8b2a56c1464b0fbb24ed444d3bff1ea9a9651c2cb",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655136271,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/seal-29.json",
+      "bytes": 4433918,
+      "sha256": "7280ee81d9a98d2e2d44c16af9929411de36619b5501841efe1fee9e4df88cd8",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655138096,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/seal-3.json",
+      "bytes": 4431425,
+      "sha256": "1c98d4da28da52f32dda4a6b284d3c8be8f16ce1c1833a6c8ef89d3fb035c37d",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655104234,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/seal-30.json",
+      "bytes": 4437379,
+      "sha256": "bf984a2b426c3cd2e5c6194a81e5966e843ec0650d1a25cd2e9c52fc642b1ad8",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655134078,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/seal-31.json",
+      "bytes": 4437925,
+      "sha256": "1a9c0998d412b79298615352adc93e8e7f0b2479339df1beb3b0745eddecb80d",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655138591,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/seal-4.json",
+      "bytes": 4430105,
+      "sha256": "783f8048283f8e5ef0309da91a2988be48a39fee5d6b025a7371bea4323aa0e5",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655104680,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/seal-5.json",
+      "bytes": 4432934,
+      "sha256": "6bf41b2fe8d623eb5b69676794b2e6972a9a2071fbf9769a622769d24ac21b61",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655102648,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/seal-6.json",
+      "bytes": 4434272,
+      "sha256": "86dc4624ec7878080f18926734374e638865ddc57c03522771977f19326e86aa",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655104535,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/seal-7.json",
+      "bytes": 4430854,
+      "sha256": "032f32547be475e9ce1aff6a1d56c4f3e2fd82382d4465c0a43173fa87f8b76d",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655100155,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/seal-8.json",
+      "bytes": 4436530,
+      "sha256": "42a253002465688d79cf44f7f1ffc2adc7f9f9a721030fa19aa70f7cb3466d7d",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655109001,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/seal-9.json",
+      "bytes": 4437922,
+      "sha256": "66c5f3eee2c26fd0357197564453a8b8bd25a7a5519c51629049e1cdad43f13b",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655110992,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    },
+    {
+      "group": "registered_confirm160",
+      "relative_path": "registered_confirm160/SUMMARY160.json",
+      "bytes": 516547,
+      "sha256": "6a1ede3caa62a13f1c3be8b38c66d5d6985000f2f0a4369a6f1f89c7c8bb91c6",
+      "source": {
+        "kind": "github_release_asset",
+        "tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+        "release_id": 416863446,
+        "asset_id": 655141182,
+        "draft": true
+      },
+      "role": "admitted original confirmation asset",
+      "verification": "metadata_matches_original_receipt"
+    }
+  ],
+  "gaps": [
+    {
+      "cohort": "fresh_founder",
+      "status": "UNRESOLVED_ORIGINAL_SHARDS_NOT_LISTED",
+      "source": "docs/CHAPTER2_Q1_FRESH_FOUNDER_RESULTS_20261016.md",
+      "run_id": 38853989138,
+      "expected_original_shards_from_report": 32,
+      "visible_artifacts": 1,
+      "visible_readout_artifact_id": 12026417015,
+      "detail": "Only aggregate registered readout ZIP is currently listed. Full 1,088-path source shards may exist elsewhere; no alternate byte source admitted here. Do not substitute aggregate readout or new reruns for missing originals."
+    },
+    {
+      "cohort": "remaining original and extended-evidence families",
+      "status": "SCOPE_RECONCILIATION_REQUIRED",
+      "source": "docs/deposit/CHAPTER2_FIVE_RESULTS_DOI_HANDOFF_20261021.md",
+      "detail": "Original R1, inherited-state/chronology, density/finite comparison, I-carrier null and allele-loss diagnostics, historic order assignment, prediction/source code, historical extra archive candidates and other supplemental dependencies still require original-byte and version reconciliation. Older preflight and addenda remain authoritative historical pointers; this list is not the entire corpus."
+    },
+    {
+      "cohort": "four historical demographic cohorts",
+      "status": "FULL_EXTERNAL_COPY_NOT_VERIFIED",
+      "source": "docs/CHAPTER2_PRIVATE_EXTERNAL_BACKUP_DEPOSIT_HANDOFF_20261013.md",
+      "detail": "Prior external copy 520/521; source tar metadata present. Prior provider stop must be respected; use only authorized storage routes."
+    },
+    {
+      "cohort": "anonymous reviewer access",
+      "status": "NOT_AUTHORIZED_OR_VERIFIED",
+      "detail": "Creators, rights, licence, host approval, anonymous access, exact external re-download and author signoff remain outstanding."
+    }
+  ]
+}
