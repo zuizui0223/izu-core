@@ -116,3 +116,32 @@ def test_pinned_tracked_blob_bytes_when_available():
             usedforsecurity=False,
         ).hexdigest()
         assert actual == row["git_blob_sha1"], row["path"]
+
+
+def test_five_expiring_source_byte_receipt_matches_intake():
+    raw = load_manifest(ARCHIVES)
+    receipt = load_manifest(
+        ARCHIVES.with_name("chapter2_amnat_expiring_sources_readback_20261201.json")
+    )
+    assert receipt["source_commit"] == raw["source_commit"]
+    assert receipt["downloaded_and_verified"] == 5
+    assert receipt["total_original_bytes"] == 93291
+    by_id = {
+        r["source"]["artifact_id"]: r
+        for r in raw["files"]
+        if r["source"]["kind"] == "github_actions_artifact"
+    }
+    assert len(by_id) == 5
+    assert {r["artifact_id"] for r in receipt["files"]} == set(by_id)
+    for row in receipt["files"]:
+        source = by_id[row["artifact_id"]]
+        assert row["bytes"] == source["bytes"]
+        assert row["actual_sha256"] == row["expected_sha256"] == source["sha256"]
+        assert row["original_byte_match"] is True and row["zip_crc_pass"] is True
+        assert len(row["member_names"]) == 2
+    assert receipt["remaining_intake_assets_not_freshly_checked"] == 119
+    assert receipt["fresh_founder_raw_shards_recovered"] == 0
+    assert receipt["local_bundle"]["private_copy_redownload_verified"] is False
+    assert receipt["external_deposit"] is False
+    assert receipt["anonymous_reviewer_access_verified"] is False
+    assert receipt["submission_ready"] is False
