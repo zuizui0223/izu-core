@@ -1,0 +1,101 @@
+{
+  "schema": "chapter2_amnat_expiring_source_readback_v1",
+  "date": "2026-12-01",
+  "source_commit": "0a020ed606b4a5448e30e5ea548cd76b6c7f79c5",
+  "parent_intake": "docs/deposit/chapter2_amnat_archive_intake_20261201.json",
+  "status": "FIVE_ORIGINAL_ARTIFACT_BYTES_VERIFIED_PRIVATE_COPY_SAVED",
+  "scope": "Four matched-repeatability endpoint/log ZIPs and one fresh-founder aggregate readout. NOT the 32 unresolved original fresh-founder shards.",
+  "downloaded_and_verified": 5,
+  "total_original_bytes": 93291,
+  "files": [
+    {
+      "artifact_id": 11296974883,
+      "run_id": 37186196843,
+      "relative_path": "matched_repeatability/model3-finite-joint-syndrome-prior_selfing.zip",
+      "bytes": 20212,
+      "expected_sha256": "32478bd9b25da39e65b0b44449232f37556e226a41632cfc75d78804829deb36",
+      "actual_sha256": "32478bd9b25da39e65b0b44449232f37556e226a41632cfc75d78804829deb36",
+      "original_byte_match": true,
+      "zip_crc_pass": true,
+      "member_names": [
+        "finite_prior_selfing.json",
+        "finite_prior_selfing.log"
+      ],
+      "expires_at_utc": "2027-01-02T07:34:27Z"
+    },
+    {
+      "artifact_id": 11297400823,
+      "run_id": 37186196843,
+      "relative_path": "matched_repeatability/model3-finite-joint-syndrome-pollen_discount.zip",
+      "bytes": 20960,
+      "expected_sha256": "a78735cc4aabeb154a4881b436ba66e1a070ef535f753873f8dee06e5df51ad2",
+      "actual_sha256": "a78735cc4aabeb154a4881b436ba66e1a070ef535f753873f8dee06e5df51ad2",
+      "original_byte_match": true,
+      "zip_crc_pass": true,
+      "member_names": [
+        "finite_pollen_discount.json",
+        "finite_pollen_discount.log"
+      ],
+      "expires_at_utc": "2027-01-02T07:34:27Z"
+    },
+    {
+      "artifact_id": 11297775655,
+      "run_id": 37186196843,
+      "relative_path": "matched_repeatability/model3-finite-joint-syndrome-delayed_control.zip",
+      "bytes": 22128,
+      "expected_sha256": "51262c264d46a0ddab1f36749e274e89fc8cee58acd2fb289fc6095137378d16",
+      "actual_sha256": "51262c264d46a0ddab1f36749e274e89fc8cee58acd2fb289fc6095137378d16",
+      "original_byte_match": true,
+      "zip_crc_pass": true,
+      "member_names": [
+        "finite_delayed_control.json",
+        "finite_delayed_control.log"
+      ],
+      "expires_at_utc": "2027-01-02T07:34:27Z"
+    },
+    {
+      "artifact_id": 11298050071,
+      "run_id": 37186196843,
+      "relative_path": "matched_repeatability/model3-finite-joint-syndrome-assurance_cost.zip",
+      "bytes": 23754,
+      "expected_sha256": "265ce87e96804df1876036a970fd368625b4f79bd9c95932dd4397a297c20fc6",
+      "actual_sha256": "265ce87e96804df1876036a970fd368625b4f79bd9c95932dd4397a297c20fc6",
+      "original_byte_match": true,
+      "zip_crc_pass": true,
+      "member_names": [
+        "finite_assurance_cost.json",
+        "finite_assurance_cost.log"
+      ],
+      "expires_at_utc": "2027-01-02T07:34:27Z"
+    },
+    {
+      "artifact_id": 12026417015,
+      "run_id": 38853989138,
+      "relative_path": "fresh_founder_readout/q1-new-founder-registered-complete-readout.zip",
+      "bytes": 6237,
+      "expected_sha256": "c5221caf1295f388a113fe18c059d44dccf139e3ce8782f7a54b96ff38294f0f",
+      "actual_sha256": "c5221caf1295f388a113fe18c059d44dccf139e3ce8782f7a54b96ff38294f0f",
+      "original_byte_match": true,
+      "zip_crc_pass": true,
+      "member_names": [
+        "Q1_FRESH_FOUNDER_REGISTERED_READOUT.json",
+        "Q1_FRESH_FOUNDER_REGISTERED_READOUT.console.txt"
+      ],
+      "expires_at_utc": "2027-01-14T05:05:47Z"
+    }
+  ],
+  "local_bundle": {
+    "filename": "izu_core_amnat_verified_5_source_zips_20261201.zip",
+    "bytes": 99997,
+    "sha256": "02f30bc579be90ac8502d9e488a2024a96764e16a4091f0a18d42e8d6207071f",
+    "inner_original_hashes_rechecked": true,
+    "outer_crc_pass": true,
+    "author_private_library_save_reported_success": true,
+    "private_copy_redownload_verified": false
+  },
+  "remaining_intake_assets_not_freshly_checked": 119,
+  "fresh_founder_raw_shards_recovered": 0,
+  "external_deposit": false,
+  "anonymous_reviewer_access_verified": false,
+  "submission_ready": false
+}
