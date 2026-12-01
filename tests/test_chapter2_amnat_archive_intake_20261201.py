@@ -90,3 +90,29 @@ def test_symlink_is_not_accepted(tmp_path):
         pytest.skip("Symlinks not available")
     m = manifest("link", b"x", "sha256")
     assert check_inventory(m, tmp_path, "relative_path", "sha256")["checks"][0]["status"] == "UNSAFE_SYMLINK"
+
+
+def test_pinned_tracked_blob_bytes_when_available():
+    """Authenticate the snapshot's actual Git blobs, even after a later edit."""
+    import subprocess
+    from scripts.check_chapter2_amnat_archive_intake_20261201 import ROOT
+
+    tracked = load_manifest(TRACKED)
+    rows = inventory(tracked, "path", "git_blob_sha1")
+    if not (ROOT / ".git").exists():
+        pytest.skip("No Git checkout; use the documented pinned-surface verifier")
+    for row in rows:
+        try:
+            blob = subprocess.check_output(
+                ["git", "cat-file", "blob", row["git_blob_sha1"]],
+                cwd=ROOT,
+                stderr=subprocess.PIPE,
+            )
+        except (subprocess.CalledProcessError, FileNotFoundError):
+            pytest.skip("Pinned historical Git blobs not all present; fetch the pinned revision")
+        assert len(blob) == row["bytes"], row["path"]
+        actual = hashlib.sha1(
+            f"blob {len(blob)}\0".encode("ascii") + blob,
+            usedforsecurity=False,
+        ).hexdigest()
+        assert actual == row["git_blob_sha1"], row["path"]
