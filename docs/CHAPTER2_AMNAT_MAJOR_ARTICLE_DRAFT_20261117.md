@@ -159,7 +159,7 @@ Supplementary Table S1 indexes the additional source-specific findings, includin
 
 ## Data and Code Accessibility
 
-The raw model outputs and source code required to reproduce the findings will be provided to the editors and reviewers through a persistent scientific repository with anonymized reviewer access, a comprehensive README and exact source-hash records before submission. No complete external deposit, public data DOI, approved license or reviewer access link is currently asserted. For publication, the final data/code record will require an independently verified publicly accessible DOI.
+The archived fresh-founder Q1 aggregate contains the four crossed 8×8 interaction matrices; all registered means, intervals and setting decisions can be recomputed from it. The original 32 trajectory shards (1,088 paths, including controls) have not been located for renewed verification. Historical admission and retrospective fixed-assurance summaries are therefore distinct from the reproducible aggregate comparison. The full trajectory-level archive is currently incomplete. The remaining original data, code, frozen designs and read-only analysis tools require a comprehensive, anonymized reviewer-accessible deposit and README. No complete external deposit, public data DOI, approved license or reviewer access link is currently asserted.
 
 ## Literature Cited
 

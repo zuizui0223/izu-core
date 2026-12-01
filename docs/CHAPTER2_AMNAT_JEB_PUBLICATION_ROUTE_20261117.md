@@ -4,6 +4,8 @@
 
 > **2026-12-01 source correction and archive boundary:** [Q1 aggregate readback](deposit/CHAPTER2_AMNAT_Q1_AGGREGATE_READBACK_20261201.md) reproduces the registered 3/4 setting result, not the absent original trajectories. The active source separates R1 far-minus-near founder counts from actual-founder-relative changes. The existing `submission/amnat/Manuscript.pdf` predates this wording correction; regenerate and screen the new PDF before submission. Anonymous original-data/code access remains unverified.
 
+> **Current review export:** [Reproducible author-review PDF builder](CHAPTER2_AMNAT_REVIEW_EXPORT_20261201.md) uses the corrected source and the six frozen figure PDFs; old tracked manuscript and supplement PDFs are historical. The current build discloses the original Q1 shard gap. A successful export is not anonymous data access or submission approval.
+
 ## Primary paper and evidence
 
 **Current scientific draft:** [AmNat Major Article](CHAPTER2_AMNAT_MAJOR_ARTICLE_DRAFT_20261117.md). The [anonymous supplementary source tables](CHAPTER2_AMNAT_SUPPLEMENT_SOURCE_TABLES_20261117.md) retain cohort units, original negative outcomes and the distinction between registered and exploratory endpoints. The historical [NEE R1–R5 source](CHAPTER2_NEE_SUPPORTED_RESULTS_ARTICLE_EXTRACT_20261019.md) remains original scientific provenance but is no longer the active upload candidate.
