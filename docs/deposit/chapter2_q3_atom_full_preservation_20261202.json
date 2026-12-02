@@ -1,0 +1,105 @@
+{
+  "schema": "chapter2_q3_atom_full_preservation_20261202_v1",
+  "date": "2026-12-02",
+  "status": "FULL_ORIGINAL_BYTES_VERIFIED_AND_PRIVATE_COPY_RETRIEVED",
+  "supersedes_scope_only": "docs/deposit/chapter2_q3_atom_subset_preservation_20261202.json",
+  "original_release": "atom-cell-inputs-20261011",
+  "original_execution_run": 38120835221,
+  "original_executor": "e331e0fe2c0048f94197f41f34575dbcd77c0377",
+  "read_only_retrieval": {
+    "pr": 667,
+    "head": "b52ddaebb44b38b0832f5b150ae0e65089e2b8f8",
+    "ci_run": 46790327221,
+    "ci_conclusion": "success",
+    "scientific_gate_run": 46790327163,
+    "scientific_gate_conclusion": "success",
+    "temporary_ci_steps_removed": true,
+    "restored_ci_blob": "4d37d0d9cfada5312bbb27c5f08e4c5f5f03e722",
+    "readback_artifact": {
+      "id": 15562085914,
+      "bytes": 1875,
+      "sha256": "a54a67e27eda0c365aa67a3c02f54b4395b8f86bff342687ff9aea98d6d10557"
+    }
+  },
+  "originals": [
+    {
+      "name": "completed_atom_abm_20261011.zip",
+      "release_asset_id": 630963509,
+      "retrieval_artifact_id": 15561637509,
+      "bytes": 389730774,
+      "sha256": "7ae00916ed2cbb38323c3fb9ffc5824de3e8272df1f5a35785842c316191f918",
+      "members": 774,
+      "manifest_entries": 773,
+      "original_size_sha256_crc_pass": true,
+      "all_manifest_entries_match": true,
+      "private_library_saved_and_independent_readback_byte_identical": true
+    },
+    {
+      "name": "remote_atom_inputs_20261011.zip",
+      "release_asset_id": 630069066,
+      "retrieval_artifact_id": 15562105948,
+      "bytes": 148159152,
+      "sha256": "f0fd126f638e1c6bd130e640ce4491b3bb47aac3da1838359a902776c9a4e037",
+      "members": 956,
+      "manifest_entries": 955,
+      "original_size_sha256_crc_pass": true,
+      "all_manifest_entries_match": true,
+      "private_library_saved_and_independent_readback_byte_identical": true
+    }
+  ],
+  "total_original_bytes": 537889926,
+  "total_zip_members": 1730,
+  "total_manifest_entries": 1728,
+  "local_readback": {
+    "receipt_file": "Q3_full_original_verification_20261202.json",
+    "receipt_sha256": "c70ef6f5aac530141f39648b668937f703f341d26ebd14fe8eca181979181cac",
+    "original_ABM_paths": 320,
+    "original_genome_derived_censuses": 64320,
+    "original_density_archives": 30,
+    "contexts": 10,
+    "threshold_event_comparisons": 990,
+    "checkpoint_comparisons": 40,
+    "adjacent_grid_metric_pairs": 20,
+    "adjacent_grid_category_comparisons": 60,
+    "max_saved_mean_disagreement": 0,
+    "max_checkpoint_mass_disagreement": 4.263256414560601e-14,
+    "max_adjacent_grid_metric_disagreement": 0,
+    "ci_readback_matches": true,
+    "primary_threshold": 0.05,
+    "low_supply_matched": [
+      {
+        "founder": "causal_main",
+        "density_order": "assurance_first",
+        "ABM_counts": {
+          "assurance_first": 3,
+          "assurance_only": 15,
+          "investment_first": 6,
+          "investment_only": 1,
+          "near_simultaneous": 1,
+          "neither": 6
+        },
+        "all_32_occupied": true
+      },
+      {
+        "founder": "causal_confirmation",
+        "density_order": "assurance_first",
+        "ABM_counts": {
+          "assurance_first": 2,
+          "assurance_only": 7,
+          "investment_first": 11,
+          "investment_only": 5,
+          "near_simultaneous": 2,
+          "neither": 5
+        },
+        "all_32_occupied": true
+      }
+    ],
+    "scope": "Read-only archived genome-derived means, all archived member hashes and recorded density traces, checkpoint mass and adjacent-grid metrics; not a fresh full-weight quadrature computation or native evolution replay."
+  },
+  "new_biological_updates": 0,
+  "new_density_solver_runs": 0,
+  "independent_new_biological_cohort": false,
+  "external_scientific_deposit": false,
+  "anonymous_reviewer_access_verified": false,
+  "submission_ready": false
+}
