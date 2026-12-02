@@ -48,39 +48,6 @@ jobs:
           path: amnat-review-current/
           if-no-files-found: error
           retention-days: 90
-      # Temporary read-only R5 audit of existing, accessible Actions originals.
-      - name: Authenticate original R5 Actions payload and frozen donor states
-        if: >-
-          github.event_name == 'pull_request' &&
-          github.event.pull_request.head.repo.full_name == github.repository &&
-          github.head_ref == 'archive/r5-original-preservation-20261202' &&
-          matrix.python-version == '3.11'
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          set -eu
-          mkdir -p "$RUNNER_TEMP/r5-original-actions" "$RUNNER_TEMP/r5-donor-actions" r5-preservation-receipt
-          gh run download 39208955029 --repo "$GITHUB_REPOSITORY" --name readaptation-checkpoint-1 --dir "$RUNNER_TEMP/r5-original-actions"
-          for i in 0 8 16 24; do
-            gh run download 39193074847 --repo "$GITHUB_REPOSITORY" --name "q3-confirm160-$i-1" --dir "$RUNNER_TEMP/r5-donor-actions/$i"
-          done
-          git fetch --no-tags origin e66178385e9f09e3f46d5285368aa88439b02811 f7792629b35b07e93ac9c98f8feb4d3894da85eb e2f37f8c88ce045a994f0e2babf530fe4e3e982c
-          git worktree add --detach "$RUNNER_TEMP/r5-frozen-source" e66178385e9f09e3f46d5285368aa88439b02811
-          python -m pip install numpy==2.2.6 scipy==1.15.3
-          git show e2f37f8c88ce045a994f0e2babf530fe4e3e982c:scripts/summarize_readaptation_results_20261019.py > "$RUNNER_TEMP/r5-compare.py"
-          PYTHONPATH="$RUNNER_TEMP/r5-frozen-source" python -P scripts/verify_r5_original_actions_20261202.py
-      - name: Retain R5 verification receipts only
-        if: >-
-          github.event_name == 'pull_request' &&
-          github.event.pull_request.head.repo.full_name == github.repository &&
-          github.head_ref == 'archive/r5-original-preservation-20261202' &&
-          matrix.python-version == '3.11'
-        uses: actions/upload-artifact@v4
-        with:
-          name: r5-preservation-readback-receipts
-          path: r5-preservation-receipt/
-          if-no-files-found: error
-          retention-days: 90
       - name: Run pytest
         run: |
           pytest -q --junitxml=pytest-${{ matrix.python-version }}.xml 2>&1 | tee pytest-${{ matrix.python-version }}.log
