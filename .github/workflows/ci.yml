@@ -48,6 +48,80 @@ jobs:
           path: amnat-review-current/
           if-no-files-found: error
           retention-days: 90
+      # Temporary read-only source retrieval for this exact preservation branch.
+      - name: Retrieve and authenticate the existing Q3 release archives
+        if: >-
+          github.event_name == 'pull_request' &&
+          github.event.pull_request.head.repo.full_name == github.repository &&
+          github.head_ref == 'archive/q3-atom-full-preservation-20261202' &&
+          matrix.python-version == '3.11'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p q3-original-preservation
+          gh release download atom-cell-inputs-20261011 --repo "$GITHUB_REPOSITORY" --pattern completed_atom_abm_20261011.zip --pattern remote_atom_inputs_20261011.zip --dir q3-original-preservation
+          python - <<'PY'
+          import hashlib, json, zipfile
+          from pathlib import Path
+          root = Path("q3-original-preservation")
+          expected = {
+              "completed_atom_abm_20261011.zip": (389730774, "7ae00916ed2cbb38323c3fb9ffc5824de3e8272df1f5a35785842c316191f918"),
+              "remote_atom_inputs_20261011.zip": (148159152, "f0fd126f638e1c6bd130e640ce4491b3bb47aac3da1838359a902776c9a4e037"),
+          }
+          rows = []
+          for name, (size, digest) in expected.items():
+              p = root / name
+              with p.open("rb") as f:
+                  actual = hashlib.file_digest(f, "sha256").hexdigest()
+              if p.stat().st_size != size or actual != digest:
+                  raise ValueError("Original release identity mismatch: " + name)
+              with zipfile.ZipFile(p) as z:
+                  if z.testzip() is not None or len(z.namelist()) != len(set(z.namelist())):
+                      raise ValueError("Corrupt or duplicate archive members")
+                  rows.append({"name": name, "bytes": size, "sha256": digest, "members": len(z.namelist()), "crc_pass": True})
+          (root / "RELEASE_BYTE_RECEIPT.json").write_text(json.dumps({"originals": rows, "scope": "Existing original bytes only", "new_biological_updates": 0, "external_deposit": False}, indent=2) + "\n")
+          PY
+          python -m scripts.audit_chapter2_q3_original320_annual_genomes_20261016 --archive q3-original-preservation/completed_atom_abm_20261011.zip --out q3-original-preservation/Q3_ORIGINAL_GENOME_READBACK.json
+      - name: Retain authenticated Q3 cohort original
+        if: >-
+          github.event_name == 'pull_request' &&
+          github.event.pull_request.head.repo.full_name == github.repository &&
+          github.head_ref == 'archive/q3-atom-full-preservation-20261202' &&
+          matrix.python-version == '3.11'
+        uses: actions/upload-artifact@v4
+        with:
+          name: q3-preserved-completed-original
+          path: q3-original-preservation/completed_atom_abm_20261011.zip
+          compression-level: 0
+          if-no-files-found: error
+          retention-days: 90
+      - name: Retain authenticated Q3 source input original
+        if: >-
+          github.event_name == 'pull_request' &&
+          github.event.pull_request.head.repo.full_name == github.repository &&
+          github.head_ref == 'archive/q3-atom-full-preservation-20261202' &&
+          matrix.python-version == '3.11'
+        uses: actions/upload-artifact@v4
+        with:
+          name: q3-preserved-source-input-original
+          path: q3-original-preservation/remote_atom_inputs_20261011.zip
+          compression-level: 0
+          if-no-files-found: error
+          retention-days: 90
+      - name: Retain Q3 original authentication reports
+        if: >-
+          github.event_name == 'pull_request' &&
+          github.event.pull_request.head.repo.full_name == github.repository &&
+          github.head_ref == 'archive/q3-atom-full-preservation-20261202' &&
+          matrix.python-version == '3.11'
+        uses: actions/upload-artifact@v4
+        with:
+          name: q3-preserved-original-readback
+          path: |
+            q3-original-preservation/RELEASE_BYTE_RECEIPT.json
+            q3-original-preservation/Q3_ORIGINAL_GENOME_READBACK.json
+          if-no-files-found: error
+          retention-days: 90
       - name: Run pytest
         run: |
           pytest -q --junitxml=pytest-${{ matrix.python-version }}.xml 2>&1 | tee pytest-${{ matrix.python-version }}.log
