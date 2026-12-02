@@ -64,7 +64,7 @@ jobs:
           for i in 0 8 16 24; do
             gh run download 39193074847 --repo "$GITHUB_REPOSITORY" --name "q3-confirm160-$i-1" --dir "$RUNNER_TEMP/r5-donor-actions/$i"
           done
-          git fetch --no-tags origin e66178385e9f09e3f46d5285368aa88439b02811 f7792629b35b07e93ac9c98f8feb4d3894da85eb
+          git fetch --no-tags origin e66178385e9f09e3f46d5285368aa88439b02811 f7792629b35b07e93ac9c98f8feb4d3894da85eb e2f37f8c88ce045a994f0e2babf530fe4e3e982c
           git worktree add --detach "$RUNNER_TEMP/r5-frozen-source" e66178385e9f09e3f46d5285368aa88439b02811
           python -m pip install numpy==2.2.6 scipy==1.15.3
           git show e2f37f8c88ce045a994f0e2babf530fe4e3e982c:scripts/summarize_readaptation_results_20261019.py > "$RUNNER_TEMP/r5-compare.py"
