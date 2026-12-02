@@ -1,0 +1,123 @@
+{
+  "schema": "q3_atom_remote_subset_preservation_20261202_v1",
+  "date": "2026-12-02",
+  "status": "AVAILABLE_REMOTE_SUBSET_VERIFIED_FULL_COHORT_PENDING",
+  "source_run": 38120835221,
+  "executor_commit": "e331e0fe2c0048f94197f41f34575dbcd77c0377",
+  "original_artifacts": [
+    {
+      "name": "atom-cell-complete-independent-verification.zip",
+      "artifact_id": 11695717090,
+      "run_id": 38120835221,
+      "bytes": 31560,
+      "sha256": "93fe4e72c28a025507b9f96623589544cd408744453a64e8118db720450d22ec",
+      "crc_pass": true,
+      "expiry_utc": "2027-01-09T07:16:53Z"
+    },
+    {
+      "name": "atom-cell-shard-0.zip",
+      "artifact_id": 11695791561,
+      "run_id": 38120835221,
+      "bytes": 63796361,
+      "sha256": "447b180ad8fb62bd92a417ed1105d34a3d1b26d8d2a8937b1d396353ec48e18c",
+      "crc_pass": true,
+      "expiry_utc": "2027-01-09T07:16:53Z"
+    },
+    {
+      "name": "atom-cell-shard-1.zip",
+      "artifact_id": 11695201679,
+      "run_id": 38120835221,
+      "bytes": 37580369,
+      "sha256": "2ccad02e0fb9bbddcd38cb673b7698bcac91a7a4246bec8a39daaf2d5eb5c7c1",
+      "crc_pass": true,
+      "expiry_utc": "2027-01-09T07:16:53Z"
+    },
+    {
+      "name": "atom-cell-shard-2.zip",
+      "artifact_id": 11695376820,
+      "run_id": 38120835221,
+      "bytes": 41467874,
+      "sha256": "bb1316ef00417b7cc947b2db005dcb22f0f5bca6528f007092ef904e47dbeda3",
+      "crc_pass": true,
+      "expiry_utc": "2027-01-09T07:16:53Z"
+    },
+    {
+      "name": "atom-cell-shard-3.zip",
+      "artifact_id": 11695473289,
+      "run_id": 38120835221,
+      "bytes": 56956139,
+      "sha256": "bb44e3a70084d291eeba1236b0afe4c85315ce6ebf9402f3e7fdd21338495cf3",
+      "crc_pass": true,
+      "expiry_utc": "2027-01-09T07:16:53Z"
+    },
+    {
+      "name": "q3-original320-full-genome-readonly-admission.zip",
+      "artifact_id": 12013992974,
+      "run_id": 38823339694,
+      "bytes": 1973,
+      "sha256": "ed9fa1232493fce63d04449d923ddb393bddd49581477fb7ce945538b9afa452",
+      "crc_pass": true,
+      "expiry_utc": "2027-01-13T23:24:07Z"
+    }
+  ],
+  "original_artifact_bytes": 199834276,
+  "fresh_density_archives_verified": 16,
+  "historical_density_archives": 30,
+  "fresh_ABM_original_paths_verified": 0,
+  "historical_ABM_original_paths": 320,
+  "complete_grid_contexts_freshly_verified": 5,
+  "historical_contexts": 10,
+  "adjacent_grid_pairs_recomputed": 10,
+  "threshold_event_pairs_recomputed": 30,
+  "maximum_metric_disagreement": 0,
+  "maximum_checkpoint_mass_discrepancy": 4.263256414560601e-14,
+  "maximum_founder_mean_discrepancy": 0,
+  "scope": "Read-only original 16 NPZ/receipt pairs: original source and metadata identity, both outer and inner CRC/hash, finite traces, checkpoint weights/census mass, founder means and CDF bounds; rederive all ten available adjacent-grid comparisons and threshold event onsets; no new numerical integration. The remaining 14 density archives and all 320 ABM originals are absent from this subset. A separately authenticated historical 320-genome readback receipt is not fresh access to the raw paths.",
+  "historical_full_readback": {
+    "run_id": 38823339694,
+    "artifact_id": 12013992974,
+    "receipt_sha256": "0e457b18a29a4058ec79609ea97be203925da78525bd80670da3635b1c428c9b",
+    "original_density_archives": 30,
+    "original_ABM_paths": 320,
+    "genome_censuses": 64320,
+    "threshold_events": 990,
+    "checkpoints": 40,
+    "primary_ABM_assurance_first_counts": [
+      3,
+      2
+    ]
+  },
+  "full_source_release": {
+    "tag": "atom-cell-inputs-20261011",
+    "cohort": {
+      "name": "completed_atom_abm_20261011.zip",
+      "asset_id": 630963509,
+      "bytes": 389730774,
+      "sha256": "7ae00916ed2cbb38323c3fb9ffc5824de3e8272df1f5a35785842c316191f918"
+    },
+    "source_inputs": {
+      "name": "remote_atom_inputs_20261011.zip",
+      "asset_id": 630069066,
+      "bytes": 148159152,
+      "sha256": "f0fd126f638e1c6bd130e640ce4491b3bb47aac3da1838359a902776c9a4e037"
+    },
+    "fresh_full_release_bytes_retrieved": false
+  },
+  "private_preservation": {
+    "filename": "izu_core_q3_atom_available_originals_20261202.zip",
+    "bytes": 199869360,
+    "sha256": "459c874c68424a328dc317073e3afade1106d3f8199fba786e3175124b398dbc",
+    "original_zip_members": 6,
+    "audit_members": 2,
+    "private_author_library_saved": true,
+    "private_copy_readback_bytes": 199869360,
+    "private_copy_readback_sha256": "459c874c68424a328dc317073e3afade1106d3f8199fba786e3175124b398dbc",
+    "private_copy_crc_pass": true,
+    "all_six_original_member_hashes_match": true
+  },
+  "new_biological_simulations": 0,
+  "new_density_solver_runs": 0,
+  "external_scientific_deposit": false,
+  "anonymous_reviewer_access_verified": false,
+  "submission_ready": false
+}
