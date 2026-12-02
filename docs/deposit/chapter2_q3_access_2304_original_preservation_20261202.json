@@ -1,0 +1,174 @@
+{
+  "schema": "chapter2_q3_directional_access_original_preservation_20261202_v1",
+  "date": "2026-12-02",
+  "status": "ALL_NINE_ORIGINAL_PROVIDER_SHARDS_AND_TECHNICAL_ZIP_VERIFIED",
+  "source_run": 38312090996,
+  "source_commit": "328548612e93469fcc8663f24548530a57399b9a",
+  "source_manifest_sha256": "4b23f2106d798215c2e466191ac88e6922ef209c909825b9205b75647898afff",
+  "producer_sha256": "cd9779c89c643c9daf4a9c9001ce14dcf5d3cf95300d98f50c4ba3a4d1998fae",
+  "population_source_sha256": "c03fc6fccdf4efb660ece8fa5ee016d4de14f84f3b234dfb6322666b89ec34c1",
+  "original_artifacts": [
+    {
+      "name": "ecological-order-38312090996-shard-0.zip",
+      "artifact_id": 11775480586,
+      "bytes": 21210876,
+      "sha256": "5b850eaad6104f572f56df2a37da00fbc8473503a827703c82f6870a87e9a881",
+      "actual_download_hash_and_crc_match": true,
+      "expires_utc": "2027-01-10T21:40:25Z"
+    },
+    {
+      "name": "ecological-order-38312090996-shard-1.zip",
+      "artifact_id": 11774738460,
+      "bytes": 25105436,
+      "sha256": "bc675e9eb231ec7f6ac4cb7c26a762cd55d75ad8fff51eae0aa8e28568172280",
+      "actual_download_hash_and_crc_match": true,
+      "expires_utc": "2027-01-10T21:40:25Z"
+    },
+    {
+      "name": "ecological-order-38312090996-shard-2.zip",
+      "artifact_id": 11775615340,
+      "bytes": 24011622,
+      "sha256": "3673b1b07ed2742669f1ba43494ba814d7968cb200c6832c62a5a1c1640fe554",
+      "actual_download_hash_and_crc_match": true,
+      "expires_utc": "2027-01-10T21:40:25Z"
+    },
+    {
+      "name": "ecological-order-38312090996-shard-3.zip",
+      "artifact_id": 11775945025,
+      "bytes": 28260780,
+      "sha256": "676e84ff0729ba88dcd91cb161efeb2dc63f10b6679458695c5d2909c017e9c2",
+      "actual_download_hash_and_crc_match": true,
+      "expires_utc": "2027-01-10T21:40:25Z"
+    },
+    {
+      "name": "ecological-order-38312090996-shard-4.zip",
+      "artifact_id": 11775520745,
+      "bytes": 25372222,
+      "sha256": "900d3d22a36fa59241a933b8efc4b2fb8f320e4b25637e592640f31c529314fe",
+      "actual_download_hash_and_crc_match": true,
+      "expires_utc": "2027-01-10T21:40:25Z"
+    },
+    {
+      "name": "ecological-order-38312090996-shard-5.zip",
+      "artifact_id": 11775855549,
+      "bytes": 32701303,
+      "sha256": "b45f10aae6ec8fa437179285eb50cb3b98a35e3cc3e8610f6e8d36358daeb6e8",
+      "actual_download_hash_and_crc_match": true,
+      "expires_utc": "2027-01-10T21:40:25Z"
+    },
+    {
+      "name": "ecological-order-38312090996-shard-6.zip",
+      "artifact_id": 11775785509,
+      "bytes": 29543709,
+      "sha256": "03d9dcc3b7b993fcba9486bb543e01b8dcd75e40bbb0d5684c6cf72292105a42",
+      "actual_download_hash_and_crc_match": true,
+      "expires_utc": "2027-01-10T21:40:25Z"
+    },
+    {
+      "name": "ecological-order-38312090996-shard-7.zip",
+      "artifact_id": 11774659592,
+      "bytes": 33820408,
+      "sha256": "7a304cab06107d3a48d18bd033f07c046dad5c4ecb95eb2a1a4916ebd9d51876",
+      "actual_download_hash_and_crc_match": true,
+      "expires_utc": "2027-01-10T21:40:25Z"
+    },
+    {
+      "name": "ecological-order-38312090996-shard-8.zip",
+      "artifact_id": 11775128472,
+      "bytes": 31634199,
+      "sha256": "35a6c2da91bb02d50806a919777e21a2c855ab55b5fccc95f917a7af7d77bf62",
+      "actual_download_hash_and_crc_match": true,
+      "expires_utc": "2027-01-10T21:40:25Z"
+    },
+    {
+      "name": "ecological-order-technical-38312090996.zip",
+      "artifact_id": 11774977718,
+      "bytes": 117446,
+      "sha256": "16168956513f83626d89414b49f6a49d7d51e72bbd1bc16df8d4b1e1fec22843",
+      "actual_download_hash_and_crc_match": true,
+      "expires_utc": "2027-01-10T21:40:25Z"
+    }
+  ],
+  "original_payload_bytes": 251778001,
+  "scientific_shards": 9,
+  "technical_cases_excluded": 4,
+  "scientific_readback": {
+    "cases": 2304,
+    "annual_census_checks": 463104,
+    "inter_census_transitions": 460800,
+    "genotype_records": 22228992,
+    "I_homolog_parentage_checks": 44236800,
+    "threshold_event_comparisons": 6912,
+    "all_npz_hashes_match_original_completion_receipts": true,
+    "all_population_counts_48": true,
+    "max_annual_mean_disagreement": 0,
+    "max_reproductive_return_disagreement": 5.684341886080802e-14,
+    "max_expected_I_response_disagreement": 6.938893903907228e-18,
+    "original_event_counts": {
+      "assurance_first": 335,
+      "investment_first": 435,
+      "near_simultaneous": 358,
+      "assurance_only": 895,
+      "investment_only": 10,
+      "neither": 271
+    },
+    "low_I_exclusion": {
+      "target": "actual founder mean I minus 0.05",
+      "ever": 1238,
+      "before_single_allele_fixation": 703,
+      "at_fixation": 535,
+      "before_fixation_with_positive_phenotype_variance": 703,
+      "before_fixation_without_original_I_event": 702,
+      "loss_selected_parent_weighting": {
+        "favouring_needed": 315,
+        "opposing_needed": 923,
+        "screened_near_zero": 0,
+        "eligible_first_losses": 1238
+      }
+    },
+    "high_I_exclusion": {
+      "target": "actual founder mean I",
+      "ever": 1455,
+      "before_single_allele_fixation": 758,
+      "at_fixation": 697,
+      "before_original_I_event": 103,
+      "first_exclusion_census_min_max": [
+        7,
+        199
+      ]
+    },
+    "terminal_extinct": 0,
+    "scope": "Reconstructed all annual trait means from saved diploid alleles, reclassified 3 registered source thresholds for all paths, checked both original I homologs against named parent's value and origin, and independently recomputed first-loss conditional parental weighting using the original reproduction equations at the saved parental state. No new population or solver runs. This is retrospective same-cohort support/transition accounting, not a hazard of loss given selection, unique drift fraction, independent confirmation, or ecological recovery trial."
+  },
+  "historical_original_outer_release": {
+    "filename": "ecological_order_actual_github_38312090996.zip",
+    "bytes": 251663558,
+    "sha256": "819741aa4a9f5bc1aaf2dadddbd56b79d158fc9295d07fc3bffe362693fc056a",
+    "retrieved_this_turn": false,
+    "relationship": "New container preserves all nine original provider ZIPs from Actions and additionally the technical ZIP; do not relabel its different outer bytes as the historical outer archive."
+  },
+  "private_preservation": {
+    "filename": "izu_core_q3_access_2304_originals_verified_20261202.zip",
+    "bytes": 252231765,
+    "sha256": "c37f3bb84a48d34c721cacdf1706a39144c84adc8d8425d5823a6c075452e5b0",
+    "original_zip_members": 10,
+    "audit_files": 3,
+    "verification_receipt_sha256": "a98c4a817f9dd40998dbcd2be70230d1759d10d8e6d79e16ea248be6f628defb",
+    "case_table_sha256": "77acd799d56db8b1e37cabac7fc86887d81f8e483239d58291e8fd09e5d7cac6",
+    "audit_script_sha256": "0a2e0d744ce63d3c6483ff94ba2f828bc7910175b6e0f0b92b2adf87df6cf36e",
+    "private_library_saved": true,
+    "retrieved_copy_bytes": 252231765,
+    "retrieved_copy_sha256": "c37f3bb84a48d34c721cacdf1706a39144c84adc8d8425d5823a6c075452e5b0",
+    "retrieved_copy_crc_pass": true,
+    "all_10_original_zip_hashes_match": true
+  },
+  "historical_readouts": [
+    "data/results/directional_access_20261013/READOUT.json",
+    "data/results/low_allele_loss_20261014/extracted/READOUT.json",
+    "docs/audits/CHAPTER2_NEE_HIGH_I_SUPPORT_SOURCE_READOUT_20261017.json"
+  ],
+  "new_biological_updates": 0,
+  "external_deposit": false,
+  "anonymous_reviewer_access_verified": false,
+  "submission_ready": false
+}
