@@ -1,0 +1,473 @@
+{
+  "schema": "chapter2_confirm160_original_actions_preservation_20261202_v1",
+  "date": "2026-12-02",
+  "status": "ALL_ORIGINAL_ACTIONS_PAYLOADS_PRESERVED_AND_ENDPOINTS_RECOMPUTED",
+  "source_run": 39193074847,
+  "source_commit": "f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+  "release_tag": "q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb",
+  "source_actions_artifacts": [
+    {
+      "name": "q3-confirm160-0-1.zip",
+      "id": 12160343838,
+      "bytes": 51283855,
+      "sha256": "094b99287ef494a7894372524edaa762542a916296d5c337db0bc44b5edcf40a",
+      "actual_download_match": true,
+      "all_members_read_crc_pass": true,
+      "expires_utc": "2027-01-17T03:06:19Z"
+    },
+    {
+      "name": "q3-confirm160-1-1.zip",
+      "id": 12161111603,
+      "bytes": 50380803,
+      "sha256": "8cb183fea2011b7dcda7a25f2597b0ad378b217befc82d13a2d1e376a1470e08",
+      "actual_download_match": true,
+      "all_members_read_crc_pass": true,
+      "expires_utc": "2027-01-17T03:06:19Z"
+    },
+    {
+      "name": "q3-confirm160-10-1.zip",
+      "id": 12161191356,
+      "bytes": 50065593,
+      "sha256": "62c976b23f71f6f7ca9a1f3ee675c9d8a56fea90fad6d1f92ba29a3dc6fc758a",
+      "actual_download_match": true,
+      "all_members_read_crc_pass": true,
+      "expires_utc": "2027-01-17T03:06:19Z"
+    },
+    {
+      "name": "q3-confirm160-11-1.zip",
+      "id": 12161341974,
+      "bytes": 51057064,
+      "sha256": "fb6a2fad696bf1b852869b074a9f2c63f35acd5117904b19ff8a7c8608e554c0",
+      "actual_download_match": true,
+      "all_members_read_crc_pass": true,
+      "expires_utc": "2027-01-17T03:06:19Z"
+    },
+    {
+      "name": "q3-confirm160-12-1.zip",
+      "id": 12161335988,
+      "bytes": 51268812,
+      "sha256": "ef627da1458a71acf79589b23863c43299c6543ffaefa91269073491d5752abb",
+      "actual_download_match": true,
+      "all_members_read_crc_pass": true,
+      "expires_utc": "2027-01-17T03:06:19Z"
+    },
+    {
+      "name": "q3-confirm160-13-1.zip",
+      "id": 12161038213,
+      "bytes": 49730079,
+      "sha256": "0b663fd92bc0a5d043515bb5df5432d4ccc06f30e6ac3c5f8aeab5961821204d",
+      "actual_download_match": true,
+      "all_members_read_crc_pass": true,
+      "expires_utc": "2027-01-17T03:06:19Z"
+    },
+    {
+      "name": "q3-confirm160-14-1.zip",
+      "id": 12160702752,
+      "bytes": 51530159,
+      "sha256": "6a92752a0311dcb1ce0ad83e7a8e8134dcebc532e8562f0aad1778ab6fab1a3a",
+      "actual_download_match": true,
+      "all_members_read_crc_pass": true,
+      "expires_utc": "2027-01-17T03:06:19Z"
+    },
+    {
+      "name": "q3-confirm160-15-1.zip",
+      "id": 12160684564,
+      "bytes": 48692601,
+      "sha256": "b160600e18907cf6154cfe77b79be67a3b979f4cbdbcd46028cdb75c81707497",
+      "actual_download_match": true,
+      "all_members_read_crc_pass": true,
+      "expires_utc": "2027-01-17T03:06:19Z"
+    },
+    {
+      "name": "q3-confirm160-16-1.zip",
+      "id": 12160324858,
+      "bytes": 49032291,
+      "sha256": "e7578fbea5768177175b47868fe54e0ba4e4dc747be1e6387e955ab687c3e4a0",
+      "actual_download_match": true,
+      "all_members_read_crc_pass": true,
+      "expires_utc": "2027-01-17T03:06:19Z"
+    },
+    {
+      "name": "q3-confirm160-17-1.zip",
+      "id": 12160884513,
+      "bytes": 48891380,
+      "sha256": "11b5e0fffe7e0545fa7ed2339642cc5332255b51e7f9d13f7819e7331a357f5a",
+      "actual_download_match": true,
+      "all_members_read_crc_pass": true,
+      "expires_utc": "2027-01-17T03:06:19Z"
+    },
+    {
+      "name": "q3-confirm160-18-1.zip",
+      "id": 12161810133,
+      "bytes": 48356299,
+      "sha256": "3853bf3afff3101d259f4dec3b432ff177c2b2dc655633d3137e9b84ea123239",
+      "actual_download_match": true,
+      "all_members_read_crc_pass": true,
+      "expires_utc": "2027-01-17T03:06:19Z"
+    },
+    {
+      "name": "q3-confirm160-19-1.zip",
+      "id": 12161725309,
+      "bytes": 49959774,
+      "sha256": "b5fe591585a0a61044f2e82ffefb2632749ea0e3460349f5ce3a0014e43db246",
+      "actual_download_match": true,
+      "all_members_read_crc_pass": true,
+      "expires_utc": "2027-01-17T03:06:19Z"
+    },
+    {
+      "name": "q3-confirm160-2-1.zip",
+      "id": 12160648867,
+      "bytes": 48993103,
+      "sha256": "fe2fabe5571e7084736a63a5acaa3d1d590dc0289e1910c3e425a04e975a1130",
+      "actual_download_match": true,
+      "all_members_read_crc_pass": true,
+      "expires_utc": "2027-01-17T03:06:19Z"
+    },
+    {
+      "name": "q3-confirm160-20-1.zip",
+      "id": 12161073850,
+      "bytes": 49882758,
+      "sha256": "bb2e3d8c2e8664f08199bd1670091b4b13708df4f2653f3b24ab305caee76816",
+      "actual_download_match": true,
+      "all_members_read_crc_pass": true,
+      "expires_utc": "2027-01-17T03:06:19Z"
+    },
+    {
+      "name": "q3-confirm160-21-1.zip",
+      "id": 12161421011,
+      "bytes": 48479755,
+      "sha256": "0a86f3de60b6023920392df4a2f7a674e65f2638108c1e180aa0741c7bab201d",
+      "actual_download_match": true,
+      "all_members_read_crc_pass": true,
+      "expires_utc": "2027-01-17T03:06:19Z"
+    },
+    {
+      "name": "q3-confirm160-22-1.zip",
+      "id": 12161357847,
+      "bytes": 49771073,
+      "sha256": "1d95d3f995b2c0ae48b4cbcb0d8a6620fc3436464a3f38440bda4022e920cf25",
+      "actual_download_match": true,
+      "all_members_read_crc_pass": true,
+      "expires_utc": "2027-01-17T03:06:19Z"
+    },
+    {
+      "name": "q3-confirm160-23-1.zip",
+      "id": 12161875618,
+      "bytes": 50196386,
+      "sha256": "0f135afafbc363970c1e44716edea07edb9041cd4e7ee4cc935716ab6e2dc59e",
+      "actual_download_match": true,
+      "all_members_read_crc_pass": true,
+      "expires_utc": "2027-01-17T03:06:19Z"
+    },
+    {
+      "name": "q3-confirm160-24-1.zip",
+      "id": 12161671631,
+      "bytes": 49762663,
+      "sha256": "61493c7cda3eeba39fc697273a82fdecd1934b2bd789625f41750b85ebb75347",
+      "actual_download_match": true,
+      "all_members_read_crc_pass": true,
+      "expires_utc": "2027-01-17T03:06:19Z"
+    },
+    {
+      "name": "q3-confirm160-25-1.zip",
+      "id": 12161621993,
+      "bytes": 49201061,
+      "sha256": "72c0598842d970fe83b5253b64693a2e0d07261dc6142295e28e9de380c0ff93",
+      "actual_download_match": true,
+      "all_members_read_crc_pass": true,
+      "expires_utc": "2027-01-17T03:06:19Z"
+    },
+    {
+      "name": "q3-confirm160-26-1.zip",
+      "id": 12160994577,
+      "bytes": 48144224,
+      "sha256": "25e40f5c8d5cf4c0cd699cacf7c9a7a97b62624ff53372337990b394d65877a6",
+      "actual_download_match": true,
+      "all_members_read_crc_pass": true,
+      "expires_utc": "2027-01-17T03:06:19Z"
+    },
+    {
+      "name": "q3-confirm160-27-1.zip",
+      "id": 12161816210,
+      "bytes": 50442475,
+      "sha256": "0e6e59015052dbe3b8759cecbe3d351dca8c154a2876737b660dd29b8dc27308",
+      "actual_download_match": true,
+      "all_members_read_crc_pass": true,
+      "expires_utc": "2027-01-17T03:06:19Z"
+    },
+    {
+      "name": "q3-confirm160-28-1.zip",
+      "id": 12161058090,
+      "bytes": 49848192,
+      "sha256": "f2b0d310ead90667af5fc693b6b8ea9dfa229a842fd8360dcf255f91f689a63e",
+      "actual_download_match": true,
+      "all_members_read_crc_pass": true,
+      "expires_utc": "2027-01-17T03:06:19Z"
+    },
+    {
+      "name": "q3-confirm160-29-1.zip",
+      "id": 12161657264,
+      "bytes": 49704239,
+      "sha256": "db9927aa6655ffdb67c5b13b06d020db5c6aad6c55525016f8ad35aef1fede06",
+      "actual_download_match": true,
+      "all_members_read_crc_pass": true,
+      "expires_utc": "2027-01-17T03:06:19Z"
+    },
+    {
+      "name": "q3-confirm160-3-1.zip",
+      "id": 12160673762,
+      "bytes": 49191541,
+      "sha256": "b72b9e2933ffe16cab6f5a6cef01fbc000a290ceeab1ef164fac33c2810e4a0f",
+      "actual_download_match": true,
+      "all_members_read_crc_pass": true,
+      "expires_utc": "2027-01-17T03:06:19Z"
+    },
+    {
+      "name": "q3-confirm160-30-1.zip",
+      "id": 12162020500,
+      "bytes": 49960022,
+      "sha256": "eb24ac24761203ca773cf4a21614bc0b1f41a76eae27f48ecb7ce3e1ad4a7a46",
+      "actual_download_match": true,
+      "all_members_read_crc_pass": true,
+      "expires_utc": "2027-01-17T03:06:19Z"
+    },
+    {
+      "name": "q3-confirm160-31-1.zip",
+      "id": 12161043390,
+      "bytes": 49799908,
+      "sha256": "8fe020591980da616e56f4910d1237b01498ccf6eca7dd2caeef4e95d298bac4",
+      "actual_download_match": true,
+      "all_members_read_crc_pass": true,
+      "expires_utc": "2027-01-17T03:06:19Z"
+    },
+    {
+      "name": "q3-confirm160-4-1.zip",
+      "id": 12161077076,
+      "bytes": 49717851,
+      "sha256": "6fd52667ae25a269b077d84cd812f5dad1a2442799b60fa0f100b98ca844eb14",
+      "actual_download_match": true,
+      "all_members_read_crc_pass": true,
+      "expires_utc": "2027-01-17T03:06:19Z"
+    },
+    {
+      "name": "q3-confirm160-5-1.zip",
+      "id": 12160398392,
+      "bytes": 49208014,
+      "sha256": "92f5af48df0465908115ec65f6b65ea162238e38aeebe4646bb983d8448a0d18",
+      "actual_download_match": true,
+      "all_members_read_crc_pass": true,
+      "expires_utc": "2027-01-17T03:06:19Z"
+    },
+    {
+      "name": "q3-confirm160-6-1.zip",
+      "id": 12161246349,
+      "bytes": 49799195,
+      "sha256": "b98ca8eba83a4e8f82a109218b8079f719d33f06c74b834e84adedb4b0fd0ec6",
+      "actual_download_match": true,
+      "all_members_read_crc_pass": true,
+      "expires_utc": "2027-01-17T03:06:19Z"
+    },
+    {
+      "name": "q3-confirm160-7-1.zip",
+      "id": 12160891481,
+      "bytes": 48195006,
+      "sha256": "d2497af545878087025b6d62c8f395f9c8b43249a4c3bf0b541a952fe3a6289a",
+      "actual_download_match": true,
+      "all_members_read_crc_pass": true,
+      "expires_utc": "2027-01-17T03:06:19Z"
+    },
+    {
+      "name": "q3-confirm160-8-1.zip",
+      "id": 12160758826,
+      "bytes": 48992304,
+      "sha256": "0de57b300a2711b0d2aa04cbd51f1ff14a558751ebf1e7013cb4b71c378d7cdc",
+      "actual_download_match": true,
+      "all_members_read_crc_pass": true,
+      "expires_utc": "2027-01-17T03:06:19Z"
+    },
+    {
+      "name": "q3-confirm160-9-1.zip",
+      "id": 12160818850,
+      "bytes": 50304003,
+      "sha256": "8c218049bc4b8345251b2ab6f05c9d0f045b95188ed4ee96f7978be5cbff3ef2",
+      "actual_download_match": true,
+      "all_members_read_crc_pass": true,
+      "expires_utc": "2027-01-17T03:06:19Z"
+    },
+    {
+      "name": "q3-confirm160-summary.zip",
+      "id": 12161199381,
+      "bytes": 13913101,
+      "sha256": "a83e5aae7c067b27f2b0c6320fcf4157764e70efd7dfc5bdd251e94209e82075",
+      "actual_download_match": true,
+      "all_members_read_crc_pass": true,
+      "expires_utc": "2027-01-17T03:06:19Z"
+    }
+  ],
+  "original_actions_bytes": 1603755584,
+  "release_inventory": {
+    "known": 97,
+    "byte_identical_companions_recovered": 65,
+    "raw_release_outer_zips_freshly_retrieved": 0,
+    "all_153600_original_raw_npz_payloads_match_seals": true,
+    "reason": "Original Actions artifacts contain the full original NPZ states and original seal/hash/summary bytes, but are not the separately packed draft-release ZIP_STORED containers. Preserve original Actions bytes; no claim of recovering exact outer release packaging."
+  },
+  "readback": {
+    "crossings": 25600,
+    "original_snapshot_files": 153600,
+    "stored_genotype_states": 6553600,
+    "unique_updates": 6400000,
+    "all_founder_fork_counts_and_alleles_match": true,
+    "all_annual_high_I_low_A_traces_match": true,
+    "all_registered_input_arrays_match": true,
+    "arms": {
+      "evolving_B4p5": {
+        "alive": 25118,
+        "alive_accessible": 9245,
+        "genetic_first": 16018,
+        "extinction_first": 337
+      },
+      "evolving_B8": {
+        "alive": 25600,
+        "alive_accessible": 9600,
+        "genetic_first": 16000,
+        "extinction_first": 0
+      },
+      "fixed_B4p5": {
+        "alive": 1385,
+        "alive_accessible": 140,
+        "genetic_first": 12896,
+        "extinction_first": 12564
+      },
+      "fixed_B8": {
+        "alive": 25600,
+        "alive_accessible": 11732,
+        "genetic_first": 13868,
+        "extinction_first": 0
+      }
+    },
+    "primary": [
+      {
+        "name": "genetic_loss",
+        "estimate": 0.08328125,
+        "interval": [
+          0.06693910160550065,
+          0.09962339839449935
+        ],
+        "classification": "positive"
+      },
+      {
+        "name": "survival_interaction",
+        "estimate": 0.9270703125,
+        "interval": [
+          0.9204959170568461,
+          0.933644707943154
+        ],
+        "classification": "positive"
+      }
+    ],
+    "joint_positive": true,
+    "epsilon_counts": [
+      {
+        "epsilon": 0,
+        "fixed": 13868,
+        "evolving": 16000
+      },
+      {
+        "epsilon": 0.005,
+        "fixed": 12461,
+        "evolving": 14662
+      },
+      {
+        "epsilon": 0.01,
+        "fixed": 10877,
+        "evolving": 13047
+      },
+      {
+        "epsilon": 0.02,
+        "fixed": 9457,
+        "evolving": 11589
+      },
+      {
+        "epsilon": 0.05,
+        "fixed": 9257,
+        "evolving": 11393
+      }
+    ],
+    "scope": "Original ZIP bytes and complete stored NPZ byte identity checked, allele/count/meta fields read to reproduce endpoints; not another complete source/origin/pedigree audit or biological replay. Existing October independent full audit remains authoritative for those additional checks."
+  },
+  "private_preservation": {
+    "part_count": 8,
+    "original_members": 33,
+    "total_bytes": 1603759706,
+    "parts": [
+      {
+        "filename": "izu_core_confirm160_original_actions_part01_of08.zip",
+        "bytes": 213763023,
+        "sha256": "27511434053139fe09fdb36d4439ba89be2c443aeff1549aeb477ed30c15c19d",
+        "private_copy_readback_match": true,
+        "original_member_count": 5
+      },
+      {
+        "filename": "izu_core_confirm160_original_actions_part02_of08.zip",
+        "bytes": 196920560,
+        "sha256": "226cf6388532cf89cc01d3c028a80605788af0b12726fae9cb2fca9ffe3b71f2",
+        "private_copy_readback_match": true,
+        "original_member_count": 4
+      },
+      {
+        "filename": "izu_core_confirm160_original_actions_part03_of08.zip",
+        "bytes": 200419462,
+        "sha256": "ce8b61121c86078a8a67a158a92ead5722206ef903da7ca4e8c869ea7076d37b",
+        "private_copy_readback_match": true,
+        "original_member_count": 4
+      },
+      {
+        "filename": "izu_core_confirm160_original_actions_part04_of08.zip",
+        "bytes": 201222153,
+        "sha256": "9f9798117a4c45f7009233d208c119a15fc73f2c4bdcab9f1cf8a8f60229d2a1",
+        "private_copy_readback_match": true,
+        "original_member_count": 4
+      },
+      {
+        "filename": "izu_core_confirm160_original_actions_part05_of08.zip",
+        "bytes": 196240246,
+        "sha256": "061661c32133852cfc0c7ca263b4eba56f3eec933d9a0086564da33ef47b498e",
+        "private_copy_readback_match": true,
+        "original_member_count": 4
+      },
+      {
+        "filename": "izu_core_confirm160_original_actions_part06_of08.zip",
+        "bytes": 198330474,
+        "sha256": "8260bdc16b55d9c7fe45a6641dd8770daceb132dcbbd5e3b6056b6b51796d569",
+        "private_copy_readback_match": true,
+        "original_member_count": 4
+      },
+      {
+        "filename": "izu_core_confirm160_original_actions_part07_of08.zip",
+        "bytes": 197550925,
+        "sha256": "b7925a72bc818470318674cb6e3f89d68a23e1d5dc2ec9f34c45b657c1c0adae",
+        "private_copy_readback_match": true,
+        "original_member_count": 4
+      },
+      {
+        "filename": "izu_core_confirm160_original_actions_part08_of08.zip",
+        "bytes": 199312863,
+        "sha256": "c088c093455223674a698081a766e8658eaac8c22db64423d9bbcef64463324c",
+        "private_copy_readback_match": true,
+        "original_member_count": 4
+      }
+    ],
+    "all_parts_and_original_members_readback_sha256_crc_match": true,
+    "verification_receipt_sha256": "9e6872990a97346bfff191c6174440e1f49c8aeb20d3a592c11277c00eb9e816",
+    "bundle_manifest_sha256": "817c5d52f418d33e14d35f2bda228b12ddaa1dd23c476815cda10474d43867fe",
+    "release_identity_map_sha256": "201b22aafdee11fa6298a0e90d976e1a6071ac2d806a46beb6ab6ac079ccb546",
+    "private_library_readback_receipt_sha256": "2dd708824d156dcd1d21e68b89781248171606953d6ba4490a9aabaa7ed7592a",
+    "executed_verifier_sha256": "278a2ce6ea6c1e0c248d09a602783ca729f08c20b1228c6715324f5122467442",
+    "bundler_sha256": "56cac2eff130bfb0b48ac61bb4ebb7716cd2556ba28f9376505910f5fa188719"
+  },
+  "new_biological_updates": 0,
+  "external_deposit": false,
+  "anonymous_reviewer_access_verified": false,
+  "submission_ready": false
+}
