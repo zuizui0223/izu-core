@@ -48,6 +48,97 @@ jobs:
           path: amnat-review-current/
           if-no-files-found: error
           retention-days: 90
+      # Temporary source-only R5 preservation check, no native simulation.
+      - name: Authenticate original R5 and original donor archives
+        if: >-
+          github.event_name == 'pull_request' &&
+          github.event.pull_request.head.repo.full_name == github.repository &&
+          github.head_ref == 'archive/r5-original-preservation-20261202' &&
+          matrix.python-version == '3.11'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          mkdir -p "$RUNNER_TEMP/r5-original-release" "$RUNNER_TEMP/r5-donors" r5-preservation-receipt
+          gh release download readaptation-e6617838-20261019 --repo "$GITHUB_REPOSITORY" --pattern readaptation-checkpoint-1.zip --pattern 'admitted-interval-differences.json' --pattern artifact-metadata.json --pattern independent-audit-receipt.json --pattern independent-raw-audit.json --pattern release-readback-receipt.json --pattern run-metadata.json --pattern strict-comparison-failure.json --pattern SUMMARY.json --dir "$RUNNER_TEMP/r5-original-release"
+          for i in 0 8 16 24; do
+            gh release download q3-confirm160-f7792629b35b07e93ac9c98f8feb4d3894da85eb --repo "$GITHUB_REPOSITORY" --pattern "raw-shard-$i.zip" --pattern "seal-$i.json" --dir "$RUNNER_TEMP/r5-donors"
+          done
+          git fetch --no-tags origin e66178385e9f09e3f46d5285368aa88439b02811 f7792629b35b07e93ac9c98f8feb4d3894da85eb
+          git worktree add --detach "$RUNNER_TEMP/r5-frozen-source" e66178385e9f09e3f46d5285368aa88439b02811
+          python -m pip install numpy==2.2.6 scipy==1.15.3
+          python - <<'PY'
+          import hashlib,json,os,zipfile
+          from pathlib import Path,PurePosixPath
+          root=Path(os.environ['RUNNER_TEMP'])
+          release=root/'r5-original-release'
+          receipt=json.loads(Path('docs/deposit/chapter2_r5_original_preservation_20261202.json').read_text())
+          expected={r['name']:r for r in receipt['original_release_inventory']}
+          assert set(expected)=={p.name for p in release.iterdir()}
+          def sha(p):
+              with p.open('rb') as f: return hashlib.file_digest(f,'sha256').hexdigest()
+          for name,row in expected.items():
+              p=release/name
+              assert p.stat().st_size==row['bytes'] and sha(p)==row['sha256'],name
+          pins=json.loads(Path('docs/audits/CHAPTER2_CONFIRM160_ASSET_SHA256_20261019.json').read_text())
+          donors=root/'r5-donors'
+          donor_names={f'{prefix}-{i}.{ext}' for i in (0,8,16,24) for prefix,ext in [('raw-shard','zip'),('seal','json')]}
+          assert {p.name for p in donors.iterdir()}==donor_names
+          for name in donor_names: assert sha(donors/name)==pins[name],name
+          with zipfile.ZipFile(release/'readaptation-checkpoint-1.zip') as z:
+              names=z.namelist()
+              assert len(names)==len(set(names)) and z.testzip() is None
+              for name in names:
+                  p=PurePosixPath(name)
+                  assert p.parts and p.parts[0]=='campaign' and not p.is_absolute() and '..' not in p.parts and '\\' not in name
+                  mode=(z.getinfo(name).external_attr>>16)&0o170000
+                  assert mode in (0,0o040000,0o100000)
+              z.extractall(root/'r5-extracted')
+          assert sha(root/'r5-extracted/campaign/SUMMARY.json')==expected['SUMMARY.json']['sha256']
+          Path('r5-preservation-receipt/byte_admission.json').write_text(json.dumps({'release_files_verified':len(expected),'release_original_bytes':sum(x['bytes'] for x in expected.values()),'release_inventory':list(expected.values()),'donor_release_files_verified':len(donor_names),'donor_files':{name:pins[name] for name in sorted(donor_names)},'original_archive_crc_pass':True,'new_biological_updates':0},indent=2)+'\n')
+          PY
+          PYTHONPATH="$RUNNER_TEMP/r5-frozen-source" python -P - <<'PY'
+          import hashlib,json,os,sys
+          from pathlib import Path
+          root=Path(os.environ['RUNNER_TEMP'])
+          frozen=root/'r5-frozen-source'
+          sys.path.insert(0,str(frozen))
+          from scripts.audit_readaptation_raw_20261019 import audit_archive
+          from scripts.readaptation_contract_20261019 import load_contract
+          from scripts.summarize_readaptation_results_20261019 import compare_readback
+          campaign=root/'r5-extracted/campaign'
+          release=root/'r5-original-release'
+          result=audit_archive(campaign,load_contract(),source_directory=root/'r5-donors')
+          assert result['status']=='PASS_ARCHIVE_AND_SOURCE_LINEAGE'
+          assert result['allocated']==10240 and result['cohorts']==64 and len(result['groups'])==320
+          assert result['cohort_source_audit']['cohorts']==64 and result['cohort_source_audit']['donors']==32
+          old=json.loads((release/'independent-raw-audit.json').read_text())
+          producer=json.loads((campaign/'SUMMARY.json').read_text())
+          replay=producer.pop('same_implementation_replay')
+          diffs=compare_readback(result,old)
+          diffs2=compare_readback(result,producer)
+          rows=[]
+          for policy in ('fixed','evolving'):
+              for destination in range(5):
+                  groups=[g for g in result['groups'] if g['key'][2]==policy and g['key'][4]==destination]
+                  assert len(groups)==32 and all(g['repeats']==32 for g in groups)
+                  rows.append(dict(policy=policy,destination=destination,allocated=1024,occupied=sum(g['occupancy']['count'] for g in groups),I_positive=sum(g['directions']['I']['positive']['count'] for g in groups),high_I_terminal_support=sum(r['rows'][0]['final_I_support'] is True for g in groups for r in g['support_by_repeat']),low_A_terminal_support=sum(r['rows'][0]['final_A_support'] is True for g in groups for r in g['support_by_repeat'])))
+          receipt=dict(status='PASS_R5_ORIGINAL_BYTES_AND_FROZEN_RAW_READBACK',allocated=result['allocated'],cohorts=result['cohorts'],donors=32,groups=320,source_admission=result['source_admission'],all_non_interval_fields_exact=True,interval_differences_vs_historical=len(diffs),maximum_difference_vs_historical=max((x['absolute_difference'] for x in diffs),default=0),interval_differences_vs_producer=len(diffs2),maximum_difference_vs_producer=max((x['absolute_difference'] for x in diffs2),default=0),interval_tolerance=1e-12,tables=rows,new_biological_updates=0,new_replay=False,external_deposit=False,submission_ready=False)
+          Path('r5-preservation-receipt/raw_readback.json').write_text(json.dumps(receipt,indent=2)+'\n')
+          print(json.dumps({k:v for k,v in receipt.items() if k!='tables'}))
+          PY
+      - name: Retain R5 verification receipts only
+        if: >-
+          github.event_name == 'pull_request' &&
+          github.event.pull_request.head.repo.full_name == github.repository &&
+          github.head_ref == 'archive/r5-original-preservation-20261202' &&
+          matrix.python-version == '3.11'
+        uses: actions/upload-artifact@v4
+        with:
+          name: r5-preservation-readback-receipts
+          path: r5-preservation-receipt/
+          if-no-files-found: error
+          retention-days: 90
       - name: Run pytest
         run: |
           pytest -q --junitxml=pytest-${{ matrix.python-version }}.xml 2>&1 | tee pytest-${{ matrix.python-version }}.log
