@@ -1,6 +1,6 @@
 {
   "schema": "r5_original_preservation_20261202_v1",
-  "status": "ORIGINAL_ACTIONS_ARTIFACT_SAVED_PRIVATE_LIBRARY_PENDING_FRESH_BYTE_AND_RAW_READBACK",
+  "status": "ALL_10240_ORIGINAL_ACTIONS_PATHS_READBACK_PASSED_PRIVATE_COPY_BYTE_CHECK_PENDING",
   "date": "2026-12-02",
   "source": {
     "run": 39208955029,
@@ -17,7 +17,7 @@
     "readback_materialized": true,
     "readback_size_bytes": 370674547,
     "independent_sha256_crc_verified": false,
-    "limitation": "Local execution environment returned ClientError; only materialized size checked. No fresh local hash or content audit claimed."
+    "limitation": "Local compute service remains unavailable (ClientError); private copy was re-materialized at the correct byte count, but its SHA-256 and CRC have not been independently read back."
   },
   "original_release_inventory": [
     {
@@ -82,8 +82,141 @@
     "interval_tolerance": 1e-12
   },
   "fresh_raw_audit": {
-    "status": "PENDING",
-    "scope": "Read-only original release byte verification, original donor lineage and archive arithmetic using frozen reader; no future rerun."
+    "status": "PASS_R5_ACTIONS_PAYLOAD_AND_FROZEN_RAW_READBACK",
+    "allocated": 10240,
+    "cohorts": 64,
+    "donors": 32,
+    "groups": 320,
+    "donor_shards": [
+      0,
+      8,
+      16,
+      24
+    ],
+    "donor_release_outer_zips_retrieved": 0,
+    "producer_summary_sha256": "e6d2cef5cc8963a5debd37b9ad325181becabfefa6d05e43b6ffc0f2b2fe2b03",
+    "all_non_interval_fields_exact": true,
+    "interval_differences_vs_producer": 0,
+    "max_interval_difference": 0,
+    "interval_tolerance": 1e-12,
+    "tables": [
+      {
+        "policy": "fixed",
+        "destination": 0,
+        "allocated": 1024,
+        "occupied": 704,
+        "I_positive": 27,
+        "high_I_terminal_support": 576,
+        "low_A_terminal_support": 320
+      },
+      {
+        "policy": "fixed",
+        "destination": 1,
+        "allocated": 1024,
+        "occupied": 1024,
+        "I_positive": 109,
+        "high_I_terminal_support": 768,
+        "low_A_terminal_support": 718
+      },
+      {
+        "policy": "fixed",
+        "destination": 2,
+        "allocated": 1024,
+        "occupied": 961,
+        "I_positive": 108,
+        "high_I_terminal_support": 758,
+        "low_A_terminal_support": 581
+      },
+      {
+        "policy": "fixed",
+        "destination": 3,
+        "allocated": 1024,
+        "occupied": 1024,
+        "I_positive": 105,
+        "high_I_terminal_support": 768,
+        "low_A_terminal_support": 779
+      },
+      {
+        "policy": "fixed",
+        "destination": 4,
+        "allocated": 1024,
+        "occupied": 1021,
+        "I_positive": 113,
+        "high_I_terminal_support": 768,
+        "low_A_terminal_support": 689
+      },
+      {
+        "policy": "evolving",
+        "destination": 0,
+        "allocated": 1024,
+        "occupied": 1024,
+        "I_positive": 29,
+        "high_I_terminal_support": 734,
+        "low_A_terminal_support": 0
+      },
+      {
+        "policy": "evolving",
+        "destination": 1,
+        "allocated": 1024,
+        "occupied": 1024,
+        "I_positive": 101,
+        "high_I_terminal_support": 766,
+        "low_A_terminal_support": 0
+      },
+      {
+        "policy": "evolving",
+        "destination": 2,
+        "allocated": 1024,
+        "occupied": 1024,
+        "I_positive": 95,
+        "high_I_terminal_support": 762,
+        "low_A_terminal_support": 0
+      },
+      {
+        "policy": "evolving",
+        "destination": 3,
+        "allocated": 1024,
+        "occupied": 1024,
+        "I_positive": 115,
+        "high_I_terminal_support": 768,
+        "low_A_terminal_support": 0
+      },
+      {
+        "policy": "evolving",
+        "destination": 4,
+        "allocated": 1024,
+        "occupied": 1024,
+        "I_positive": 108,
+        "high_I_terminal_support": 767,
+        "low_A_terminal_support": 0
+      }
+    ],
+    "fresh_release_companion_files_retrieved": 0,
+    "original_actions_zip_outer_hash_rechecked": false,
+    "source_admission": true,
+    "new_biological_updates": 0,
+    "new_replay": false,
+    "external_deposit": false,
+    "submission_ready": false,
+    "scope": "Frozen source-only audit of original Actions-extracted payloads; donor lineage admitted from sealed original Q4 snapshots. Exact comparison with original producer SUMMARY. No assertion of re-download of inaccessible draft-release companions or independent outer ZIP hash.",
+    "workflow_run": 46835574490,
+    "job_id": 143303169840,
+    "verified_head": "632a4fb43f1b33912a6dfe5a45b90757bf4bddda",
+    "scientific_gate_run": 46835574517,
+    "receipt_artifact": {
+      "id": 15583143017,
+      "bytes": 1198,
+      "sha256": "0bb2f6cb03ad74a00ebde9e3064c185db1e91f1418cdae7a755d8b88b6031cd0",
+      "private_library_saved": true
+    },
+    "original_release_companion_status": "Only the matching producer SUMMARY was authenticated inside the original Actions payload; eight standalone audit/metadata companions have not been freshly retrieved.",
+    "failed_first_attempt": {
+      "run": 46828223528,
+      "reason": "draft release not found",
+      "remedy": "use original Actions payloads without changing permissions"
+    },
+    "temporary_ci_removed": true,
+    "restored_ci_blob": "4d37d0d9cfada5312bbb27c5f08e4c5f5f03e722"
   },
   "new_biological_updates": 0,
   "external_deposit": false,
