@@ -1,0 +1,92 @@
+{
+  "schema": "r5_original_preservation_20261202_v1",
+  "status": "ORIGINAL_ACTIONS_ARTIFACT_SAVED_PRIVATE_LIBRARY_PENDING_FRESH_BYTE_AND_RAW_READBACK",
+  "date": "2026-12-02",
+  "source": {
+    "run": 39208955029,
+    "commit": "e66178385e9f09e3f46d5285368aa88439b02811",
+    "artifact_id": 12168641903,
+    "name": "readaptation-checkpoint-1.zip",
+    "bytes": 370674547,
+    "sha256": "3a8014a0706daec862a9dad46a1a211a4032e7872d2dbbc8022222de58cc1399",
+    "release_tag": "readaptation-e6617838-20261019",
+    "expires_utc": "2027-01-17T06:16:23Z"
+  },
+  "library": {
+    "saved": true,
+    "readback_materialized": true,
+    "readback_size_bytes": 370674547,
+    "independent_sha256_crc_verified": false,
+    "limitation": "Local execution environment returned ClientError; only materialized size checked. No fresh local hash or content audit claimed."
+  },
+  "original_release_inventory": [
+    {
+      "name": "admitted-interval-differences.json",
+      "bytes": 85622,
+      "sha256": "bd041b0b82e3f41a1bb9289eb5403cc49d1fe93d66d2588cc4dce2731e1f64db",
+      "asset_id": 655608160
+    },
+    {
+      "name": "artifact-metadata.json",
+      "bytes": 767,
+      "sha256": "c2ab2034b55314bf978668524cf748fd99d09880a1ad64b20d6c299c2369cedc",
+      "asset_id": 655543236
+    },
+    {
+      "name": "independent-audit-receipt.json",
+      "bytes": 922,
+      "sha256": "88f9d1493a6b0301afa7087772967b0c0dd631aeae1d8cc676a7566ab94f28d3",
+      "asset_id": 655608162
+    },
+    {
+      "name": "independent-raw-audit.json",
+      "bytes": 12114598,
+      "sha256": "5e221fc9765b3f35742466556a64d97b32b6b4d31d926b18984c77dc3059e9cc",
+      "asset_id": 655608163
+    },
+    {
+      "name": "readaptation-checkpoint-1.zip",
+      "bytes": 370674547,
+      "sha256": "3a8014a0706daec862a9dad46a1a211a4032e7872d2dbbc8022222de58cc1399",
+      "asset_id": 655543228
+    },
+    {
+      "name": "release-readback-receipt.json",
+      "bytes": 257,
+      "sha256": "60211afc43051b82769d3fb3f57e5a9bedd13c93ba359b1c1deead9a0367d59e",
+      "asset_id": 655608159
+    },
+    {
+      "name": "run-metadata.json",
+      "bytes": 4245,
+      "sha256": "97a7fee70ee3d9f0fa9c32be5893613a279440bd67f5b5aebbac0ee3a43b6a4c",
+      "asset_id": 655543227
+    },
+    {
+      "name": "strict-comparison-failure.json",
+      "bytes": 707,
+      "sha256": "4ba4a0096f6915c700d66a81080931147205b37edd70f3058c5632fcb6f00737",
+      "asset_id": 655608166
+    },
+    {
+      "name": "SUMMARY.json",
+      "bytes": 12114729,
+      "sha256": "e6d2cef5cc8963a5debd37b9ad325181becabfefa6d05e43b6ffc0f2b2fe2b03",
+      "asset_id": 655608206
+    }
+  ],
+  "historical_evidence": {
+    "path": "docs/audits/CHAPTER2_READAPTATION_INDEPENDENT_AUDIT_20261019.json",
+    "allocated": 10240,
+    "cohorts": 64,
+    "interval_tolerance": 1e-12
+  },
+  "fresh_raw_audit": {
+    "status": "PENDING",
+    "scope": "Read-only original release byte verification, original donor lineage and archive arithmetic using frozen reader; no future rerun."
+  },
+  "new_biological_updates": 0,
+  "external_deposit": false,
+  "anonymous_reviewer_access_verified": false,
+  "submission_ready": false
+}
