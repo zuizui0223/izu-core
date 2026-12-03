@@ -1,0 +1,63 @@
+{
+  "schema": "amnat_compact_readonly_kit_execution_receipt_v1",
+  "date": "2026-12-04",
+  "status": "COMPACT_READONLY_KIT_BUILD_AND_ISOLATED_EXECUTION_PASSED_PRIVATE_COPY_LENGTH_MATCH_ONLY",
+  "verified_pr": 674,
+  "verified_head": "687826ebeb2b73b875b07e352ce4afd65f0dd40b",
+  "run_id": 47135706932,
+  "job_id": 144357098951,
+  "scientific_gate_run": 47135706888,
+  "build_receipt": {
+    "status": "PARTIAL_AUTHOR_SIDE_KIT_BUILT",
+    "source_files": 21,
+    "source_bytes": 1102346,
+    "zip_members": 26,
+    "zip_bytes": 598561,
+    "zip_sha256": "590344214dd571eaf3abb6bba4c29c4c5ec2b178b3e4dec11e87de60fe624f04",
+    "all_members_crc_and_exact_byte_match": true,
+    "new_biological_updates": 0,
+    "submission_ready": false
+  },
+  "isolated_readback_receipt": {
+    "status": "COMPACT_READONLY_KIT_ALL_FOUR_CHECKS_PASS",
+    "source_files_verified": 21,
+    "source_bytes_verified": 1102346,
+    "kit_files_verified": 25,
+    "procedures": [
+      "November 64/256 saved endpoints",
+      "1536 event receipts",
+      "14 bridge numerical report rows",
+      "B8 known-source prediction matrix"
+    ],
+    "python": "3.11.18",
+    "numpy": "2.4.6",
+    "pandas": "3.1.2",
+    "git_history_required": false,
+    "new_biological_updates": 0,
+    "complete_external_archive_verified": false,
+    "anonymous_reviewer_access_verified": false,
+    "submission_ready": false
+  },
+  "original_actions_artifact": {
+    "id": 15739363979,
+    "name": "amnat-compact-readonly-kit",
+    "bytes": 601473,
+    "sha256": "3052f61916b6c03178a0adc184ebb7741bc36742d5e801d481824c5275a5df9a",
+    "expires_utc": "2027-03-03T15:12:19Z",
+    "private_copy_saved": true,
+    "private_copy_readback_length_bytes": 601473,
+    "private_copy_sha256_crc_verified": false
+  },
+  "runtime_note": "Actual CI used the recorded Python/NumPy/pandas versions from installed development dependencies. requirements.txt contains suggested compatible pins; this execution does not establish the exact suggested pinned environment.",
+  "workflow_restoration": {
+    "original_ci_blob": "4d37d0d9cfada5312bbb27c5f08e4c5f5f03e722",
+    "temporary_export_removed": true,
+    "scope": "Exact removal of the two temporary steps, no other CI change; require new exact-head CI after receipt integration."
+  },
+  "limits": [
+    "Partial author-side kit, not full source archive",
+    "No original raw genome re-read, new biology or independent reviewer access",
+    "Private copy length checked but outer hash/CRC still pending local compute"
+  ],
+  "submission_ready": false
+}
