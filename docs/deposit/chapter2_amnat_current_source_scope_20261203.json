@@ -206,14 +206,16 @@
     {
       "claim": "701/768 vs 134/768 A event by t25",
       "source": "docs/CHAPTER2_GENETIC_ACCESS_PAIRED_CLOCK_20261014.md",
-      "status": "HISTORICAL_READOUT_ONLY_CURRENT_ORIGINAL_SCOPE_OPEN",
-      "remaining": "Six original 256-case ZIPs and corresponding independently verified case classifications; 1536 paths in 768 pairs. Do not substitute the 6144 wider boundary cohort."
+      "status": "SIX_ORIGINAL_DRIVE_MIRRORS_HASH_MATCH_PRIVATE_COPIES_LENGTH_MATCH_RECEIPT_ARITHMETIC_PASS",
+      "remaining": "All six original ZIPs (213877225 bytes) located, provider SHA256 matches frozen identities, saved to Library and retrieved at correct lengths. All 1536 original verified event receipts independently reaggregated, without new biology. Private-copy SHA256/CRC and fresh genotype readback pending local compute.",
+      "preservation_receipt": "docs/deposit/chapter2_amnat_clock_bridge_preservation_20261203.json"
     },
     {
       "claim": "eight-repeat reliability .621 vs .825",
       "source": "docs/CHAPTER2_HISTORY_DEMOGRAPHY_REPEATABILITY_AUDIT_20261003.md",
-      "status": "HISTORICAL_READOUT_ONLY_CURRENT_ORIGINAL_SCOPE_OPEN",
-      "remaining": "16 original shards from 24576-case bridge; distinguish these from 12288 matched endpoint histories."
+      "status": "SUMMARY_SAVED_16_ORIGINAL_ENDPOINT_SHARDS_NOT_LOCATED",
+      "remaining": "Current original Actions listing has only summary ZIP, saved privately and length matched. Original 16 endpoint export ZIPs previously verified in 945025-byte bundle, exact filename known; current copy not located. Original exports are compact terminal arrays, not full annual genomes. Do not reconstruct or replace as originals.",
+      "preservation_receipt": "docs/deposit/chapter2_amnat_clock_bridge_preservation_20261203.json"
     },
     {
       "claim": "51/64 vs 30/64 temporal response order",
@@ -238,5 +240,12 @@
   "technical_limitation": "Local compute unavailable: materialized length is not SHA-256 or CRC verification. Current receipt checks are provider metadata and existing historical evidence only for the two new copies. No new biological updates.",
   "external_deposit": false,
   "anonymous_reviewer_access_verified": false,
-  "submission_ready": false
+  "submission_ready": false,
+  "followup_preservation": {
+    "receipt": "docs/deposit/chapter2_amnat_clock_bridge_preservation_20261203.json",
+    "clock_originals": 6,
+    "bridge_original_summary": 1,
+    "additional_original_bytes_saved": 213885137,
+    "local_sha256_crc_pending": true
+  }
 }
