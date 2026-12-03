@@ -73,7 +73,7 @@
     {
       "family": "original_Q1_R1_R2",
       "source": "data/submission/chapter2_evolution_archive_recovery_20261011.json",
-      "status": "HISTORICAL_VERIFIED_PRIVATE_READBACK_NOT_CURRENTLY_RECHECKED",
+      "status": "HISTORICAL_COMPLETE_BUNDLE_NOT_LOCATED_CURRENT_AGGREGATE_AND_PROCESS_REVIEW_SAVED",
       "files": [
         {
           "name": "chapter2_public_archive_20261006.zip",
@@ -81,9 +81,10 @@
           "sha256": "0596de11afea2f9f0b5a781f6d0ddd1fa7ea772f048ec0ccfc06e9ecbbf60695"
         }
       ],
-      "remaining": "Locate/authenticate actual previously saved archive again; preserve its 50 original Actions ZIPs and distinguish the 4096 confirmation and 8448 generality cohorts. The related discovery original-runtime limitation is not cured.",
+      "remaining": "Both original summary ZIPs and separate process review ZIP saved privately and read back at original lengths. Historical 50-ZIP bundle (48 shards and 2 summaries, 12544 paths) was previously authenticated but is not currently retrieved. Do not replace missing originals with aggregate files. Library SHA256/CRC pending local compute.",
       "S1_row": 2,
-      "label": "Original R1/R2 four-setting A-expression policy"
+      "label": "Original R1/R2 four-setting A-expression policy",
+      "preservation_receipt": "docs/deposit/chapter2_amnat_historical_support_preservation_20261203.json"
     },
     {
       "family": "fresh_founder",
@@ -220,20 +221,23 @@
     {
       "claim": "51/64 vs 30/64 temporal response order",
       "source": "data/results/chapter2_1005_confirmatory_replication_20261006.json",
-      "status": "HISTORICAL_ORIGINAL_EVOLUTION_ARCHIVE_NOT_FRESHLY_RECHECKED",
-      "remaining": "Trace back to historical two-campaign original archive, verify original settings and all source references."
+      "status": "ORIGINAL_SUMMARIES_SAVED_FULL_EVOLUTION_BUNDLE_NOT_LOCATED",
+      "remaining": "Original 4096-path confirmation and 8448-path generality aggregate ZIPs saved; historical raw 48 shards absent from current Actions lists. Preserve historical archive identity and keep 51/64 versus 30/64 contrast conditional on setting.",
+      "preservation_receipt": "docs/deposit/chapter2_amnat_historical_support_preservation_20261203.json"
     },
     {
       "claim": "association-disruption did not establish A-specific hitchhiking",
       "source": "docs/CHAPTER2_HITCHHIKING_SECONDARY_EXPANSION_REVIEW_20261020.md",
-      "status": "SOURCE_POINTERS_ONLY",
-      "remaining": "Six-policy and stronger M/I-neutral controls; reconcile negative/cancelled workflow outcomes and exact original artifacts."
+      "status": "ORIGINAL_LOG_NUMERICAL_OUTPUTS_REAGGREGATED_NO_RAW_TRAJECTORY_ZIP_IDENTIFIED",
+      "remaining": "All 40 ten-policy panel output rows agree across two historical logs; all 16 six-policy source-specific contrasts and four stronger-control sign reversals recomputed. No biological replay or independent replication. Keep cancelled overall workflow status distinct from passed focused step.",
+      "preservation_receipt": "docs/deposit/chapter2_amnat_historical_support_preservation_20261203.json"
     },
     {
       "claim": "small secondary colonisation marker-retention limitation",
       "source": "docs/CHAPTER2_SECONDARY_COLONIZATION_EXPLORATORY_READOUT_20261020.md",
-      "status": "SOURCE_POINTERS_ONLY",
-      "remaining": "Historical run 39366132489, 240 nested futures; preserve original markers, separate pedigree audit and source code."
+      "status": "ORIGINAL_240_FUTURE_ARTIFACT_SAVED_LENGTH_MATCH_HISTORICAL_AUDIT_CHECKED",
+      "remaining": "Original 69140-byte Actions ZIP saved and privately retrieved at correct length. Historical 30-group and paired selected-marker retention report reconciled; local fresh raw audit and SHA256/CRC pending. Do not conflate marker retention, recipient occupancy and performance.",
+      "preservation_receipt": "docs/deposit/chapter2_amnat_historical_support_preservation_20261203.json"
     }
   ],
   "other_historical_scope": "The older 521-ZIP four-cohort archive, tempo/discovery, assigned-order, restoration, and other historical/extended source candidates remain in the prior DOI handoff and intake. This current paper-centered index does not delete them, waive their retention or establish that all are direct current manuscript dependencies. Reconcile the full transitive source graph before any completeness claim. Respect prior provider stop; do not circumvent it.",
@@ -246,6 +250,13 @@
     "clock_originals": 6,
     "bridge_original_summary": 1,
     "additional_original_bytes_saved": 213885137,
+    "local_sha256_crc_pending": true
+  },
+  "historical_support_followup": {
+    "receipt": "docs/deposit/chapter2_amnat_historical_support_preservation_20261203.json",
+    "additional_artifacts_saved": 4,
+    "bytes": 1246045,
+    "source_scope": "Two original aggregate ZIPs, one original process review and one secondary-colonization ZIP; log-only evidence separately retained.",
     "local_sha256_crc_pending": true
   }
 }
