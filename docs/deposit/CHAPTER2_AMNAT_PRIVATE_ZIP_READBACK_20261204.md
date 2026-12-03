@@ -1,6 +1,6 @@
 # Author-side private copy readback — 2026-12-04
 
-The [pending inventory](chapter2_amnat_pending_private_zip_readback_20261204.json) pins 17 ZIP copies totalling 698,365,836 bytes. All have recorded successful private preservation; 16 have matched re-materialized lengths. This is not a declaration of independent hash/CRC verification. It excludes the already verified Q1–Q4 copies and separately records missing original archives.
+The [pending inventory](chapter2_amnat_pending_private_zip_readback_20261204.json) pins 17 ZIP copies totalling 698,365,836 bytes. All have recorded successful private preservation; all 17 have matched re-materialized lengths. This is not a declaration of independent hash/CRC verification. It excludes the already verified Q1–Q4 copies and separately records missing original archives.
 
 Materialize each listed copy into a new local folder with the exact manifest-relative folder layout. Preserve the copies and do not modify their contents. With Python 3.10 or later, run from the checkout containing this manifest:
 
