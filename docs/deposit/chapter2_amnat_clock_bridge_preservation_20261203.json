@@ -1,0 +1,411 @@
+{
+  "schema": "chapter2_amnat_clock_and_bridge_preservation_20261203_v1",
+  "date": "2026-12-03",
+  "source_main_commit": "e2f37f8c88ce045a994f0e2babf530fe4e3e982c",
+  "clock1536": {
+    "status": "SIX_ORIGINAL_MIRROR_FILES_LOCATED_PROVIDER_HASHES_MATCH_AND_PRIVATE_COPIES_SAVED",
+    "historical_receipts": [
+      {
+        "path": "data/results/genetic_access_pilot_20261014/EXTERNAL_SOURCE_AND_MIRROR_RECEIPT.json",
+        "git_blob": "c36d861796ae903ed3768fe4cbd2cc3684eabd1d"
+      },
+      {
+        "path": "data/results/genetic_access_pilot_20261014/PAIRED_CLOCK_RETROSPECTIVE_20261014.json",
+        "git_blob": "14fff3916054b423ed616b86fc30ab033b16a3fc"
+      }
+    ],
+    "source_files": [
+      {
+        "key": "confirmation_c4",
+        "name": "CLOCK_PILOT_confirmation_c4_ORIGINAL_20261014.zip",
+        "bytes": 37851094,
+        "sha256": "19956b1c75a963952478478f0707bfac1426261f78849a254fd5748732e11a1a",
+        "drive_provider_checksum_matches_original": true,
+        "authenticated_download_completed": true,
+        "downloaded_size_matches": true,
+        "library_saved": true,
+        "library_retrieved_size_bytes": 37851094,
+        "library_retrieved_sha256_crc_checked": false
+      },
+      {
+        "key": "confirmation_c0",
+        "name": "CLOCK_PILOT_confirmation_c0_ORIGINAL_20261014.zip",
+        "bytes": 24538102,
+        "sha256": "65ba7f2054359c8cae397182aec2d3ec1679cfa4f64f7881c211f916fbc43161",
+        "drive_provider_checksum_matches_original": true,
+        "authenticated_download_completed": true,
+        "downloaded_size_matches": true,
+        "library_saved": true,
+        "library_retrieved_size_bytes": 24538102,
+        "library_retrieved_sha256_crc_checked": false
+      },
+      {
+        "key": "confirmation_c3",
+        "name": "CLOCK_PILOT_confirmation_c3_ORIGINAL_20261014.zip",
+        "bytes": 44553581,
+        "sha256": "65a83ee26593daa8205cad13cf0c5348eda6d1b56398b0706c02a9e6859dc0cc",
+        "drive_provider_checksum_matches_original": true,
+        "authenticated_download_completed": true,
+        "downloaded_size_matches": true,
+        "library_saved": true,
+        "library_retrieved_size_bytes": 44553581,
+        "library_retrieved_sha256_crc_checked": false
+      },
+      {
+        "key": "main_c4",
+        "name": "CLOCK_PILOT_main_c4_ORIGINAL_20261014.zip",
+        "bytes": 37682287,
+        "sha256": "60cc973d16c8d3e2df345f8f0ae58464b9215dbe45c163b8e24c1641913035e0",
+        "drive_provider_checksum_matches_original": true,
+        "authenticated_download_completed": true,
+        "downloaded_size_matches": true,
+        "library_saved": true,
+        "library_retrieved_size_bytes": 37682287,
+        "library_retrieved_sha256_crc_checked": false
+      },
+      {
+        "key": "main_c3",
+        "name": "CLOCK_PILOT_main_c3_ORIGINAL_20261014.zip",
+        "bytes": 44660809,
+        "sha256": "c413c7c5c3e378d7644263d713451ef6cf24ea60993a718da068ec0161026e41",
+        "drive_provider_checksum_matches_original": true,
+        "authenticated_download_completed": true,
+        "downloaded_size_matches": true,
+        "library_saved": true,
+        "library_retrieved_size_bytes": 44660809,
+        "library_retrieved_sha256_crc_checked": false
+      },
+      {
+        "key": "main_c0",
+        "name": "CLOCK_PILOT_main_c0_ORIGINAL_20261014.zip",
+        "bytes": 24591352,
+        "sha256": "03254e9034369b3718e602da28394676547183bba7a3bcc41bc880f2faf2b741",
+        "drive_provider_checksum_matches_original": true,
+        "authenticated_download_completed": true,
+        "downloaded_size_matches": true,
+        "library_saved": true,
+        "library_retrieved_size_bytes": 24591352,
+        "library_retrieved_sha256_crc_checked": false
+      }
+    ],
+    "total_original_bytes": 213877225,
+    "original_paths": 1536,
+    "paired_width_histories": 768,
+    "founder_backgrounds": 2,
+    "fresh_receipt_reaggregation": {
+      "status": "PASS_ALL_1536_COMMITTED_VERIFIED_RECEIPTS_PAIRED_REAGGREGATION",
+      "method": "Independent JavaScript case-ID pairing, six-class reconstruction from A/I onset times, transition count and all-start capped-clock arithmetic on six original verified receipt JSONs fetched by frozen Git blob; all counts, transition cells, time summaries and detection checkpoints match committed readout. Not a fresh raw genotype or source model replay.",
+      "source_receipt_git_blobs": {
+        "main_c0": "09bcbf77d1aa0e5da755d95da5f342ded00aecf2",
+        "main_c3": "e978ec6316fe041f7afccd5181adbc9b7c89466c",
+        "main_c4": "a34d8c3aa7aaca031adb6eed3fc5ca7b7b9d3e1c",
+        "confirmation_c0": "761c9fd595a4ddaa98e7355bb6b6c7dbf3e42a38",
+        "confirmation_c3": "8f8c4f18c8afb68b683bcc66b9f9de1b7a33ca44",
+        "confirmation_c4": "5f7a3b4de5fa6cd9ab6db271d8edb24d77fc9282"
+      },
+      "counts": {
+        "L": {
+          "assurance_first": 56,
+          "investment_first": 363,
+          "near_simultaneous": 42,
+          "assurance_only": 281,
+          "investment_only": 15,
+          "neither": 11
+        },
+        "H": {
+          "assurance_first": 260,
+          "investment_first": 53,
+          "near_simultaneous": 181,
+          "assurance_only": 274,
+          "investment_only": 0,
+          "neither": 0
+        }
+      },
+      "order_score": {
+        "low": -0.3997395833333333,
+        "high": 0.26953125,
+        "high_minus_low": 0.6692708333333334
+      },
+      "paired_event_detection": {
+        "A": {
+          "neither": 0,
+          "high_only": 26,
+          "low_only": 0,
+          "both": 742
+        },
+        "I": {
+          "neither": 173,
+          "high_only": 119,
+          "low_only": 101,
+          "both": 375
+        }
+      },
+      "conditional_onset": {
+        "A": {
+          "n": 742,
+          "mean_high_minus_low_updates": -47.320754716981135,
+          "median_high_minus_low_updates": -38,
+          "high_earlier": 723,
+          "equal": 3,
+          "high_later": 16
+        },
+        "I": {
+          "n": 375,
+          "mean_high_minus_low_updates": 0.5173333333333333,
+          "median_high_minus_low_updates": 0,
+          "high_earlier": 172,
+          "equal": 27,
+          "high_later": 176
+        }
+      },
+      "all_start_capped_onset": {
+        "A": {
+          "n_all_pairs": 768,
+          "cap_for_not_detected_by_181": 182,
+          "mean_high_minus_low_capped_updates": -51.302083333333336,
+          "detected_by_start_year_all_768": {
+            "10": {
+              "L": 10,
+              "H": 346
+            },
+            "25": {
+              "L": 134,
+              "H": 701
+            },
+            "50": {
+              "L": 362,
+              "H": 762
+            },
+            "100": {
+              "L": 631,
+              "H": 768
+            },
+            "150": {
+              "L": 721,
+              "H": 768
+            },
+            "181": {
+              "L": 742,
+              "H": 768
+            }
+          }
+        },
+        "I": {
+          "n_all_pairs": 768,
+          "cap_for_not_detected_by_181": 182,
+          "mean_high_minus_low_capped_updates": -2.5130208333333335,
+          "detected_by_start_year_all_768": {
+            "10": {
+              "L": 160,
+              "H": 145
+            },
+            "25": {
+              "L": 303,
+              "H": 308
+            },
+            "50": {
+              "L": 416,
+              "H": 429
+            },
+            "100": {
+              "L": 468,
+              "H": 476
+            },
+            "150": {
+              "L": 474,
+              "H": 493
+            },
+            "181": {
+              "L": 476,
+              "H": 494
+            }
+          }
+        }
+      }
+    },
+    "fresh_original_raw_payload_recomputed": false,
+    "private_copy_byte_hash_and_crc_checked": false
+  },
+  "bridge24576": {
+    "status": "SUMMARY_RETRIEVED_16_ORIGINAL_COMPACT_ENDPOINT_SHARDS_NOT_CURRENTLY_LOCATED",
+    "source_run": 36311030639,
+    "case_count": 24576,
+    "independent_visitor_histories": 128,
+    "expected_original_shards": [
+      {
+        "shard": 0,
+        "artifact_id": 10929606006,
+        "name": "model3-ch2-bridge-shard-0",
+        "bytes": 57435,
+        "sha256": "22c175aa16730249af53fc8ec2e307987dcab0346b511e603fcbb508543c3b48"
+      },
+      {
+        "shard": 1,
+        "artifact_id": 10929138811,
+        "name": "model3-ch2-bridge-shard-1",
+        "bytes": 57615,
+        "sha256": "44b2f4c2aab76da9cf87d3108b46c9f86bc5c1115f35f378294406460f3391eb"
+      },
+      {
+        "shard": 2,
+        "artifact_id": 10929600402,
+        "name": "model3-ch2-bridge-shard-2",
+        "bytes": 57576,
+        "sha256": "33c500f16342d369b64ec8620005b096dc7497ad28a8f287fd4b6cc87c3a69d2"
+      },
+      {
+        "shard": 3,
+        "artifact_id": 10929288258,
+        "name": "model3-ch2-bridge-shard-3",
+        "bytes": 57382,
+        "sha256": "b6b66e289a38e1173d0e9059578040b2f7d103c398a41bd4f90b48a56191c28e"
+      },
+      {
+        "shard": 4,
+        "artifact_id": 10928902440,
+        "name": "model3-ch2-bridge-shard-4",
+        "bytes": 57468,
+        "sha256": "efeee414a9b4b576c37dc2dc05d28ab38802e4097c491500024785b4cc0cf176"
+      },
+      {
+        "shard": 5,
+        "artifact_id": 10928817875,
+        "name": "model3-ch2-bridge-shard-5",
+        "bytes": 57459,
+        "sha256": "849426d45dbac68cea5f6543d8bead63f83ff31623834bad94d43987fe3b30fd"
+      },
+      {
+        "shard": 6,
+        "artifact_id": 10929427896,
+        "name": "model3-ch2-bridge-shard-6",
+        "bytes": 57314,
+        "sha256": "8888c52b1032d6b9e80cc51d698fe9668f1fd3cb1f3962fd905ea89411e80b97"
+      },
+      {
+        "shard": 7,
+        "artifact_id": 10929422680,
+        "name": "model3-ch2-bridge-shard-7",
+        "bytes": 57564,
+        "sha256": "2e5882d8856a7c02817ca69c00683b2f69f566e2988d6bd5b6cf2bade7e82f3e"
+      },
+      {
+        "shard": 8,
+        "artifact_id": 10929163732,
+        "name": "model3-ch2-bridge-shard-8",
+        "bytes": 57296,
+        "sha256": "1e501b2fb5b4b563522c60ea30488bf416d5a7dc38c8e522391023186c644a16"
+      },
+      {
+        "shard": 9,
+        "artifact_id": 10928694079,
+        "name": "model3-ch2-bridge-shard-9",
+        "bytes": 57387,
+        "sha256": "c1ce5afd714e4d8a01e609ea0cbc72f0c61fd7fd07ce537c730a11b76d5ce50e"
+      },
+      {
+        "shard": 10,
+        "artifact_id": 10929650543,
+        "name": "model3-ch2-bridge-shard-10",
+        "bytes": 57369,
+        "sha256": "13db10981671031038b118a6788ee77edc8410f754b8dc7a73412f85f34e85cd"
+      },
+      {
+        "shard": 11,
+        "artifact_id": 10929098912,
+        "name": "model3-ch2-bridge-shard-11",
+        "bytes": 57371,
+        "sha256": "e3717ef235b772323c61836efc077e0c65b5aa5efa269989d570bdf1436d0b5b"
+      },
+      {
+        "shard": 12,
+        "artifact_id": 10929263428,
+        "name": "model3-ch2-bridge-shard-12",
+        "bytes": 57286,
+        "sha256": "ef16e9ae778495adc158654479215a4e6084a846f3f292b347897b980065dab0"
+      },
+      {
+        "shard": 13,
+        "artifact_id": 10929187166,
+        "name": "model3-ch2-bridge-shard-13",
+        "bytes": 57566,
+        "sha256": "bfe8471f43d9fa32b93ad25621a3a12703d145263c23d80c7c092030f2ada1d2"
+      },
+      {
+        "shard": 14,
+        "artifact_id": 10928428806,
+        "name": "model3-ch2-bridge-shard-14",
+        "bytes": 57513,
+        "sha256": "088a1470de6ef55d55626f7511e6c31b06566355a11711e5f93a57fad1480432"
+      },
+      {
+        "shard": 15,
+        "artifact_id": 10928743005,
+        "name": "model3-ch2-bridge-shard-15",
+        "bytes": 57184,
+        "sha256": "c91fd179cf7839bd2ea77aa6b2d69362e7305237f18c892a17c2f3b31f557c26"
+      }
+    ],
+    "historical_intake": {
+      "path": "docs/deposit/chapter2_figure3_original_bridge_17artifact_intake_20261015.json",
+      "git_blob": "d1da110d20077003a4772e507fae97bd0fc6955a",
+      "all_17_outer_zip_hashes_and_crc_historically_verified": true,
+      "known_local_bundle_filename": "ch2_fig3_panelA_original_endpoint_artifacts_verified_20261015.zip",
+      "known_local_bundle_bytes": 945025
+    },
+    "summary": {
+      "artifact_id": 10929715247,
+      "name": "model3-ch2-bridge-prospective-summary.zip",
+      "bytes": 7912,
+      "sha256": "63215332a97f3140ea8cc4b7d380384023f5b25284713b3486f21ac47c3fb253",
+      "original_expiry_utc": "2026-12-26T09:58:12Z",
+      "provider_metadata_matches": true,
+      "downloaded": true,
+      "library_saved": true,
+      "library_retrieved_size_bytes": 7912,
+      "library_retrieved_sha256_crc_checked": false
+    },
+    "search": {
+      "original_run_current_list_count": 1,
+      "original_shards_currently_listed": 0,
+      "exact_bundle_not_located_in_accessible_library_drive_search": true,
+      "permanent_loss_established": false
+    },
+    "source_scope": "Original 16 compact endpoint export ZIPs contained endpoint arrays and original source snapshots, not full annual genotype traces. Current aggregate/committed audit is not a substitute for original endpoint arrays.",
+    "committed_repeatability_readout": {
+      "path": "data/results/chapter2_history_demography_repeatability_audit_20261003.json",
+      "git_blob": "a26b66a440969d9b8946c32701bfb94fc161fa0f",
+      "paired_split_half_differences": {
+        "richness_matched": {
+          "observed_difference": -0.2655028818934095,
+          "bootstrap95": [
+            -0.42107690111420265,
+            -0.2644605426403217,
+            -0.11740548533768858
+          ]
+        },
+        "visitor_pooled": {
+          "observed_difference": -0.4755880796300276,
+          "bootstrap95": [
+            -0.666795180234648,
+            -0.4772311265174838,
+            -0.2871105510406559
+          ]
+        },
+        "large_capacity": {
+          "observed_difference": 0.1621396054845735,
+          "bootstrap95": [
+            0.07041247892370385,
+            0.16198878612560552,
+            0.2619593471834677
+          ]
+        }
+      }
+    },
+    "fresh_repeatability_tensor_recomputed": false
+  },
+  "new_biological_updates": 0,
+  "local_compute_blocker": "ClientError; current provider SHA256 and returned byte counts are not independent local SHA256/CRC checks.",
+  "external_deposit": false,
+  "anonymous_reviewer_access_verified": false,
+  "submission_ready": false
+}
