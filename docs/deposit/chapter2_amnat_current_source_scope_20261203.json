@@ -1,0 +1,242 @@
+{
+  "schema": "chapter2_amnat_current_source_scope_20261203_v1",
+  "date": "2026-12-03",
+  "status": "S1_ALL_13_ROWS_SOURCE_MAPPED_NOT_COMPLETE_DEPOSIT",
+  "main_commit": "e2f37f8c88ce045a994f0e2babf530fe4e3e982c",
+  "article": {
+    "path": "docs/CHAPTER2_AMNAT_MAJOR_ARTICLE_DRAFT_20261117.md",
+    "git_blob": "1d165ddfabd0bc0b00b987cc03004a5ac9da67d2"
+  },
+  "supplement": {
+    "path": "docs/CHAPTER2_AMNAT_SUPPLEMENT_SOURCE_TABLES_20261117.md",
+    "git_blob": "4605614a7fec930714916372c511e14d06ed3377",
+    "S1_rows": 13
+  },
+  "historical_intake": "docs/deposit/chapter2_amnat_archive_intake_20261201.json",
+  "newly_saved_originals": [
+    {
+      "family": "pollen_baseline",
+      "run": 39233450099,
+      "artifact_id": 12178257738,
+      "name": "pollen384-retained-39233450099.zip",
+      "bytes": 1857529,
+      "sha256": "10bb8bdd52b53b32429e350c2f392ed2aeaa791683ede1d563ae6627c5ecb35e",
+      "expires_utc": "2027-01-17T09:53:41Z",
+      "historical_receipt": "docs/audits/CHAPTER2_BASELINE_POLLEN_384_PROVENANCE_20261019.json",
+      "provider_metadata_matches_historical_receipt": true,
+      "original_download_success": true,
+      "private_library_save_success": true,
+      "private_copy_materialized_bytes": 1857529,
+      "private_copy_length_matches": true,
+      "private_copy_sha256_crc_checked": false,
+      "fresh_raw_recomputation": false
+    },
+    {
+      "family": "confirm160_derived_variation_prediction",
+      "run": 39226906489,
+      "artifact_id": 12174875191,
+      "name": "stored-variation-clock-39226906489.zip",
+      "bytes": 107470327,
+      "sha256": "73654d571e2b93f29ab1aa8f2d7435f214bd78cfc16a2098d52120ef76625ad3",
+      "expires_utc": "2027-01-17T09:00:57Z",
+      "historical_receipt": "docs/audits/CHAPTER2_FOUNDER_PREDICTABILITY_MATRIX_20261021.json",
+      "provider_metadata_matches_historical_receipt": true,
+      "original_download_success": true,
+      "private_library_save_success": true,
+      "private_copy_materialized_bytes": 107470327,
+      "private_copy_length_matches": true,
+      "private_copy_sha256_crc_checked": false,
+      "fresh_raw_recomputation": false
+    }
+  ],
+  "newly_saved_original_bytes": 109327856,
+  "scope": [
+    {
+      "family": "private_return",
+      "source": "docs/CHAPTER2_DIRECT_RETURN_ORDER_PILOT_20261112.md",
+      "status": "TRACKED_ENDPOINTS_AND_RUNNER",
+      "files": [
+        {
+          "path": "data/results/chapter2_direct_return_order_pilot_20261112.csv.gz",
+          "bytes": 418,
+          "git_blob": "e15d963c5bbf5fc66285ebd16b7eb0a0be9db7fa"
+        },
+        {
+          "path": "scripts/chapter2_direct_return_order_pilot.py",
+          "git_blob": "58ff8a1900002e1b1ec9d2382a29c94b63b09bb6"
+        }
+      ],
+      "remaining": "Reconcile exact production model revision, seeds and complete source dependency inventory. Endpoint/onset table is not a full annual genotype archive.",
+      "S1_row": 1,
+      "label": "Private maternal-return pilot, first Results section"
+    },
+    {
+      "family": "original_Q1_R1_R2",
+      "source": "data/submission/chapter2_evolution_archive_recovery_20261011.json",
+      "status": "HISTORICAL_VERIFIED_PRIVATE_READBACK_NOT_CURRENTLY_RECHECKED",
+      "files": [
+        {
+          "name": "chapter2_public_archive_20261006.zip",
+          "bytes": 518372739,
+          "sha256": "0596de11afea2f9f0b5a781f6d0ddd1fa7ea772f048ec0ccfc06e9ecbbf60695"
+        }
+      ],
+      "remaining": "Locate/authenticate actual previously saved archive again; preserve its 50 original Actions ZIPs and distinguish the 4096 confirmation and 8448 generality cohorts. The related discovery original-runtime limitation is not cured.",
+      "S1_row": 2,
+      "label": "Original R1/R2 four-setting A-expression policy"
+    },
+    {
+      "family": "fresh_founder",
+      "source": "docs/deposit/chapter2_amnat_q1_original_recovery_20261201.json",
+      "status": "ORIGINAL_BYTES_AND_PRIVATE_READBACK_VERIFIED",
+      "remaining": "Include preserved Q1 backup and source receipts, no duplicate aggregate readout counted as a cohort.",
+      "S1_row": 3,
+      "label": "Fresh-founder R1/R2 independent extension"
+    },
+    {
+      "family": "pollen_baseline",
+      "source": "docs/audits/CHAPTER2_BASELINE_POLLEN_384_INDEPENDENT_REVIEW_20261019.json",
+      "status": "NEW_PRIVATE_COPY_LENGTH_MATCH_ONLY",
+      "remaining": "Complete SHA256/CRC check of the new private copy. Saved summaries and per-update reproduction records are original output; full state hashes cannot be regenerated.",
+      "S1_row": 4,
+      "label": "Pollen-baseline interaction"
+    },
+    {
+      "family": "common_cohort_bridge",
+      "source": "docs/CHAPTER2_COMMON_COHORT_BRIDGE_20261112.md",
+      "status": "TRACKED_ENDPOINTS_AND_RUNNERS",
+      "files": [
+        {
+          "path": "data/results/chapter2_common_cohort_bridge_20261112.csv.gz",
+          "bytes": 12432,
+          "git_blob": "d1d38ae672dd0c36ba8f7bb8f85b0d9fcff65f3e"
+        },
+        {
+          "path": "scripts/chapter2_common_cohort_bridge.py",
+          "git_blob": "7c40656a786657f580ff06322dbc7a2aadd87e25"
+        },
+        {
+          "path": "scripts/report_chapter2_common_cohort_bridge.py",
+          "git_blob": "83b2629d99eed9915c757f5586ba901ee566a963"
+        }
+      ],
+      "remaining": "Verify original source code/environment inventory and endpoints; same 32 source identities as private_return, not independent replication.",
+      "S1_row": 5,
+      "label": "Common-cohort bridge (first, second and fifth Results)"
+    },
+    {
+      "family": "matched_repeatability",
+      "source": "docs/deposit/chapter2_amnat_expiring_sources_readback_20261201.json",
+      "additional_source": "docs/deposit/chapter2_amnat_q1_aggregate_readback_20261201.json",
+      "status": "FOUR_ORIGINAL_ENDPOINT_LOG_ZIPS_AND_PRIVATE_BUNDLE_VERIFIED",
+      "remaining": "Include unchanged endpoint/log ZIPs and readout code; aggregate Q1 readout in same bundle is redundant with recovered Q1 archive.",
+      "S1_row": 6,
+      "label": "Repeated A/I endpoints"
+    },
+    {
+      "family": "known_source_prediction",
+      "source": "docs/audits/CHAPTER2_FOUNDER_PREDICTABILITY_MATRIX_20261021.json",
+      "status": "RAW_PARENT_VERIFIED_DERIVED_ARTIFACT_PRIVATE_LENGTH_MATCH_ONLY",
+      "parent": "confirm160",
+      "files": [
+        {
+          "path": "docs/audits/CHAPTER2_FOUNDER_PREDICTABILITY_MATRIX_20261021.npz",
+          "bytes": 469123,
+          "git_blob": "86cd2c1262077276d00722ff6240a9bd40dfa6d1"
+        }
+      ],
+      "remaining": "Recheck derived artifact SHA256/CRC and pin matrix, scores and reader. No additional biological cohort.",
+      "S1_row": 7,
+      "label": "Founder × visitor known-source prediction"
+    },
+    {
+      "family": "atom_density_ABM",
+      "source": "docs/deposit/chapter2_q3_atom_full_preservation_20261202.json",
+      "status": "ORIGINAL_BYTES_AND_PRIVATE_READBACK_VERIFIED",
+      "remaining": "Use full 30 density/320 ABM originals plus frozen source inputs, not the earlier partial subset.",
+      "S1_row": 8,
+      "label": "Density versus finite realization"
+    },
+    {
+      "family": "I_carrier_order",
+      "source": "docs/deposit/chapter2_q2_384_original_preservation_20261202.json",
+      "status": "ORIGINAL_BYTES_AND_PRIVATE_READBACK_VERIFIED",
+      "remaining": "Retain both inconclusive outcomes and exact original protocol.",
+      "S1_row": 9,
+      "label": "Original I-carrier/order registration"
+    },
+    {
+      "family": "directional_I_loss",
+      "source": "docs/deposit/chapter2_q3_access_2304_original_preservation_20261202.json",
+      "status": "ORIGINAL_PROVIDER_PAYLOADS_AND_PRIVATE_READBACK_VERIFIED",
+      "remaining": "Preserve nine original provider ZIPs plus technical ZIP, and identify the new outer container as distinct from historical Release outer ZIP.",
+      "S1_row": 10,
+      "label": "Directional I allele-loss diagnostic"
+    },
+    {
+      "family": "confirm160",
+      "source": "docs/deposit/chapter2_confirm160_original_actions_preservation_20261202.json",
+      "status": "ORIGINAL_ACTIONS_PAYLOADS_AND_PRIVATE_READBACK_VERIFIED",
+      "remaining": "65/97 historical Release files byte-identical, 32 separately packed outer ZIPs not freshly retrieved. All sealed 153600 NPZ payloads preserved. Need author-approved external archive route.",
+      "S1_row": 11,
+      "label": "Preregistered survival/support confirmation (Figure 5)"
+    },
+    {
+      "family": "confirm160_exploratory",
+      "source": "docs/CHAPTER2_VARIATION_CLOCK_RESULTS_20261019.md",
+      "additional_source": "docs/CHAPTER2_CROSSED_ACCESS_SIGN_REVERSAL_20261023.md",
+      "status": "RAW_PARENT_VERIFIED_DERIVED_ARTIFACT_PRIVATE_LENGTH_MATCH_ONLY",
+      "parent": "confirm160",
+      "remaining": "Same derived artifact as known-source prediction; don't count it twice. Include derived protocols, receipts and code.",
+      "S1_row": 12,
+      "label": "Exploratory R4 supplementary readouts"
+    },
+    {
+      "family": "bounded_transfer",
+      "source": "docs/deposit/chapter2_r5_original_preservation_20261202.json",
+      "source_ref": "f61ff3b6cfac1c73e34ccdbb114f4381149d6461",
+      "source_pr": 670,
+      "status": "FULL_FROZEN_RAW_READBACK_PASSED_PRIVATE_COPY_LENGTH_MATCH_ONLY",
+      "remaining": "Original 370674547-byte archive saved. Final CI succeeded; original Library SHA256/CRC and eight standalone draft Release companions unresolved. PR remains draft. Do not publish or alter permissions.",
+      "S1_row": 13,
+      "label": "Bounded later transfer (Figure 6)"
+    }
+  ],
+  "additional_article_dependencies": [
+    {
+      "claim": "701/768 vs 134/768 A event by t25",
+      "source": "docs/CHAPTER2_GENETIC_ACCESS_PAIRED_CLOCK_20261014.md",
+      "status": "HISTORICAL_READOUT_ONLY_CURRENT_ORIGINAL_SCOPE_OPEN",
+      "remaining": "Six original 256-case ZIPs and corresponding independently verified case classifications; 1536 paths in 768 pairs. Do not substitute the 6144 wider boundary cohort."
+    },
+    {
+      "claim": "eight-repeat reliability .621 vs .825",
+      "source": "docs/CHAPTER2_HISTORY_DEMOGRAPHY_REPEATABILITY_AUDIT_20261003.md",
+      "status": "HISTORICAL_READOUT_ONLY_CURRENT_ORIGINAL_SCOPE_OPEN",
+      "remaining": "16 original shards from 24576-case bridge; distinguish these from 12288 matched endpoint histories."
+    },
+    {
+      "claim": "51/64 vs 30/64 temporal response order",
+      "source": "data/results/chapter2_1005_confirmatory_replication_20261006.json",
+      "status": "HISTORICAL_ORIGINAL_EVOLUTION_ARCHIVE_NOT_FRESHLY_RECHECKED",
+      "remaining": "Trace back to historical two-campaign original archive, verify original settings and all source references."
+    },
+    {
+      "claim": "association-disruption did not establish A-specific hitchhiking",
+      "source": "docs/CHAPTER2_HITCHHIKING_SECONDARY_EXPANSION_REVIEW_20261020.md",
+      "status": "SOURCE_POINTERS_ONLY",
+      "remaining": "Six-policy and stronger M/I-neutral controls; reconcile negative/cancelled workflow outcomes and exact original artifacts."
+    },
+    {
+      "claim": "small secondary colonisation marker-retention limitation",
+      "source": "docs/CHAPTER2_SECONDARY_COLONIZATION_EXPLORATORY_READOUT_20261020.md",
+      "status": "SOURCE_POINTERS_ONLY",
+      "remaining": "Historical run 39366132489, 240 nested futures; preserve original markers, separate pedigree audit and source code."
+    }
+  ],
+  "other_historical_scope": "The older 521-ZIP four-cohort archive, tempo/discovery, assigned-order, restoration, and other historical/extended source candidates remain in the prior DOI handoff and intake. This current paper-centered index does not delete them, waive their retention or establish that all are direct current manuscript dependencies. Reconcile the full transitive source graph before any completeness claim. Respect prior provider stop; do not circumvent it.",
+  "technical_limitation": "Local compute unavailable: materialized length is not SHA-256 or CRC verification. Current receipt checks are provider metadata and existing historical evidence only for the two new copies. No new biological updates.",
+  "external_deposit": false,
+  "anonymous_reviewer_access_verified": false,
+  "submission_ready": false
+}
