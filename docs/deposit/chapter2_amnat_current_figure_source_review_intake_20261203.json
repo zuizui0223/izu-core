@@ -1,7 +1,7 @@
 {
   "schema": "chapter2_amnat_current_figure_source_and_review_pdf_intake_20261203_v1",
   "date": "2026-12-03",
-  "status": "PARTIAL_FIGURES_1_TO_4_NUMERIC_SOURCE_CHECK",
+  "status": "SIX_CURRENT_SVG_SOURCE_VALUES_VERIFIED_PDF_PROVENANCE_MATCH_NOT_SUBMISSION_READY",
   "source_commit": "6c3e2ca45f6e82ab6da4c331566712012fff27b8",
   "figures": [
     {
@@ -251,10 +251,320 @@
         }
       },
       "scope": "All eight endpoint bars and two prediction skill bars matched source JSON; distinct cohorts and metrics."
+    },
+    {
+      "number": 5,
+      "svg": {
+        "path": "figures/chapter2_nee_five_results/figure_05_persistence_options.svg",
+        "git_blob_sha1": "f5838dc6d74d9907ced0c7cb14b9193a4e662859"
+      },
+      "sources": [
+        {
+          "path": "docs/audits/CHAPTER2_CONFIRM160_COMPACT_RESULTS_20261019.json",
+          "git_blob_sha1": "3a831be990369f779d7e8d53b5df614e85f52e81"
+        }
+      ],
+      "values": {
+        "primary": [
+          {
+            "classification": "positive",
+            "estimate": 0.08328125,
+            "exceeds_positive_margin": false,
+            "interval": [
+              0.06693910160566963,
+              0.09962339839433038
+            ],
+            "name": "genetic_loss",
+            "variance": 0.00005215735340118409,
+            "within_equivalence_band": true
+          },
+          {
+            "classification": "positive",
+            "estimate": 0.9270703125,
+            "exceeds_positive_margin": true,
+            "interval": [
+              0.9204959170569139,
+              0.9336447079430862
+            ],
+            "name": "survival_interaction",
+            "variance": 0.00000844129139184952,
+            "within_equivalence_band": false
+          }
+        ],
+        "all_18_marks_match": true,
+        "descriptive": {
+          "B8": -8.328125,
+          "B4p5": 35.56640625
+        }
+      },
+      "scope": "Registered G/S and separate descriptive joint states; checked all 18 counts, denominators, source-locked intervals."
+    },
+    {
+      "number": 6,
+      "svg": {
+        "path": "figures/chapter2_nee_five_results/figure_06_transfer.svg",
+        "git_blob_sha1": "dc55105d5a00ca461ee262d44a085949c0e1437a"
+      },
+      "sources": [
+        {
+          "path": "docs/audits/CHAPTER2_READAPTATION_DESCRIPTIVE_TABLES_20261019.json",
+          "git_blob_sha1": "39d76613330b76a63b330b29166213e693fd03df"
+        }
+      ],
+      "values": {
+        "entry": {
+          "fixed": {
+            "polymI": 4,
+            "supportI": 24,
+            "polymA": 5
+          },
+          "evolving": {
+            "polymI": 4,
+            "supportI": 24,
+            "polymA": 0
+          }
+        },
+        "tables": [
+          {
+            "policy": "fixed",
+            "destination": 0,
+            "occupied": 704,
+            "allocated": 1024,
+            "performance": 0.07112450620039307
+          },
+          {
+            "policy": "fixed",
+            "destination": 1,
+            "occupied": 1024,
+            "allocated": 1024,
+            "performance": 0.04149374705219648
+          },
+          {
+            "policy": "fixed",
+            "destination": 2,
+            "occupied": 961,
+            "allocated": 1024,
+            "performance": 0.0899922723560636
+          },
+          {
+            "policy": "fixed",
+            "destination": 3,
+            "occupied": 1024,
+            "allocated": 1024,
+            "performance": 0.06550702223709486
+          },
+          {
+            "policy": "fixed",
+            "destination": 4,
+            "occupied": 1021,
+            "allocated": 1024,
+            "performance": 0.16226750532419917
+          },
+          {
+            "policy": "evolving",
+            "destination": 0,
+            "occupied": 1024,
+            "allocated": 1024,
+            "performance": 0.007440480970814467
+          },
+          {
+            "policy": "evolving",
+            "destination": 1,
+            "occupied": 1024,
+            "allocated": 1024,
+            "performance": 0.035322236977441246
+          },
+          {
+            "policy": "evolving",
+            "destination": 2,
+            "occupied": 1024,
+            "allocated": 1024,
+            "performance": 0.06885689472701821
+          },
+          {
+            "policy": "evolving",
+            "destination": 3,
+            "occupied": 1024,
+            "allocated": 1024,
+            "performance": 0.0766908608615673
+          },
+          {
+            "policy": "evolving",
+            "destination": 4,
+            "occupied": 1024,
+            "allocated": 1024,
+            "performance": 0.2155638381846553
+          }
+        ],
+        "all_24_marks_match": true
+      },
+      "scope": "Four entry counts, ten occupancy counts and ten survivor-conditioned performance means matched; no causal recovery claim."
     }
   ],
   "submission_ready": false,
   "new_biological_updates": 0,
   "external_deposit": false,
-  "anonymous_reviewer_access_verified": false
+  "anonymous_reviewer_access_verified": false,
+  "article": {
+    "path": "docs/CHAPTER2_AMNAT_MAJOR_ARTICLE_DRAFT_20261117.md",
+    "git_blob_sha1": "1d165ddfabd0bc0b00b987cc03004a5ac9da67d2"
+  },
+  "supplement": {
+    "path": "docs/CHAPTER2_AMNAT_SUPPLEMENT_SOURCE_TABLES_20261117.md",
+    "git_blob_sha1": "4605614a7fec930714916372c511e14d06ed3377"
+  },
+  "author_review_pdf_export": {
+    "source_run": 46680482701,
+    "job": 142760131067,
+    "source_pr": 665,
+    "artifact_id": 15503833701,
+    "name": "AmNat_current_author_review_665_20261203.zip",
+    "provider_bytes": 2629580,
+    "provider_sha256": "153edaf6bd630ccde78b4e88e82eaba3ca52218bf5f4b17eb3814b045b0b0df2",
+    "private_copy_saved": true,
+    "private_retrieved_bytes": 2629580,
+    "private_retrieved_sha256_crc_verified": false,
+    "recorded_original_export_receipt": {
+      "status": "AUTHOR_REVIEW_EXPORT_BUILT_AND_TEXT_CHECKED",
+      "source_commit": "097e9635d5184ba2832b3c442a4ddc9f4876c6e9",
+      "sources": {
+        "docs/CHAPTER2_AMNAT_MAJOR_ARTICLE_DRAFT_20261117.md": {
+          "sha256": "59c7d713bf75b35e51806a4d01f3079c7c7dd29168c5526563a8b57b0dee1886",
+          "git_blob_sha1": "1d165ddfabd0bc0b00b987cc03004a5ac9da67d2"
+        },
+        "docs/CHAPTER2_AMNAT_SUPPLEMENT_SOURCE_TABLES_20261117.md": {
+          "sha256": "8906b4269a8905640963dd96f55e6fbe5dec4787777454fba256ab2a390c5d5e",
+          "git_blob_sha1": "4605614a7fec930714916372c511e14d06ed3377"
+        }
+      },
+      "files": [
+        {
+          "file": "Figure1.pdf",
+          "pages": 1,
+          "bytes": 19891,
+          "sha256": "66aaa73329ba4d5b2ba58550d83f9b9e331a9a74fc727d40be03f4a3da53487d",
+          "author_identifier_screen": "PASS_LIMITED",
+          "author_metadata": ""
+        },
+        {
+          "file": "Figure2.pdf",
+          "pages": 1,
+          "bytes": 41958,
+          "sha256": "5239169b1b0bf8cc0aa8fe46db190587ce7611d20ad0152f7352eef34b5f6143",
+          "author_identifier_screen": "PASS_LIMITED",
+          "author_metadata": ""
+        },
+        {
+          "file": "Figure3.pdf",
+          "pages": 1,
+          "bytes": 21752,
+          "sha256": "8a76e250d565bdd0063e8d1c413602cb3e1e58425fb500a904809f0d38f4ceaf",
+          "author_identifier_screen": "PASS_LIMITED",
+          "author_metadata": ""
+        },
+        {
+          "file": "Figure4.pdf",
+          "pages": 1,
+          "bytes": 30685,
+          "sha256": "be6861cbedaf48559e402de457d1db28cc7d29c1b03ece25289af382d409a0d1",
+          "author_identifier_screen": "PASS_LIMITED",
+          "author_metadata": ""
+        },
+        {
+          "file": "Figure5.pdf",
+          "pages": 1,
+          "bytes": 58635,
+          "sha256": "5041a72186787ab72ceddcd8af05f224894a0c324d1e4ecd7ca7488bcc66bbde",
+          "author_identifier_screen": "PASS_LIMITED",
+          "author_metadata": ""
+        },
+        {
+          "file": "Figure6.pdf",
+          "pages": 1,
+          "bytes": 23460,
+          "sha256": "f940cc43dc8f05720107a9b370b81ad02e17acbb0cfd4cb766e2c2631677fcdb",
+          "author_identifier_screen": "PASS_LIMITED",
+          "author_metadata": ""
+        },
+        {
+          "file": "Manuscript.pdf",
+          "pages": 29,
+          "bytes": 119540,
+          "sha256": "e3db829a4594c63bdfe8e8358ea9cd9059bbbe186ec55725e1eb39a4b413b337",
+          "author_identifier_screen": "PASS_LIMITED",
+          "author_metadata": "Anonymous"
+        },
+        {
+          "file": "Supplement.pdf",
+          "pages": 5,
+          "bytes": 70798,
+          "sha256": "901a97bacc72d0a370a67d46053fca59879bf5fa313e868fd967055acf4c6948",
+          "author_identifier_screen": "PASS_LIMITED",
+          "author_metadata": "Anonymous"
+        }
+      ],
+      "continuous_manuscript_lines_checked": 747,
+      "supplement_blocks_and_cells_checked": 66,
+      "six_figure_bytes_unchanged": true,
+      "rendered_manuscript_preview_pages": [
+        1,
+        10,
+        24,
+        29
+      ],
+      "human_visual_review_completed": false,
+      "anonymous_review_access_verified": false,
+      "complete_external_archive_verified": false,
+      "submission_ready": false,
+      "original_q1_trajectory_shards_unresolved": 0,
+      "original_q1_trajectory_shards_recovered": 32,
+      "original_q1_paths_reverified": 1088,
+      "q1_recovery_receipt_sha256": "88a3b5a98c686ab35e60b561d4a9017ea91a3cf6175b33bf33f40c0c905e8c5d",
+      "new_biological_updates": 0,
+      "note": "QA and receipt are author-side only; do not send with anonymous review PDFs."
+    },
+    "figure_pdf_git_blobs": [
+      {
+        "path": "submission/amnat/Figure1.pdf",
+        "git_blob_sha1": "f360133624081081da68d8239dca63ff61ffc983",
+        "bytes": 19891
+      },
+      {
+        "path": "submission/amnat/Figure2.pdf",
+        "git_blob_sha1": "9a2660607609286d268f087924df6d438ba94979",
+        "bytes": 41958
+      },
+      {
+        "path": "submission/amnat/Figure3.pdf",
+        "git_blob_sha1": "5585e67670d6c292fa93940c1ca492b55e5084bd",
+        "bytes": 21752
+      },
+      {
+        "path": "submission/amnat/Figure4.pdf",
+        "git_blob_sha1": "7c1112f844e6bc81cb10a8a8dca1ef2953309ad4",
+        "bytes": 30685
+      },
+      {
+        "path": "submission/amnat/Figure5.pdf",
+        "git_blob_sha1": "65eeef352fc1d123f2976116616fec9b2ee48988",
+        "bytes": 58635
+      },
+      {
+        "path": "submission/amnat/Figure6.pdf",
+        "git_blob_sha1": "1f4faeb366b1a433b3c09cf538ab61bd88afca67",
+        "bytes": 23460
+      }
+    ],
+    "current_article_and_supplement_git_blobs_match": true,
+    "all_six_tracked_figure_pdf_git_blobs_match": true,
+    "new_pdf_render_or_visual_inspection": false
+  },
+  "supersedes_only_current_figure_mapping": "docs/CHAPTER2_FIVE_RESULTS_FIGURE_MAP_20261021.md",
+  "old_tracked_manuscript_supplement_pdfs_not_current": true,
+  "limitations": [
+    "Original exported PDF receipt is from CI logs; newly retrieved Library ZIP has only matching length, not independent SHA-256/CRC.",
+    "SVG source-number checks do not establish pixel rendering or full human visual review; prior PDF production receipt checked text and limited identifiers.",
+    "Historical figure assembly script must not overwrite corrected Figure 4 or replace November Figures 1/3.",
+    "Original archive availability gaps remain unchanged."
+  ]
 }
