@@ -48,33 +48,6 @@ jobs:
           path: amnat-review-current/
           if-no-files-found: error
           retention-days: 90
-      # Temporary author-side read-only package export; remove after receipt intake.
-      - name: Build and verify isolated AmNat compact read-only kit
-        if: >-
-          github.event_name == 'pull_request' &&
-          github.event.pull_request.head.repo.full_name == github.repository &&
-          github.head_ref == 'archive/amnat-compact-readonly-kit-20261204' &&
-          matrix.python-version == '3.11'
-        run: |
-          set -eu
-          mkdir -p "$RUNNER_TEMP/amnat-compact-export"
-          python -m scripts.build_chapter2_amnat_compact_readonly_kit_20261204 --out "$RUNNER_TEMP/amnat-compact-export/AmNat_compact_readonly_kit.zip" > "$RUNNER_TEMP/amnat-compact-export/BUILD_RECEIPT.json"
-          python -m zipfile -e "$RUNNER_TEMP/amnat-compact-export/AmNat_compact_readonly_kit.zip" "$RUNNER_TEMP/amnat-compact-extracted"
-          (cd "$RUNNER_TEMP/amnat-compact-extracted" && python -B verify_readonly.py --out "$RUNNER_TEMP/amnat-compact-export/readback")
-          cat "$RUNNER_TEMP/amnat-compact-export/BUILD_RECEIPT.json"
-          cat "$RUNNER_TEMP/amnat-compact-export/readback/CHECK_RECEIPT.json"
-      - name: Retain compact author-side kit and readback
-        if: >-
-          github.event_name == 'pull_request' &&
-          github.event.pull_request.head.repo.full_name == github.repository &&
-          github.head_ref == 'archive/amnat-compact-readonly-kit-20261204' &&
-          matrix.python-version == '3.11'
-        uses: actions/upload-artifact@v4
-        with:
-          name: amnat-compact-readonly-kit
-          path: ${{ runner.temp }}/amnat-compact-export/
-          if-no-files-found: error
-          retention-days: 90
       - name: Run pytest
         run: |
           pytest -q --junitxml=pytest-${{ matrix.python-version }}.xml 2>&1 | tee pytest-${{ matrix.python-version }}.log
