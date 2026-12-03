@@ -224,8 +224,9 @@
         "receipt_blob": "23b4288d05a70a2ff82fcbb6af90b807c7c1d80d"
       },
       "library_saved": true,
-      "readback_length_matched": false,
-      "independent_library_copy_sha256_crc_verified": false
+      "readback_length_matched": true,
+      "independent_library_copy_sha256_crc_verified": false,
+      "readback_length_rechecked_date": "2026-12-04"
     },
     {
       "relative_path": "amnat-compact-20261204/AmNat_compact_readonly_kit_verified_20261204.zip",
@@ -264,5 +265,11 @@
     "A pass verifies outer SHA-256 and immediate ZIP CRC only, not a complete nested raw biological audit or original availability.",
     "No new biological execution or external transfer."
   ],
-  "submission_ready": false
+  "submission_ready": false,
+  "latest_length_readback": {
+    "date": "2026-12-04",
+    "copies_with_matching_materialized_length": 17,
+    "bytes": 698365836,
+    "independent_sha256_crc_verified_copies": 0
+  }
 }
