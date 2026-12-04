@@ -1,0 +1,92 @@
+{
+  "schema": "amnat_evolution12544_actions_archive_recovery_v1",
+  "date": "2026-12-04",
+  "status": "ORIGINAL_ACTIONS_OUTER_INNER_AND_ALL_50_SOURCE_ZIPS_12544_CASE_AUDIT_STEPS_PASSED",
+  "user_supplied_source_run": 38136144236,
+  "source_run_head": "1fb98dffd5cb6362722a3f94ac58fe627da1af07",
+  "source_build_job": 114460289648,
+  "outer_actions_zip": {
+    "artifact_id": 11700689052,
+    "name": "chapter2-public-archive-20261006",
+    "bytes": 518373628,
+    "sha256": "a1cb9c780cec8ea61e60b76a42a36a22ba304fa85fdb5fc4249856c7cf7f0ec6",
+    "expires_utc": "2027-01-09T11:35:49Z",
+    "private_download_succeeded": true,
+    "library_saved": true,
+    "library_listed_size_bytes": 518373628,
+    "independent_library_sha256_crc_checked": false
+  },
+  "inner_build_receipt": {
+    "filename": "chapter2_public_archive_20261006.zip",
+    "bytes": 518372739,
+    "sha256": "ed44adff9ae3833d2257d690f9b7654f0e54b4904751a3b96163d190613f78f8",
+    "recorded_in_original_successful_build_log": true,
+    "original_artifact_count": 50,
+    "original_artifact_bytes": 518129082,
+    "declared_cases": {
+      "confirmatory": 4096,
+      "assurance_generality": 8448
+    },
+    "original_shards": 48,
+    "original_summaries": 2
+  },
+  "historical_distinct_outer_container": {
+    "bytes": 518372739,
+    "sha256": "0596de11afea2f9f0b5a781f6d0ddd1fa7ea772f048ec0ccfc06e9ecbbf60695",
+    "identity_rule": "Do not require matching bundle-container SHA between distinct assemblies; compare all 50 original ZIPs against frozen identities. Different wrapper bytes do not prove scientific content difference."
+  },
+  "historical_recovery_receipt": {
+    "path": "data/submission/chapter2_evolution_archive_recovery_20261011.json",
+    "git_blob": "c8914a26bb84087a452bfa224c7f6649bfe5fe68"
+  },
+  "fresh_outer_actions_and_all_50_member_audit": true,
+  "new_biological_updates": 0,
+  "external_deposit": false,
+  "anonymous_reviewer_access_verified": false,
+  "submission_ready": false,
+  "fresh_source_audit": {
+    "verified_head": "05cac2392ca53c87fcf21248bbb5313fd4bdd233",
+    "run": 47236132165,
+    "job": 144715631256,
+    "verification_script_git_blob": "05510c7cd7af83a8abc730eaf4e7c58a47ef9815",
+    "successful_steps": [
+      {
+        "name": "Authenticate recovered evolution archive and all original case records",
+        "number": 8,
+        "conclusion": "success"
+      },
+      {
+        "name": "Retain recovered evolution source-only verification receipts",
+        "number": 9,
+        "conclusion": "success"
+      }
+    ],
+    "required_success_guards": {
+      "outer_exact_size_sha256": true,
+      "inner_exact_size_sha256": true,
+      "all_original_zip_count": 50,
+      "all_original_zip_bytes": 518129082,
+      "original_case_pairs": 12544,
+      "raw_shards": 48,
+      "exact_task_coverage": true,
+      "byte_hash_size_crc_receipt_or_source_mismatches": 0
+    },
+    "evidence_scope": "Success is established by exact-head completed verification step, source-code fail-closed guards and subsequent receipt artifact upload. The raw JSON receipt itself has been retrieved but its contents and additional reported totals have not been read due to local runtime and log retrieval errors. This is fresh original artifact verification, not verification of the Library copy or new scientific bootstrap/replay.",
+    "receipt_artifact": {
+      "id": 15788938378,
+      "name": "evolution12544-recovered-source-readback",
+      "bytes": 10990,
+      "sha256": "5f762c138bfc4c2f879d4ad3504d8da23827b0387ee8bd612dde4d51f24dbc58",
+      "expires_utc": "2027-03-04T00:25:39Z",
+      "private_saved": true,
+      "receipt_contents_directly_read": false,
+      "private_copy_sha256_crc_verified": false
+    },
+    "ordinary_ci_at_intake": "in_progress"
+  },
+  "workflow_restoration": {
+    "original_blob": "4d37d0d9cfada5312bbb27c5f08e4c5f5f03e722",
+    "temporary_steps_removed": true,
+    "require_new_exact_head_ci": true
+  }
+}
