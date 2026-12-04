@@ -1,7 +1,7 @@
 {
   "schema": "amnat_bridge24576_user_upload_intake_v1",
   "date": "2026-12-04",
-  "status": "USER_UPLOADED_HISTORICAL_BUNDLE_CANDIDATE_PRIVATE_SAVED_LENGTH_MATCH_PENDING_BYTE_AUDIT",
+  "status": "HISTORICAL_17_ORIGINAL_ZIP_VERIFICATION_RECEIPT_RECOVERED_AND_RECONCILED_CURRENT_BUNDLE_BYTE_AUDIT_PENDING",
   "source_original_run": 36311030639,
   "original_filename": "ch2_fig3_panelA_original_endpoint_artifacts_verified_20261015.zip",
   "uploaded_filename": "ch2_fig3_panelA_original_endpoint_artifacts_verified_20261015(2).zip",
@@ -43,10 +43,31 @@
   },
   "local_execution_blocker": "Attempted to open the exact attached path in Python twice and via local execution; runtime errors prevented any direct byte inspection. The Library copy materialized at the recorded exact historical length. No hash, CRC or numerical check is inferred from length.",
   "other_recovery": {
-    "original_evolution_12544": "Recovered Actions bundle 11700689052 from user-located run 38136144236; private saved, independent original-case audit in PR #677, not yet claimed complete."
+    "original_evolution_12544": "Original 50 source ZIPs and 12544 case records reverified in merged PR #677; separate numerical reaggregation PR #682 remains in progress."
   },
   "new_biological_updates": 0,
   "external_deposit": false,
   "anonymous_reviewer_access_verified": false,
-  "submission_ready": false
+  "submission_ready": false,
+  "historical_receipt_reconciliation": {
+    "date": "2026-12-04",
+    "receipt_filename": "VERIFIED_MANIFEST_NOT_FULL_TRAJECTORY_RAW(2).json",
+    "original_receipt_saved_privately": true,
+    "receipt_text_read": true,
+    "receipt_file_sha256_checked": false,
+    "recorded_historical_status": "SOURCE_OUTER_BYTES_17_OF_17_SHA256_CRC_VERIFIED_AND_EIGHT_PLOTTED_PANEL_A_MEANS_RECOMPUTED",
+    "frozen_manifest_git_blob": "d1da110d20077003a4772e507fae97bd0fc6955a",
+    "committed_summary_git_blob": "a0fdb9ccba5c2f9c3e564c3e4a1b205ab8693322",
+    "original_artifact_id_size_sha256_records_matching": 17,
+    "shard_case_count_records_matching": 16,
+    "original_zip_bytes": 926697,
+    "recorded_cases": 24576,
+    "independent_history_seeds": 128,
+    "all_history_seeds_match": true,
+    "recorded_source_files": 20,
+    "recorded_source_code_parity": true,
+    "reported_means_matching": 8,
+    "max_abs_difference_from_committed_summary": 1.1102230246251565e-16,
+    "scope": "The recovered historical receipt documents original 17-ZIP SHA-256/CRC readback and eight endpoint means. The current operation reconciles the receipt's recorded identities and values against existing frozen records; it does not open the recently uploaded outer ZIP, independently rehash the JSON file bytes, or recompute endpoints, variance components, split-half correlations or bootstrap/permutation from data. The historical plotted panel is not current AmNat Figure 3."
+  }
 }
