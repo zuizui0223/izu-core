@@ -1,0 +1,463 @@
+{
+  "schema": "amnat_historical_aggregate_arithmetic_and_availability_20261204_v1",
+  "date": "2026-12-04",
+  "status": "PASS_COMMITTED_AGGREGATE_ARITHMETIC_ONLY_RAW_ARCHIVES_NOT_LOCATED",
+  "source_commit": "5eef6e48c1298551a06dbc811fad05c34af9e265",
+  "source_blobs": [
+    {
+      "path": "data/results/chapter2_1005_confirmatory_replication_20261006.json",
+      "git_blob_sha1": "4537b82ba08f2a89f362cb9e5a6a395384af8db1"
+    },
+    {
+      "path": "data/results/chapter2_assurance_generality_20261006.json",
+      "git_blob_sha1": "4d390b4fb1a5d05c3bf58ea3aee2b1251cf945a3"
+    },
+    {
+      "path": "data/results/chapter2_history_demography_repeatability_audit_20261003.json",
+      "git_blob_sha1": "a26b66a440969d9b8946c32701bfb94fc161fa0f"
+    },
+    {
+      "path": "data/results/model3_ch2_bridge_prospective_frozen_20260927.json",
+      "git_blob_sha1": "81d3fbdbcf72e8338f48b43173eac4ea1d22f4d6"
+    },
+    {
+      "path": "docs/deposit/chapter2_amnat_q1_original_recovery_20261201.json",
+      "git_blob_sha1": "7ee79892d722b726f488c428b340ffd9f6a2d7e9"
+    },
+    {
+      "path": "docs/CHAPTER2_AMNAT_MAJOR_ARTICLE_DRAFT_20261117.md",
+      "git_blob_sha1": "1d165ddfabd0bc0b00b987cc03004a5ac9da67d2"
+    },
+    {
+      "path": "docs/CHAPTER2_AMNAT_SUPPLEMENT_SOURCE_TABLES_20261117.md",
+      "git_blob_sha1": "4605614a7fec930714916372c511e14d06ed3377"
+    }
+  ],
+  "checks": {
+    "historical_sequence_threshold_cells": [
+      {
+        "setting": "assurance_cost",
+        "mutation": 0,
+        "threshold": 0.025,
+        "assurance_first": 42,
+        "denom": 64,
+        "proportion": 0.65625,
+        "recorded_interval": [
+          0.53125,
+          0.765625
+        ]
+      },
+      {
+        "setting": "assurance_cost",
+        "mutation": 0,
+        "threshold": 0.05,
+        "assurance_first": 42,
+        "denom": 64,
+        "proportion": 0.65625,
+        "recorded_interval": [
+          0.53125,
+          0.765625
+        ]
+      },
+      {
+        "setting": "assurance_cost",
+        "mutation": 0,
+        "threshold": 0.1,
+        "assurance_first": 37,
+        "denom": 64,
+        "proportion": 0.578125,
+        "recorded_interval": [
+          0.453125,
+          0.703125
+        ]
+      },
+      {
+        "setting": "assurance_cost",
+        "mutation": 0.01,
+        "threshold": 0.025,
+        "assurance_first": 48,
+        "denom": 64,
+        "proportion": 0.75,
+        "recorded_interval": [
+          0.640625,
+          0.8445312499999886
+        ]
+      },
+      {
+        "setting": "assurance_cost",
+        "mutation": 0.01,
+        "threshold": 0.05,
+        "assurance_first": 51,
+        "denom": 64,
+        "proportion": 0.796875,
+        "recorded_interval": [
+          0.6875,
+          0.890625
+        ]
+      },
+      {
+        "setting": "assurance_cost",
+        "mutation": 0.01,
+        "threshold": 0.1,
+        "assurance_first": 59,
+        "denom": 64,
+        "proportion": 0.921875,
+        "recorded_interval": [
+          0.84375,
+          0.984375
+        ]
+      },
+      {
+        "setting": "prior_selfing",
+        "mutation": 0,
+        "threshold": 0.025,
+        "assurance_first": 26,
+        "denom": 64,
+        "proportion": 0.40625,
+        "recorded_interval": [
+          0.28125,
+          0.53125
+        ]
+      },
+      {
+        "setting": "prior_selfing",
+        "mutation": 0,
+        "threshold": 0.05,
+        "assurance_first": 40,
+        "denom": 64,
+        "proportion": 0.625,
+        "recorded_interval": [
+          0.5,
+          0.734375
+        ]
+      },
+      {
+        "setting": "prior_selfing",
+        "mutation": 0,
+        "threshold": 0.1,
+        "assurance_first": 47,
+        "denom": 64,
+        "proportion": 0.734375,
+        "recorded_interval": [
+          0.625,
+          0.84375
+        ]
+      },
+      {
+        "setting": "prior_selfing",
+        "mutation": 0.01,
+        "threshold": 0.025,
+        "assurance_first": 20,
+        "denom": 64,
+        "proportion": 0.3125,
+        "recorded_interval": [
+          0.203125,
+          0.421875
+        ]
+      },
+      {
+        "setting": "prior_selfing",
+        "mutation": 0.01,
+        "threshold": 0.05,
+        "assurance_first": 30,
+        "denom": 64,
+        "proportion": 0.46875,
+        "recorded_interval": [
+          0.34375,
+          0.59375
+        ]
+      },
+      {
+        "setting": "prior_selfing",
+        "mutation": 0.01,
+        "threshold": 0.1,
+        "assurance_first": 52,
+        "denom": 64,
+        "proportion": 0.8125,
+        "recorded_interval": [
+          0.71875,
+          0.90625
+        ]
+      }
+    ],
+    "original_four_setting": [
+      {
+        "setting": "delayed_control",
+        "temporal_fixed_far_change": {
+          "mean": -0.31934810946086467,
+          "bootstrap95": [
+            -0.3304668622606291,
+            -0.3073469098015144
+          ]
+        },
+        "spatial_fixed_contrast": {
+          "mean": -0.44128242582930155,
+          "bootstrap95": [
+            -0.45637264680001927,
+            -0.42619382796662975
+          ]
+        },
+        "spatial_evolving_contrast": {
+          "mean": -0.28074304670666633,
+          "bootstrap95": [
+            -0.30099331680152736,
+            -0.2600777281240495
+          ]
+        },
+        "attenuation": 0.16053937912263522,
+        "recorded_attenuation_interval": [
+          0.14182360363683624,
+          0.17886069341313543
+        ],
+        "passes": true
+      },
+      {
+        "setting": "prior_selfing",
+        "temporal_fixed_far_change": {
+          "mean": -0.331631067600059,
+          "bootstrap95": [
+            -0.3406965934607362,
+            -0.32230020599675213
+          ]
+        },
+        "spatial_fixed_contrast": {
+          "mean": -0.3017682772560246,
+          "bootstrap95": [
+            -0.31716277080639255,
+            -0.286648903532111
+          ]
+        },
+        "spatial_evolving_contrast": {
+          "mean": -0.08175277674901858,
+          "bootstrap95": [
+            -0.0970941412648009,
+            -0.06564717388816216
+          ]
+        },
+        "attenuation": 0.22001550050700602,
+        "recorded_attenuation_interval": [
+          0.20252593015115306,
+          0.23825568991764065
+        ],
+        "passes": true
+      },
+      {
+        "setting": "pollen_discount",
+        "temporal_fixed_far_change": {
+          "mean": -0.3347342602636082,
+          "bootstrap95": [
+            -0.3445588798205342,
+            -0.32454156231730724
+          ]
+        },
+        "spatial_fixed_contrast": {
+          "mean": -0.3305353881101559,
+          "bootstrap95": [
+            -0.34608415575972307,
+            -0.31514430511656755
+          ]
+        },
+        "spatial_evolving_contrast": {
+          "mean": -0.1390345813575783,
+          "bootstrap95": [
+            -0.15441586379857072,
+            -0.12468499028631932
+          ]
+        },
+        "attenuation": 0.19150080675257763,
+        "recorded_attenuation_interval": [
+          0.176167693432592,
+          0.20685212769417097
+        ],
+        "passes": true
+      },
+      {
+        "setting": "assurance_cost",
+        "temporal_fixed_far_change": {
+          "mean": -0.3145668892391059,
+          "bootstrap95": [
+            -0.3257255666098675,
+            -0.3031553073824159
+          ]
+        },
+        "spatial_fixed_contrast": {
+          "mean": -0.433700386719742,
+          "bootstrap95": [
+            -0.4501496413405144,
+            -0.41710334196857973
+          ]
+        },
+        "spatial_evolving_contrast": {
+          "mean": -0.3329515119189244,
+          "bootstrap95": [
+            -0.34803776455991287,
+            -0.31743850802585144
+          ]
+        },
+        "attenuation": 0.10074887480081757,
+        "recorded_attenuation_interval": [
+          0.0841941106536984,
+          0.11773260968028547
+        ],
+        "passes": true
+      }
+    ],
+    "historical_repeatability": [
+      {
+        "key": "natural",
+        "recorded_variance_components": {
+          "history": 0.005486218868538884,
+          "history_by_start": -0.00018386281531676584,
+          "demographic_residual": 0.026772169385637572,
+          "history_nonnegative": 0.005486218868538884,
+          "history_by_start_nonnegative": 0
+        },
+        "single_trajectory_icc_recalculated": 0.17007107811186412,
+        "eight_repeat_reliability_recalculated": 0.621123099130166,
+        "split_half_r": 0.689658686195989,
+        "mixed_at_epsilon0": 12,
+        "mean_effect": -0.1446356879340278
+      },
+      {
+        "key": "richness_matched",
+        "recorded_variance_components": {
+          "history": 0.0015445461957021521,
+          "history_by_start": 0.000333159939848335,
+          "demographic_residual": 0.025730247384025955,
+          "history_nonnegative": 0.0015445461957021521,
+          "history_by_start_nonnegative": 0.000333159939848335
+        },
+        "single_trajectory_icc_recalculated": 0.06801323155731301,
+        "eight_repeat_reliability_recalculated": 0.3686122704998782,
+        "split_half_r": 0.42415580430257954,
+        "mixed_at_epsilon0": 68,
+        "mean_effect": 0.0333226521809896
+      },
+      {
+        "key": "visitor_pooled",
+        "recorded_variance_components": {
+          "history": 0.0004181066672563475,
+          "history_by_start": -0.00012012661759895019,
+          "demographic_residual": 0.02915543870320397,
+          "history_nonnegative": 0.0004181066672563475,
+          "history_by_start_nonnegative": 0
+        },
+        "single_trajectory_icc_recalculated": 0.01413786078127702,
+        "eight_repeat_reliability_recalculated": 0.10291763944166836,
+        "split_half_r": 0.21407060656596144,
+        "mixed_at_epsilon0": 0,
+        "mean_effect": -0.22594960530598965
+      },
+      {
+        "key": "large_capacity",
+        "recorded_variance_components": {
+          "history": 0.008005620834957303,
+          "history_by_start": 0.0007480036211876249,
+          "demographic_residual": 0.01489035968663829,
+          "history_nonnegative": 0.008005620834957303,
+          "history_by_start_nonnegative": 0.0007480036211876249
+        },
+        "single_trajectory_icc_recalculated": 0.3702262868763076,
+        "eight_repeat_reliability_recalculated": 0.8246529353907934,
+        "split_half_r": 0.8517982916805625,
+        "mixed_at_epsilon0": 1,
+        "mean_effect": -0.27164972093370177
+      }
+    ],
+    "fresh_founder_distinct_cohort": [
+      {
+        "setting": "delayed_control",
+        "temporal_fixed_far_change": {
+          "mean": -0.21747828953491283,
+          "negative": 63,
+          "n": 64
+        },
+        "interaction": 0.09612172296330863,
+        "interval": [
+          0.02201964857215239,
+          0.16860743202546297
+        ],
+        "supported": true
+      },
+      {
+        "setting": "prior_selfing",
+        "temporal_fixed_far_change": {
+          "mean": -0.2778023732791604,
+          "negative": 64,
+          "n": 64
+        },
+        "interaction": 0.1924651667465477,
+        "interval": [
+          0.11075597420349503,
+          0.27558889974580625
+        ],
+        "supported": true
+      },
+      {
+        "setting": "pollen_discount",
+        "temporal_fixed_far_change": {
+          "mean": -0.2868655296600111,
+          "negative": 64,
+          "n": 64
+        },
+        "interaction": 0.16301179218475836,
+        "interval": [
+          0.047328698844637536,
+          0.27369049484768204
+        ],
+        "supported": true
+      },
+      {
+        "setting": "assurance_cost",
+        "temporal_fixed_far_change": {
+          "mean": -0.21904719753411,
+          "negative": 62,
+          "n": 64
+        },
+        "interaction": 0.04427079114203726,
+        "interval": [
+          -0.04406478047975595,
+          0.13083733087450233
+        ],
+        "supported": false
+      }
+    ]
+  },
+  "current_manuscript_claims": [
+    {
+      "pattern": "With expressed assurance fixed at A=0.5",
+      "scope": "original Figure 2 and fresh independent support",
+      "line": 73
+    },
+    {
+      "pattern": "Allowing A evolution compressed",
+      "scope": "original all-four and fresh 3/4 distinction",
+      "line": 79
+    },
+    {
+      "pattern": "eight-repeat reliability increasing from .621 to .825",
+      "scope": "historical endpoint bridge",
+      "line": 91
+    },
+    {
+      "pattern": "51/64 histories under costly delayed selfing",
+      "scope": "historical sequence confirmation",
+      "line": 127
+    }
+  ],
+  "source_limits": {
+    "old_evolution": "All 12 threshold cells and four setting contrasts/decisions rechecked from the committed numerical reports; cannot freshly regenerate individual traces, original bootstrap intervals, or raw sample composition without the 48 original shards.",
+    "historical_repeatability": "ICC and eight-repeat reliability rederived from committed variance components, sign counts and means reconciled with the separate frozen bridge readout, split-half differences checked arithmetically. Cannot recompute ANOVA variance components, split-half correlations, bootstrap or permutation distributions from the currently available aggregate values.",
+    "fresh_founder": "Previously fully recovered and reverified 1088 original paths remain separate. All four actual-founder-relative means negative; original 3/4 conjunctive decision inconclusive. No new biological data."
+  },
+  "editorial_options": {
+    "current": "Keep the existing paper and figures unchanged, while seeking the missing original backups and disclosing the archive gap in any author review.",
+    "fallback_not_approved": "If originals remain unavailable, evaluate an explicitly documented narrower evidence version. A possible Figure 2 replacement uses the distinct fully recovered fresh-founder temporal fixed-A estimates, with its own denominators and separately derived uncertainty; the old four-setting compression and 51/64 vs 30/64 statements and 0.621 vs 0.825 historical reliability would remain labelled historical/aggregate-only or be omitted from focal evidence only with author approval. This is not a replacement of original data, and cannot repair the existing all-four R2 inconclusive decision."
+  },
+  "fresh_raw_scientific_recomputation": false,
+  "bootstrap_recomputed": false,
+  "new_biological_updates": 0,
+  "external_deposit": false,
+  "anonymous_reviewer_access_verified": false,
+  "submission_ready": false
+}
