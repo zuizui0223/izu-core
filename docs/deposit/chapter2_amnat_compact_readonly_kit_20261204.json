@@ -1,0 +1,125 @@
+{
+  "schema": "amnat_compact_readonly_source_kit_v1",
+  "status": "PARTIAL_AUTHOR_SIDE_READBACK_KIT_NOT_FULL_DEPOSIT",
+  "source_revision": "e63315d42622d6c2b1e50c29ea21c04f6f80e009",
+  "files": [
+    {
+      "path": "scripts/__init__.py",
+      "bytes": 59,
+      "git_blob_sha1": "9eabbea70d1f3997c6174154316c77b817e96c89"
+    },
+    {
+      "path": "scripts/check_chapter2_amnat_november_endpoints_20261203.py",
+      "bytes": 9020,
+      "git_blob_sha1": "67a667cb40c6f10ffaca5883ac87f2fd3c4074bb"
+    },
+    {
+      "path": "scripts/audit_chapter2_genetic_access_paired_clock_20261014.py",
+      "bytes": 11785,
+      "git_blob_sha1": "d01bc3ae22f0aa4200a0a660bd7860c880595e2d"
+    },
+    {
+      "path": "scripts/report_chapter2_common_cohort_bridge.py",
+      "bytes": 3553,
+      "git_blob_sha1": "83b2629d99eed9915c757f5586ba901ee566a963"
+    },
+    {
+      "path": "scripts/analyze_founder_predictability_20261021.py",
+      "bytes": 5987,
+      "git_blob_sha1": "b385f3675013de2725a55778f9d76ba1a6094e67"
+    },
+    {
+      "path": "scripts/variation_clock_readback_20261019.py",
+      "bytes": 14994,
+      "git_blob_sha1": "01275217a0dd0b92aae526786d2ae1ea04a82f5d"
+    },
+    {
+      "path": "data/results/chapter2_direct_return_order_pilot_20261112.csv.gz",
+      "bytes": 418,
+      "git_blob_sha1": "e15d963c5bbf5fc66285ebd16b7eb0a0be9db7fa"
+    },
+    {
+      "path": "data/results/chapter2_common_cohort_bridge_20261112.csv.gz",
+      "bytes": 12432,
+      "git_blob_sha1": "d1d38ae672dd0c36ba8f7bb8f85b0d9fcff65f3e"
+    },
+    {
+      "path": "data/results/genetic_access_pilot_20261014/PAIRED_CLOCK_RETROSPECTIVE_20261014.json",
+      "bytes": 6976,
+      "git_blob_sha1": "14fff3916054b423ed616b86fc30ab033b16a3fc"
+    },
+    {
+      "path": "data/results/genetic_access_pilot_20261014/main_c0_independently_verified.json",
+      "bytes": 87705,
+      "git_blob_sha1": "09bcbf77d1aa0e5da755d95da5f342ded00aecf2"
+    },
+    {
+      "path": "data/results/genetic_access_pilot_20261014/main_c3_independently_verified.json",
+      "bytes": 87771,
+      "git_blob_sha1": "e978ec6316fe041f7afccd5181adbc9b7c89466c"
+    },
+    {
+      "path": "data/results/genetic_access_pilot_20261014/main_c4_independently_verified.json",
+      "bytes": 87723,
+      "git_blob_sha1": "a34d8c3aa7aaca031adb6eed3fc5ca7b7b9d3e1c"
+    },
+    {
+      "path": "data/results/genetic_access_pilot_20261014/confirmation_c0_independently_verified.json",
+      "bytes": 89781,
+      "git_blob_sha1": "761c9fd595a4ddaa98e7355bb6b6c7dbf3e42a38"
+    },
+    {
+      "path": "data/results/genetic_access_pilot_20261014/confirmation_c3_independently_verified.json",
+      "bytes": 89828,
+      "git_blob_sha1": "8f8c4f18c8afb68b683bcc66b9f9de1b7a33ca44"
+    },
+    {
+      "path": "data/results/genetic_access_pilot_20261014/confirmation_c4_independently_verified.json",
+      "bytes": 89818,
+      "git_blob_sha1": "5f7a3b4de5fa6cd9ab6db271d8edb24d77fc9282"
+    },
+    {
+      "path": "docs/audits/CHAPTER2_FOUNDER_PREDICTABILITY_MATRIX_20261021.npz",
+      "bytes": 469123,
+      "git_blob_sha1": "86cd2c1262077276d00722ff6240a9bd40dfa6d1"
+    },
+    {
+      "path": "docs/audits/CHAPTER2_FOUNDER_PREDICTABILITY_MATRIX_20261021.json",
+      "bytes": 10294,
+      "git_blob_sha1": "286e1bce9abe9f029b51f41fd3de47fdfc88d230"
+    },
+    {
+      "path": "docs/audits/CHAPTER2_CONFIRM160_ASSET_SHA256_20261019.json",
+      "bytes": 8478,
+      "git_blob_sha1": "ca96ac45105ba4782d12ec6b01d607c3a60ecb37"
+    },
+    {
+      "path": "docs/audits/CHAPTER2_FOUNDER_PREDICTABILITY_20261021.json",
+      "bytes": 5326,
+      "git_blob_sha1": "9b43605d42497279016463119fe36162aebd579d"
+    },
+    {
+      "path": "docs/CHAPTER2_COMMON_COHORT_BRIDGE_20261112.md",
+      "bytes": 7448,
+      "git_blob_sha1": "c89615b37f577bf2beba16676d6c6606d52178c9"
+    },
+    {
+      "path": "docs/CHAPTER2_DIRECT_RETURN_ORDER_PILOT_20261112.md",
+      "bytes": 3827,
+      "git_blob_sha1": "d3e6f9cbf15a7da880fdfffd15e384fb3cd917f9"
+    }
+  ],
+  "expected_files": 21,
+  "expected_bytes": 1102346,
+  "procedures": [
+    "November paired/bridge saved endpoints",
+    "1536 genetic-width event receipts",
+    "November bridge descriptive report",
+    "B8 stored-matrix prediction"
+  ],
+  "limits": [
+    "No biological execution or raw-genome replay",
+    "No full Figure 2 archive, four matched endpoint ZIPs, full Q4/Q5 records or other historical originals in this compact kit",
+    "Author-side only; no anonymous reviewer access, complete deposit or submission readiness"
+  ]
+}
