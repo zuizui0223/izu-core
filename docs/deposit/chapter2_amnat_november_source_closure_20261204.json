@@ -1,0 +1,142 @@
+{
+  "schema": "amnat_november_endpoint_source_closure_v1",
+  "date": "2026-12-04",
+  "status": "COMMIT_VISIBLE_IMPORT_CLOSURE_AND_HISTORICAL_PLAINTEXT_ENDPOINT_IDENTITIES_PINNED",
+  "compressed_results_introduction_commit": "cd5e300e111ca6aa100535bdbaa773cbaff7fa05",
+  "current_source_reference": "82600dac9056873943a8edbe17b259de38addabc",
+  "files": [
+    {
+      "path": "scripts/__init__.py",
+      "git_blob_sha1": "9eabbea70d1f3997c6174154316c77b817e96c89"
+    },
+    {
+      "path": "scripts/chapter2_direct_return_order_pilot.py",
+      "git_blob_sha1": "58ff8a1900002e1b1ec9d2382a29c94b63b09bb6"
+    },
+    {
+      "path": "scripts/chapter2_common_cohort_bridge.py",
+      "git_blob_sha1": "7c40656a786657f580ff06322dbc7a2aadd87e25"
+    },
+    {
+      "path": "scripts/model3_temporal_order.py",
+      "git_blob_sha1": "66fd42a64a33f0fca21832b063b54998936fcd75"
+    },
+    {
+      "path": "scripts/q3_native_runner_20261019.py",
+      "git_blob_sha1": "9c8ba3297df8c5a7655e0c5d1590af84de6858bd"
+    },
+    {
+      "path": "scripts/chapter2_q3_balanced_assurance_founders_20261018.py",
+      "git_blob_sha1": "5e1c82afd2369c6117f847be8d7f3715814cc102"
+    },
+    {
+      "path": "scripts/q3_joint_inference_20261019.py",
+      "git_blob_sha1": "61f10f1bb680310068136ea1b481f0c466c0f314"
+    },
+    {
+      "path": "scripts/model3_island/__init__.py",
+      "git_blob_sha1": "b385daf32fb3d1a2435ef97fce62f47c8f56e81f"
+    },
+    {
+      "path": "scripts/model3_island/types.py",
+      "git_blob_sha1": "0bc427b3261e7baf1651648ee879b368f9bf935b"
+    },
+    {
+      "path": "scripts/model3_island/history.py",
+      "git_blob_sha1": "0c58aee6f73ae133d96d8da4dd6678886ff3061c"
+    },
+    {
+      "path": "scripts/model3_island/randomness.py",
+      "git_blob_sha1": "46f1ee55899e729cdd09d9dbb9332694ef1e2071"
+    },
+    {
+      "path": "scripts/model3_island/population.py",
+      "git_blob_sha1": "20e90f249f63e9f37e8801d19d9b75cade2fe193"
+    },
+    {
+      "path": "scripts/model3_island/reproduction.py",
+      "git_blob_sha1": "95314698a3296b6f13b8c053c36f2df0b7b744ca"
+    },
+    {
+      "path": "scripts/report_chapter2_common_cohort_bridge.py",
+      "git_blob_sha1": "83b2629d99eed9915c757f5586ba901ee566a963"
+    },
+    {
+      "path": "pyproject.toml",
+      "git_blob_sha1": "ea3381f3f1c60723d56660ed87165641be56c954"
+    }
+  ],
+  "families": [
+    {
+      "family": "private_return",
+      "design_commit": "c39e98ffcfd73a6b286f24c1d6a943f7ba5af038",
+      "first_result_commit": "ad6f0ea024a4a917bb380ba98e6e14dc9a731075",
+      "normalized_result_commit": "3b3ca4cd9f5852059cbbbc243ce89ebb6efa9209",
+      "first_runner_blob": "ef91f89af89716cec1d0e881e5cfca1802120b13",
+      "first_csv_blob": "ce9b152331eb99675ff678499d701135326c0223",
+      "normalized_csv_blob": "4c6111de495e4da024acd4039024ee5c091bad28",
+      "plain_csv_path": "data/results/chapter2_direct_return_order_pilot_20261112.csv",
+      "plain_csv_bytes": 1967,
+      "gzip_path": "data/results/chapter2_direct_return_order_pilot_20261112.csv.gz",
+      "gzip_blob": "e15d963c5bbf5fc66285ebd16b7eb0a0be9db7fa",
+      "gzip_bytes": 418,
+      "paths": 64
+    },
+    {
+      "family": "common_cohort_bridge",
+      "design_commit": "9cfd38dd6a05950149a410b17d8b29fbdecca6d6",
+      "first_result_commit": "df66dd5a239192b327ee6e08bf2f5a6ee53b3b9f",
+      "normalized_result_commit": "df66dd5a239192b327ee6e08bf2f5a6ee53b3b9f",
+      "first_runner_blob": "7c40656a786657f580ff06322dbc7a2aadd87e25",
+      "first_csv_blob": "b2b0ac13f9578820a83a02bf9cf0069c79fb145b",
+      "normalized_csv_blob": "b2b0ac13f9578820a83a02bf9cf0069c79fb145b",
+      "plain_csv_path": "data/results/chapter2_common_cohort_bridge_20261112.csv",
+      "plain_csv_bytes": 54083,
+      "gzip_path": "data/results/chapter2_common_cohort_bridge_20261112.csv.gz",
+      "gzip_blob": "d1d38ae672dd0c36ba8f7bb8f85b0d9fcff65f3e",
+      "gzip_bytes": 12432,
+      "paths": 256
+    }
+  ],
+  "comparison": {
+    "pilot_design_to_compressed": "6 descendant commits; new producer files only in enumerated import closure; no model/helper modification",
+    "bridge_design_to_compressed": "3 descendant commits; common bridge producer added; no model/helper modification",
+    "compressed_to_current": "125 descendant commits, 76 changed paths, no pinned model/runner/pyproject change; individual current Git blobs confirmed",
+    "pilot_normalization": "First-result producer and plain CSV text match normalized copies exactly after CRLF-to-LF normalization; no numerical change."
+  },
+  "static_scope": {
+    "python_modules": 14,
+    "packaging_file": "pyproject.toml",
+    "runtime_imports": [
+      "numpy",
+      "scipy"
+    ],
+    "report_only_imports": [
+      "pandas"
+    ],
+    "project_runtime_requirements": [
+      "numpy>=1.24",
+      "scipy>=1.10",
+      "psutil>=5.9",
+      "threadpoolctl>=3.1"
+    ],
+    "source_import_scope": "Both producer modules, imported package initializers, recursively referenced local modules, plus bridge reporter and project dependency declaration. No biological execution. Configurations constructed inline."
+  },
+  "seeds": {
+    "blocks": 32,
+    "founder": 655100,
+    "visitor": 655200,
+    "demography": 655300,
+    "destination": 655400,
+    "increment": "block index 0..31",
+    "source_shared_between_pilot_and_bridge": true
+  },
+  "unresolved": [
+    "No contemporaneous executed checkout hash or actual Python/NumPy/SciPy versions recovered for the November producers. The first-result commits contain the runners and reported outcomes; they are not proof of the actual local execution environment.",
+    "Current committed gzip-to-historical-plaintext identity needs the new read-only CI check. Compressed endpoint reaggregation already passed #674.",
+    "These endpoint files are not complete annual genotype histories.",
+    "No new biological trajectory, full archive or reviewer access claimed."
+  ],
+  "new_biological_updates": 0,
+  "submission_ready": false
+}
