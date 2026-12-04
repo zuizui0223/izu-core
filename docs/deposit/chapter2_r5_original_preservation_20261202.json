@@ -1,0 +1,225 @@
+{
+  "schema": "r5_original_preservation_20261202_v1",
+  "status": "ALL_10240_ORIGINAL_ACTIONS_PATHS_READBACK_PASSED_PRIVATE_COPY_BYTE_CHECK_PENDING",
+  "date": "2026-12-02",
+  "source": {
+    "run": 39208955029,
+    "commit": "e66178385e9f09e3f46d5285368aa88439b02811",
+    "artifact_id": 12168641903,
+    "name": "readaptation-checkpoint-1.zip",
+    "bytes": 370674547,
+    "sha256": "3a8014a0706daec862a9dad46a1a211a4032e7872d2dbbc8022222de58cc1399",
+    "release_tag": "readaptation-e6617838-20261019",
+    "expires_utc": "2027-01-17T06:16:23Z"
+  },
+  "library": {
+    "saved": true,
+    "readback_materialized": true,
+    "readback_size_bytes": 370674547,
+    "independent_sha256_crc_verified": false,
+    "limitation": "Local compute service remains unavailable (ClientError); private copy was re-materialized at the correct byte count, but its SHA-256 and CRC have not been independently read back."
+  },
+  "original_release_inventory": [
+    {
+      "name": "admitted-interval-differences.json",
+      "bytes": 85622,
+      "sha256": "bd041b0b82e3f41a1bb9289eb5403cc49d1fe93d66d2588cc4dce2731e1f64db",
+      "asset_id": 655608160
+    },
+    {
+      "name": "artifact-metadata.json",
+      "bytes": 767,
+      "sha256": "c2ab2034b55314bf978668524cf748fd99d09880a1ad64b20d6c299c2369cedc",
+      "asset_id": 655543236
+    },
+    {
+      "name": "independent-audit-receipt.json",
+      "bytes": 922,
+      "sha256": "88f9d1493a6b0301afa7087772967b0c0dd631aeae1d8cc676a7566ab94f28d3",
+      "asset_id": 655608162
+    },
+    {
+      "name": "independent-raw-audit.json",
+      "bytes": 12114598,
+      "sha256": "5e221fc9765b3f35742466556a64d97b32b6b4d31d926b18984c77dc3059e9cc",
+      "asset_id": 655608163
+    },
+    {
+      "name": "readaptation-checkpoint-1.zip",
+      "bytes": 370674547,
+      "sha256": "3a8014a0706daec862a9dad46a1a211a4032e7872d2dbbc8022222de58cc1399",
+      "asset_id": 655543228
+    },
+    {
+      "name": "release-readback-receipt.json",
+      "bytes": 257,
+      "sha256": "60211afc43051b82769d3fb3f57e5a9bedd13c93ba359b1c1deead9a0367d59e",
+      "asset_id": 655608159
+    },
+    {
+      "name": "run-metadata.json",
+      "bytes": 4245,
+      "sha256": "97a7fee70ee3d9f0fa9c32be5893613a279440bd67f5b5aebbac0ee3a43b6a4c",
+      "asset_id": 655543227
+    },
+    {
+      "name": "strict-comparison-failure.json",
+      "bytes": 707,
+      "sha256": "4ba4a0096f6915c700d66a81080931147205b37edd70f3058c5632fcb6f00737",
+      "asset_id": 655608166
+    },
+    {
+      "name": "SUMMARY.json",
+      "bytes": 12114729,
+      "sha256": "e6d2cef5cc8963a5debd37b9ad325181becabfefa6d05e43b6ffc0f2b2fe2b03",
+      "asset_id": 655608206
+    }
+  ],
+  "historical_evidence": {
+    "path": "docs/audits/CHAPTER2_READAPTATION_INDEPENDENT_AUDIT_20261019.json",
+    "allocated": 10240,
+    "cohorts": 64,
+    "interval_tolerance": 1e-12
+  },
+  "fresh_raw_audit": {
+    "status": "PASS_R5_ACTIONS_PAYLOAD_AND_FROZEN_RAW_READBACK",
+    "allocated": 10240,
+    "cohorts": 64,
+    "donors": 32,
+    "groups": 320,
+    "donor_shards": [
+      0,
+      8,
+      16,
+      24
+    ],
+    "donor_release_outer_zips_retrieved": 0,
+    "producer_summary_sha256": "e6d2cef5cc8963a5debd37b9ad325181becabfefa6d05e43b6ffc0f2b2fe2b03",
+    "all_non_interval_fields_exact": true,
+    "interval_differences_vs_producer": 0,
+    "max_interval_difference": 0,
+    "interval_tolerance": 1e-12,
+    "tables": [
+      {
+        "policy": "fixed",
+        "destination": 0,
+        "allocated": 1024,
+        "occupied": 704,
+        "I_positive": 27,
+        "high_I_terminal_support": 576,
+        "low_A_terminal_support": 320
+      },
+      {
+        "policy": "fixed",
+        "destination": 1,
+        "allocated": 1024,
+        "occupied": 1024,
+        "I_positive": 109,
+        "high_I_terminal_support": 768,
+        "low_A_terminal_support": 718
+      },
+      {
+        "policy": "fixed",
+        "destination": 2,
+        "allocated": 1024,
+        "occupied": 961,
+        "I_positive": 108,
+        "high_I_terminal_support": 758,
+        "low_A_terminal_support": 581
+      },
+      {
+        "policy": "fixed",
+        "destination": 3,
+        "allocated": 1024,
+        "occupied": 1024,
+        "I_positive": 105,
+        "high_I_terminal_support": 768,
+        "low_A_terminal_support": 779
+      },
+      {
+        "policy": "fixed",
+        "destination": 4,
+        "allocated": 1024,
+        "occupied": 1021,
+        "I_positive": 113,
+        "high_I_terminal_support": 768,
+        "low_A_terminal_support": 689
+      },
+      {
+        "policy": "evolving",
+        "destination": 0,
+        "allocated": 1024,
+        "occupied": 1024,
+        "I_positive": 29,
+        "high_I_terminal_support": 734,
+        "low_A_terminal_support": 0
+      },
+      {
+        "policy": "evolving",
+        "destination": 1,
+        "allocated": 1024,
+        "occupied": 1024,
+        "I_positive": 101,
+        "high_I_terminal_support": 766,
+        "low_A_terminal_support": 0
+      },
+      {
+        "policy": "evolving",
+        "destination": 2,
+        "allocated": 1024,
+        "occupied": 1024,
+        "I_positive": 95,
+        "high_I_terminal_support": 762,
+        "low_A_terminal_support": 0
+      },
+      {
+        "policy": "evolving",
+        "destination": 3,
+        "allocated": 1024,
+        "occupied": 1024,
+        "I_positive": 115,
+        "high_I_terminal_support": 768,
+        "low_A_terminal_support": 0
+      },
+      {
+        "policy": "evolving",
+        "destination": 4,
+        "allocated": 1024,
+        "occupied": 1024,
+        "I_positive": 108,
+        "high_I_terminal_support": 767,
+        "low_A_terminal_support": 0
+      }
+    ],
+    "fresh_release_companion_files_retrieved": 0,
+    "original_actions_zip_outer_hash_rechecked": false,
+    "source_admission": true,
+    "new_biological_updates": 0,
+    "new_replay": false,
+    "external_deposit": false,
+    "submission_ready": false,
+    "scope": "Frozen source-only audit of original Actions-extracted payloads; donor lineage admitted from sealed original Q4 snapshots. Exact comparison with original producer SUMMARY. No assertion of re-download of inaccessible draft-release companions or independent outer ZIP hash.",
+    "workflow_run": 46835574490,
+    "job_id": 143303169840,
+    "verified_head": "632a4fb43f1b33912a6dfe5a45b90757bf4bddda",
+    "scientific_gate_run": 46835574517,
+    "receipt_artifact": {
+      "id": 15583143017,
+      "bytes": 1198,
+      "sha256": "0bb2f6cb03ad74a00ebde9e3064c185db1e91f1418cdae7a755d8b88b6031cd0",
+      "private_library_saved": true
+    },
+    "original_release_companion_status": "Only the matching producer SUMMARY was authenticated inside the original Actions payload; eight standalone audit/metadata companions have not been freshly retrieved.",
+    "failed_first_attempt": {
+      "run": 46828223528,
+      "reason": "draft release not found",
+      "remedy": "use original Actions payloads without changing permissions"
+    },
+    "temporary_ci_removed": true,
+    "restored_ci_blob": "4d37d0d9cfada5312bbb27c5f08e4c5f5f03e722"
+  },
+  "new_biological_updates": 0,
+  "external_deposit": false,
+  "anonymous_reviewer_access_verified": false,
+  "submission_ready": false
+}
