@@ -1,0 +1,55 @@
+{
+  "schema": "amnat_evolution12544_frozen_summary_reaggregation_receipt_v1",
+  "date": "2026-12-04",
+  "status": "ORIGINAL_STORED_TRACE_REAGGREGATION_AND_FULL_SUMMARY_COMPARISON_STEPS_PASSED",
+  "source_artifact": 11700689052,
+  "source_artifact_sha256": "a1cb9c780cec8ea61e60b76a42a36a22ba304fa85fdb5fc4249856c7cf7f0ec6",
+  "verified_head": "44275706d28820bbb1e0ddf4b6cd7dfa989a9322",
+  "run": 47303874684,
+  "job": 144941872616,
+  "script_git_blob": "3d6f817a9fec763c93c700e7d9e65797a875344d",
+  "passed_steps": [
+    {
+      "name": "Reaggregate historical evolution summaries from admitted original traces",
+      "number": 8,
+      "conclusion": "success"
+    },
+    {
+      "name": "Retain original-trace reaggregation receipts",
+      "number": 9,
+      "conclusion": "success"
+    }
+  ],
+  "verified_success_conditions": {
+    "original_zip_count": 50,
+    "original_case_count": 12544,
+    "confirmatory_cases": 4096,
+    "generality_cases": 8448,
+    "confirmatory_threshold_cells": 12,
+    "generality_settings": 4,
+    "structural_control_pairs": 128,
+    "all_full_summary_objects_match": true,
+    "exact_discrete_values": true,
+    "absolute_float_tolerance": 1e-12,
+    "original_bootstrap_recomputed": true
+  },
+  "receipt_artifact": {
+    "id": 15826330045,
+    "name": "evolution12544-frozen-summary-reaggregation",
+    "bytes": 30959,
+    "sha256": "eea49c4d294ca74e843f68894c5352c89151a0a61f54145480811048e945f3e1",
+    "expires_utc": "2027-03-04T09:09:24Z",
+    "private_library_saved": true,
+    "private_copy_hash_crc_checked": false,
+    "actual_receipt_json_directly_read": false
+  },
+  "scope": "Success follows from the exact-head verification and artifact-upload steps passing all fail-closed guards. Detailed receipt fields (actual maximum error, compared leaf counts, runtime versions) remain unread because the job log is not yet retrievable and local compute is unavailable. No new biological execution, independent implementation, new field inference or exact historical runtime identity claim.",
+  "workflow_restoration": {
+    "original_ci_blob": "4d37d0d9cfada5312bbb27c5f08e4c5f5f03e722",
+    "temporary_export_removed": true,
+    "require_new_exact_head_ci": true
+  },
+  "new_biological_updates": 0,
+  "external_deposit": false,
+  "submission_ready": false
+}
