@@ -48,6 +48,53 @@ jobs:
           path: amnat-review-current/
           if-no-files-found: error
           retention-days: 90
+      # Temporary original-trace reaggregation; remove after receipt intake.
+      - name: Reaggregate historical evolution summaries from admitted original traces
+        if: >-
+          github.event_name == 'pull_request' &&
+          github.event.pull_request.head.repo.full_name == github.repository &&
+          github.head_ref == 'archive/amnat-evolution12544-numerical-reaggregation-20261204' &&
+          matrix.python-version == '3.11'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -eu
+          git fetch --no-tags --depth=1 origin 90c43f0f7b9c441bd4251d1139547e43e6d118d6 380de3240992db691e1434f8577256ced80d5ae8 20e8e2d6ad25545b9cb4941305343b5f010a58f4
+          python - <<'PY'
+          import hashlib, os, pathlib, urllib.request
+          path = pathlib.Path(os.environ["RUNNER_TEMP"]) / "evolution12544-reaggregation-original.zip"
+          repo = os.environ["REPO"]
+          req = urllib.request.Request(
+              f"https://api.github.com/repos/{repo}/actions/artifacts/11700689052/zip",
+              headers={"Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28"},
+          )
+          req.add_unredirected_header("Authorization", f"Bearer {os.environ['GH_TOKEN']}")
+          total = 0
+          h = hashlib.sha256()
+          with urllib.request.urlopen(req, timeout=180) as src, path.open("xb") as dst:
+              for data in iter(lambda: src.read(1024*1024), b""):
+                  total += len(data)
+                  if total > 518373628:
+                      raise ValueError("Original size exceeded")
+                  h.update(data)
+                  dst.write(data)
+          if total != 518373628 or h.hexdigest() != "a1cb9c780cec8ea61e60b76a42a36a22ba304fa85fdb5fc4249856c7cf7f0ec6":
+              raise ValueError("Original artifact hash or size mismatch")
+          PY
+          python -m scripts.reaggregate_evolution12544_frozen_summaries_20261204 --outer "$RUNNER_TEMP/evolution12544-reaggregation-original.zip" --work "$RUNNER_TEMP/evolution12544-reaggregation-work" --out "$RUNNER_TEMP/evolution12544-reaggregation-receipts"
+      - name: Retain original-trace reaggregation receipts
+        if: >-
+          github.event_name == 'pull_request' &&
+          github.event.pull_request.head.repo.full_name == github.repository &&
+          github.head_ref == 'archive/amnat-evolution12544-numerical-reaggregation-20261204' &&
+          matrix.python-version == '3.11'
+        uses: actions/upload-artifact@v4
+        with:
+          name: evolution12544-frozen-summary-reaggregation
+          path: ${{ runner.temp }}/evolution12544-reaggregation-receipts/
+          if-no-files-found: error
+          retention-days: 90
       - name: Run pytest
         run: |
           pytest -q --junitxml=pytest-${{ matrix.python-version }}.xml 2>&1 | tee pytest-${{ matrix.python-version }}.log
