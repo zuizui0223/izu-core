@@ -271,5 +271,27 @@
     "copies_with_matching_materialized_length": 17,
     "bytes": 698365836,
     "independent_sha256_crc_verified_copies": 0
+  },
+  "latest_recovery_followup": {
+    "date": "2026-12-04",
+    "note": "The frozen 17-copy verification batch and original historical missing-state snapshot are retained unchanged for audit reproducibility. The later recovery statuses below supersede only those availability statements. Additional copies are outside the original 17-copy batch.",
+    "historical_evolution_archive": {
+      "current": "original 50 source ZIPs and 12544 cases authenticated from recovered Actions artifact",
+      "receipt": "docs/deposit/chapter2_amnat_evolution12544_actions_recovery_20261204.json",
+      "additional_private_zip_expected_bytes": 518373628,
+      "additional_private_zip_expected_sha256": "a1cb9c780cec8ea61e60b76a42a36a22ba304fa85fdb5fc4249856c7cf7f0ec6",
+      "private_copy_hash_crc_verified": false
+    },
+    "historical_endpoint_archive": {
+      "current": "945025-byte user upload privately saved and length matched, original member hashes and actual tensor pending",
+      "receipt": "docs/deposit/chapter2_amnat_bridge24576_user_upload_intake_20261204.json",
+      "uploaded_outer_hash_known": false
+    },
+    "evolution_audit_receipt": {
+      "additional_private_zip_expected_bytes": 10990,
+      "additional_private_zip_expected_sha256": "5f762c138bfc4c2f879d4ad3504d8da23827b0387ee8bd612dde4d51f24dbc58",
+      "private_copy_hash_crc_verified": false
+    },
+    "historical_r5_standalone_companions_still_not_retrieved": 8
   }
 }

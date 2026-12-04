@@ -54,7 +54,7 @@
     {
       "family": "private_return",
       "source": "docs/CHAPTER2_DIRECT_RETURN_ORDER_PILOT_20261112.md",
-      "status": "TRACKED_ENDPOINTS_AND_RUNNER",
+      "status": "TRACKED_ENDPOINTS_AND_COMPACT_ISOLATED_REAGGREGATION_PASSED",
       "files": [
         {
           "path": "data/results/chapter2_direct_return_order_pilot_20261112.csv.gz",
@@ -66,25 +66,33 @@
           "git_blob": "58ff8a1900002e1b1ec9d2382a29c94b63b09bb6"
         }
       ],
-      "remaining": "Reconcile exact production model revision, seeds and complete source dependency inventory. Endpoint/onset table is not a full annual genotype archive.",
+      "remaining": "Endpoint and paired-category checks passed in isolated compact kit #674, merged. Still reconcile original production source revision and complete transitive dependency inventory; not full annual genomes.",
       "S1_row": 1,
       "label": "Private maternal-return pilot, first Results section"
     },
     {
       "family": "original_Q1_R1_R2",
       "source": "data/submission/chapter2_evolution_archive_recovery_20261011.json",
-      "status": "USER_LOCATED_ORIGINAL_ACTIONS_BUNDLE_PRIVATE_SAVED_FRESH_CASE_AUDIT_PENDING",
+      "status": "ALL_50_ORIGINAL_ZIPS_AND_12544_CASES_FRESHLY_VERIFIED_PRIVATE_COPY_HASH_PENDING",
       "files": [
         {
           "name": "chapter2_public_archive_20261006.zip",
           "bytes": 518372739,
           "sha256": "0596de11afea2f9f0b5a781f6d0ddd1fa7ea772f048ec0ccfc06e9ecbbf60695"
+        },
+        {
+          "name": "chapter2-public-archive-20261006-actions-38136144236.zip",
+          "bytes": 518373628,
+          "sha256": "a1cb9c780cec8ea61e60b76a42a36a22ba304fa85fdb5fc4249856c7cf7f0ec6",
+          "source_artifact_id": 11700689052,
+          "scope": "original Actions wrapper, verified separately from historic local wrapper"
         }
       ],
-      "remaining": "Original Actions run 38136144236 artifact 11700689052 now located and saved privately. Original build log records 50 exact historical ZIPs, 12544 paths; inner assembly SHA differs from historical local wrapper. Fresh exact 50-member and case audit in PR #677. Independent Library copy SHA/CRC remains pending. No claim of replacement biology.",
+      "remaining": "Recovered original Actions bundle 11700689052; #677 merged, actual log confirms 50 exact original ZIPs, 12,544 case pairs, 62,720 NPZ arrays, 1,232 source comparisons, zero mismatches. Independent Library copy SHA256/CRC remains pending; historical local wrapper has a distinct hash. No new biological execution or bootstrap replay.",
       "S1_row": 2,
       "label": "Original R1/R2 four-setting A-expression policy",
-      "preservation_receipt": "docs/deposit/chapter2_amnat_historical_support_preservation_20261203.json"
+      "preservation_receipt": "docs/deposit/chapter2_amnat_historical_support_preservation_20261203.json",
+      "latest_preservation_receipt": "docs/deposit/chapter2_amnat_evolution12544_actions_recovery_20261204.json"
     },
     {
       "family": "fresh_founder",
@@ -105,7 +113,7 @@
     {
       "family": "common_cohort_bridge",
       "source": "docs/CHAPTER2_COMMON_COHORT_BRIDGE_20261112.md",
-      "status": "TRACKED_ENDPOINTS_AND_RUNNERS",
+      "status": "TRACKED_ENDPOINTS_AND_COMPACT_ISOLATED_REAGGREGATION_PASSED",
       "files": [
         {
           "path": "data/results/chapter2_common_cohort_bridge_20261112.csv.gz",
@@ -121,7 +129,7 @@
           "git_blob": "83b2629d99eed9915c757f5586ba901ee566a963"
         }
       ],
-      "remaining": "Verify original source code/environment inventory and endpoints; same 32 source identities as private_return, not independent replication.",
+      "remaining": "Saved 256 paths and report rows independently reaggregated in compact kit #674. Original production environment and transitive dependency inventory remain open. Same 32 source identities as private_return.",
       "S1_row": 5,
       "label": "Common-cohort bridge (first, second and fifth Results)"
     },
@@ -146,7 +154,7 @@
           "git_blob": "86cd2c1262077276d00722ff6240a9bd40dfa6d1"
         }
       ],
-      "remaining": "Recheck derived artifact SHA256/CRC and pin matrix, scores and reader. No additional biological cohort.",
+      "remaining": "Compact kit #674 reproduced stored-matrix prediction scores. Derived archive private-copy SHA256/CRC still pending; no independent biological cohort.",
       "S1_row": 7,
       "label": "Founder × visitor known-source prediction"
     },
@@ -198,7 +206,7 @@
       "source_ref": "f61ff3b6cfac1c73e34ccdbb114f4381149d6461",
       "source_pr": 670,
       "status": "FULL_FROZEN_RAW_READBACK_PASSED_PRIVATE_COPY_LENGTH_MATCH_ONLY",
-      "remaining": "Original 370674547-byte archive saved. Final CI succeeded; original Library SHA256/CRC and eight standalone draft Release companions unresolved. PR remains draft. Do not publish or alter permissions.",
+      "remaining": "Original 370674547-byte archive saved. Final CI succeeded; original Library SHA256/CRC and eight standalone draft Release companions unresolved. PR #670 merged at 79afe2f14f4e979bb0e0045e69bc2d1a85ef93a9. Do not publish or alter permissions.",
       "S1_row": 13,
       "label": "Bounded later transfer (Figure 6)"
     }
@@ -215,16 +223,18 @@
       "claim": "eight-repeat reliability .621 vs .825",
       "source": "docs/CHAPTER2_HISTORY_DEMOGRAPHY_REPEATABILITY_AUDIT_20261003.md",
       "status": "USER_UPLOADED_BUNDLE_CANDIDATE_SAVED_LENGTH_MATCH_17_MEMBER_AUDIT_PENDING",
-      "remaining": "User supplied exact historical filename with duplicate-download suffix; privately preserved and re-materialized at 945025 bytes. Direct local ZIP/hash readback blocked by runtime failure. Existing historical verifier pins all 17 original ZIPs, 128 history IDs, 24576 compact endpoints, 20 source snapshots and eight means. Do not declare actual contents matched until executed; no annual genomes.",
+      "remaining": "User supplied historical filename with duplicate-download suffix; private readback matches 945025-byte length. New #679 reader merged after CI and checks original 17 ZIPs, eight means, four variance-component/ICC/reliability/split-half point estimates from the 128×3×8 paired tensor. Actual uploaded ZIP audit not executed due to local runtime failure. Bootstrap/permutation and full annual genomes are not supplied.",
       "preservation_receipt": "docs/deposit/chapter2_amnat_clock_bridge_preservation_20261203.json",
-      "latest_intake": "docs/deposit/chapter2_amnat_bridge24576_user_upload_intake_20261204.json"
+      "latest_intake": "docs/deposit/chapter2_amnat_bridge24576_user_upload_intake_20261204.json",
+      "latest_verifier": "scripts/audit_amnat_bridge_repeatability_upload_20261204.py"
     },
     {
       "claim": "51/64 vs 30/64 temporal response order",
       "source": "data/results/chapter2_1005_confirmatory_replication_20261006.json",
-      "status": "FULL_CAMPAIGN_ACTIONS_BUNDLE_RECOVERED_FRESH_MEMBER_AUDIT_PENDING",
-      "remaining": "Original campaign summary ZIPs plus the source-run assembled 50-ZIP archive have been recovered; await #677 original member/case verification. Keep temporal contrast conditional on setting.",
-      "preservation_receipt": "docs/deposit/chapter2_amnat_historical_support_preservation_20261203.json"
+      "status": "FULL_CAMPAIGN_ORIGINAL_SOURCE_ZIPS_AND_CASE_IDENTITY_VERIFIED",
+      "remaining": "Both original campaigns recovered and audited (#677). Historical order counts and proportions checked arithmetically (#676), not a new raw time-series or bootstrap re-estimation. Preserve setting-dependent interpretation.",
+      "preservation_receipt": "docs/deposit/chapter2_amnat_historical_support_preservation_20261203.json",
+      "latest_preservation_receipt": "docs/deposit/chapter2_amnat_evolution12544_actions_recovery_20261204.json"
     },
     {
       "claim": "association-disruption did not establish A-specific hitchhiking",
@@ -262,9 +272,10 @@
   },
   "latest_missing_bundle_followup": {
     "date": "2026-12-04",
-    "historical_evolution_archive": "Actions bundle located and saved; PR #677 audit pending",
-    "historical_endpoint_archive": "User-uploaded bundle candidate length matched; actual 17-member verification pending",
+    "historical_evolution_archive": "All 50 original ZIPs and 12544 case records freshly authenticated; #677 merged, detailed logged counts confirmed",
+    "historical_endpoint_archive": "User candidate saved and length matched; #679 verifier merged, actual bytes and tensor still unchecked",
     "both_primary_recovery_candidates_in_private_storage": true,
-    "raw_verification_complete": false
+    "raw_verification_complete": false,
+    "private_copy_hash_crc_pending": true
   }
 }

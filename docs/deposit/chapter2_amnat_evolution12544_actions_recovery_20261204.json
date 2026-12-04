@@ -71,7 +71,7 @@
       "exact_task_coverage": true,
       "byte_hash_size_crc_receipt_or_source_mismatches": 0
     },
-    "evidence_scope": "Success is established by exact-head completed verification step, source-code fail-closed guards and subsequent receipt artifact upload. The raw JSON receipt itself has been retrieved but its contents and additional reported totals have not been read due to local runtime and log retrieval errors. This is fresh original artifact verification, not verification of the Library copy or new scientific bootstrap/replay.",
+    "evidence_scope": "Exact-head verification and receipt-upload steps passed; full emitted bundle receipt and detailed original-case audit summary read directly from the completed original job log on 2026-12-04. All counts and both container hashes reconciled. This is fresh original Actions verification, not independent Library-copy hashing or new scientific bootstrap/replay. The stored receipt ZIP has not been independently unpacked locally.",
     "receipt_artifact": {
       "id": 15788938378,
       "name": "evolution12544-recovered-source-readback",
@@ -80,13 +80,50 @@
       "expires_utc": "2027-03-04T00:25:39Z",
       "private_saved": true,
       "receipt_contents_directly_read": false,
-      "private_copy_sha256_crc_verified": false
+      "private_copy_sha256_crc_verified": false,
+      "job_log_receipt_values_read": true
     },
-    "ordinary_ci_at_intake": "in_progress"
+    "ordinary_ci_at_intake": "in_progress",
+    "actual_emitted_bundle_receipt": {
+      "status": "PASS_RECOVERED_ACTIONS_BUNDLE_ALL_50_ORIGINAL_ZIPS_AND_12544_CASES",
+      "outer_sha256": "a1cb9c780cec8ea61e60b76a42a36a22ba304fa85fdb5fc4249856c7cf7f0ec6",
+      "outer_bytes": 518373628,
+      "inner_sha256": "ed44adff9ae3833d2257d690f9b7654f0e54b4904751a3b96163d190613f78f8",
+      "inner_bytes": 518372739,
+      "original_zip_count": 50,
+      "original_zip_bytes": 518129082,
+      "original_case_audit_sha256": "13ff5403a49f15b683525daaafd45c10dec71ae4200876de97f576c33315d538",
+      "totals": {
+        "byte_hash_size_crc_receipt_or_source_mismatches": 0,
+        "exact_task_coverage": true,
+        "missing_or_extra_artifacts_or_cases": 0,
+        "npz_arrays_crc_read_checked": 62720,
+        "npz_original_receipt_hashes_verified": 12544,
+        "original_actions_zip_count": 50,
+        "original_npz_json_case_pairs": 12544,
+        "original_raw_shards": 48,
+        "original_summary_artifacts": 2,
+        "original_zip_bytes": 518129082,
+        "outer_zip_members_crc_checked": 25236,
+        "source_file_hash_and_head_comparisons": 1232,
+        "unique_original_artifact_ids": 50
+      },
+      "scope": "Fresh authorized Actions retrieval and original receipt/source/case checks; not independent Library-copy hashing, full annual genomes, new biological replay, or new bootstrap calculation.",
+      "new_biological_updates": 0,
+      "external_deposit": false,
+      "submission_ready": false
+    }
   },
   "workflow_restoration": {
     "original_blob": "4d37d0d9cfada5312bbb27c5f08e4c5f5f03e722",
     "temporary_steps_removed": true,
     "require_new_exact_head_ci": true
+  },
+  "final_ci": {
+    "head": "1563fc383b4943e987b2dd2501222ce235638d2f",
+    "run": 47239534817,
+    "conclusion": "success",
+    "merged_pr": 677,
+    "merge_commit": "2b25948c318206e240b530cf1a0fceca80586720"
   }
 }
