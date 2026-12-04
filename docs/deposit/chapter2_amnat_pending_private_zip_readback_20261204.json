@@ -1,0 +1,275 @@
+{
+  "schema": "amnat_pending_private_zip_readback_v1",
+  "date": "2026-12-04",
+  "status": "PENDING_INDEPENDENT_PRIVATE_COPY_READBACK",
+  "scope": "Author-only current backlog of recently saved ZIPs requiring independent outer SHA-256 and ZIP member CRC. Does not include previously verified Q1/Q2/Q3/Q4 copies, all historic source gaps or every supporting JSON. Paths are relative to a locally materialized author-side preservation root with the same folder layout, not public reviewer paths.",
+  "source_main_commit": "5eef6e48c1298551a06dbc811fad05c34af9e265",
+  "expected_files": 17,
+  "expected_bytes": 698365836,
+  "files": [
+    {
+      "relative_path": "pollen384-20261203/pollen384-retained-39233450099.zip",
+      "bytes": 1857529,
+      "sha256": "10bb8bdd52b53b32429e350c2f392ed2aeaa791683ede1d563ae6627c5ecb35e",
+      "source": {
+        "run": 39233450099,
+        "artifact_id": 12178257738,
+        "receipt": "docs/deposit/chapter2_amnat_current_source_scope_20261203.json",
+        "receipt_blob": "728cb67fa0861242c98673533d9557902dafe033"
+      },
+      "library_saved": true,
+      "readback_length_matched": true,
+      "independent_library_copy_sha256_crc_verified": false
+    },
+    {
+      "relative_path": "confirm160-derived-20261203/stored-variation-clock-39226906489.zip",
+      "bytes": 107470327,
+      "sha256": "73654d571e2b93f29ab1aa8f2d7435f214bd78cfc16a2098d52120ef76625ad3",
+      "source": {
+        "run": 39226906489,
+        "artifact_id": 12174875191,
+        "receipt": "docs/deposit/chapter2_amnat_current_source_scope_20261203.json",
+        "receipt_blob": "728cb67fa0861242c98673533d9557902dafe033"
+      },
+      "library_saved": true,
+      "readback_length_matched": true,
+      "independent_library_copy_sha256_crc_verified": false
+    },
+    {
+      "relative_path": "clock1536-20261203/CLOCK_PILOT_confirmation_c4_ORIGINAL_20261014.zip",
+      "bytes": 37851094,
+      "sha256": "19956b1c75a963952478478f0707bfac1426261f78849a254fd5748732e11a1a",
+      "source": {
+        "receipt": "docs/deposit/chapter2_amnat_clock_bridge_preservation_20261203.json",
+        "receipt_blob": "06d9a276ef7406ae041607d047e49729bdfaf85c",
+        "source_kind": "existing_original_Drive_mirror"
+      },
+      "library_saved": true,
+      "readback_length_matched": true,
+      "independent_library_copy_sha256_crc_verified": false
+    },
+    {
+      "relative_path": "clock1536-20261203/CLOCK_PILOT_confirmation_c0_ORIGINAL_20261014.zip",
+      "bytes": 24538102,
+      "sha256": "65ba7f2054359c8cae397182aec2d3ec1679cfa4f64f7881c211f916fbc43161",
+      "source": {
+        "receipt": "docs/deposit/chapter2_amnat_clock_bridge_preservation_20261203.json",
+        "receipt_blob": "06d9a276ef7406ae041607d047e49729bdfaf85c",
+        "source_kind": "existing_original_Drive_mirror"
+      },
+      "library_saved": true,
+      "readback_length_matched": true,
+      "independent_library_copy_sha256_crc_verified": false
+    },
+    {
+      "relative_path": "clock1536-20261203/CLOCK_PILOT_confirmation_c3_ORIGINAL_20261014.zip",
+      "bytes": 44553581,
+      "sha256": "65a83ee26593daa8205cad13cf0c5348eda6d1b56398b0706c02a9e6859dc0cc",
+      "source": {
+        "receipt": "docs/deposit/chapter2_amnat_clock_bridge_preservation_20261203.json",
+        "receipt_blob": "06d9a276ef7406ae041607d047e49729bdfaf85c",
+        "source_kind": "existing_original_Drive_mirror"
+      },
+      "library_saved": true,
+      "readback_length_matched": true,
+      "independent_library_copy_sha256_crc_verified": false
+    },
+    {
+      "relative_path": "clock1536-20261203/CLOCK_PILOT_main_c4_ORIGINAL_20261014.zip",
+      "bytes": 37682287,
+      "sha256": "60cc973d16c8d3e2df345f8f0ae58464b9215dbe45c163b8e24c1641913035e0",
+      "source": {
+        "receipt": "docs/deposit/chapter2_amnat_clock_bridge_preservation_20261203.json",
+        "receipt_blob": "06d9a276ef7406ae041607d047e49729bdfaf85c",
+        "source_kind": "existing_original_Drive_mirror"
+      },
+      "library_saved": true,
+      "readback_length_matched": true,
+      "independent_library_copy_sha256_crc_verified": false
+    },
+    {
+      "relative_path": "clock1536-20261203/CLOCK_PILOT_main_c3_ORIGINAL_20261014.zip",
+      "bytes": 44660809,
+      "sha256": "c413c7c5c3e378d7644263d713451ef6cf24ea60993a718da068ec0161026e41",
+      "source": {
+        "receipt": "docs/deposit/chapter2_amnat_clock_bridge_preservation_20261203.json",
+        "receipt_blob": "06d9a276ef7406ae041607d047e49729bdfaf85c",
+        "source_kind": "existing_original_Drive_mirror"
+      },
+      "library_saved": true,
+      "readback_length_matched": true,
+      "independent_library_copy_sha256_crc_verified": false
+    },
+    {
+      "relative_path": "clock1536-20261203/CLOCK_PILOT_main_c0_ORIGINAL_20261014.zip",
+      "bytes": 24591352,
+      "sha256": "03254e9034369b3718e602da28394676547183bba7a3bcc41bc880f2faf2b741",
+      "source": {
+        "receipt": "docs/deposit/chapter2_amnat_clock_bridge_preservation_20261203.json",
+        "receipt_blob": "06d9a276ef7406ae041607d047e49729bdfaf85c",
+        "source_kind": "existing_original_Drive_mirror"
+      },
+      "library_saved": true,
+      "readback_length_matched": true,
+      "independent_library_copy_sha256_crc_verified": false
+    },
+    {
+      "relative_path": "bridge24576-20261203/model3-ch2-bridge-prospective-summary.zip",
+      "bytes": 7912,
+      "sha256": "63215332a97f3140ea8cc4b7d380384023f5b25284713b3486f21ac47c3fb253",
+      "source": {
+        "run": 36311030639,
+        "artifact_id": 10929715247,
+        "receipt": "docs/deposit/chapter2_amnat_clock_bridge_preservation_20261203.json",
+        "receipt_blob": "06d9a276ef7406ae041607d047e49729bdfaf85c"
+      },
+      "library_saved": true,
+      "readback_length_matched": true,
+      "independent_library_copy_sha256_crc_verified": false
+    },
+    {
+      "relative_path": "historical-support-20261203/chapter2-1005-confirmatory-result.zip",
+      "bytes": 8297,
+      "sha256": "7c5c252cf559067f218bbd9f37b74b00c5d9c52fe30f25bb0196c9bfb9cb4872",
+      "source": {
+        "run": 37390991122,
+        "artifact_id": 11381590034,
+        "receipt": "docs/deposit/chapter2_amnat_historical_support_preservation_20261203.json",
+        "receipt_blob": "3baf7ca5eb717ae5b0be8e280a215c4c7f27fade"
+      },
+      "library_saved": true,
+      "readback_length_matched": true,
+      "independent_library_copy_sha256_crc_verified": false
+    },
+    {
+      "relative_path": "historical-support-20261203/chapter2-assurance-generality-result.zip",
+      "bytes": 2849,
+      "sha256": "34bedf03e6cde0b3d7f5140b7f352227b5dd1550c097e66e42022aa9830d3d8c",
+      "source": {
+        "run": 37458098483,
+        "artifact_id": 11411525163,
+        "receipt": "docs/deposit/chapter2_amnat_historical_support_preservation_20261203.json",
+        "receipt_blob": "3baf7ca5eb717ae5b0be8e280a215c4c7f27fade"
+      },
+      "library_saved": true,
+      "readback_length_matched": true,
+      "independent_library_copy_sha256_crc_verified": false
+    },
+    {
+      "relative_path": "historical-support-20261203/chapter2-process-review-confirmed-20261006.zip",
+      "bytes": 1165759,
+      "sha256": "e2657490adb858fab83557d5de07240c53830dda6c4da5ddcf5f3e77d4e54072",
+      "source": {
+        "run": 37458098483,
+        "artifact_id": 11411106263,
+        "receipt": "docs/deposit/chapter2_amnat_historical_support_preservation_20261203.json",
+        "receipt_blob": "3baf7ca5eb717ae5b0be8e280a215c4c7f27fade"
+      },
+      "library_saved": true,
+      "readback_length_matched": true,
+      "independent_library_copy_sha256_crc_verified": false
+    },
+    {
+      "relative_path": "historical-support-20261203/secondary-colonisation-exploratory.zip",
+      "bytes": 69140,
+      "sha256": "0bd2c4ad393136a67a1945f42b4bfd617bf355b2c7c25711e4ebd8f4b2dbcd56",
+      "source": {
+        "run": 39366132489,
+        "artifact_id": 12239467105,
+        "receipt": "docs/deposit/chapter2_amnat_historical_support_preservation_20261203.json",
+        "receipt_blob": "3baf7ca5eb717ae5b0be8e280a215c4c7f27fade"
+      },
+      "library_saved": true,
+      "readback_length_matched": true,
+      "independent_library_copy_sha256_crc_verified": false
+    },
+    {
+      "relative_path": "amnat-20261202/AmNat_current_author_review_665_20261203.zip",
+      "bytes": 2629580,
+      "sha256": "153edaf6bd630ccde78b4e88e82eaba3ca52218bf5f4b17eb3814b045b0b0df2",
+      "source": {
+        "run": 46680482701,
+        "artifact_id": 15503833701,
+        "receipt": "docs/deposit/chapter2_amnat_current_figure_source_review_intake_20261203.json",
+        "receipt_blob": "645a6fb82ec05600cacc000353d7641d1973b89c"
+      },
+      "library_saved": true,
+      "readback_length_matched": true,
+      "independent_library_copy_sha256_crc_verified": false
+    },
+    {
+      "relative_path": "r5-readaptation-20261202/readaptation-checkpoint-1.zip",
+      "bytes": 370674547,
+      "sha256": "3a8014a0706daec862a9dad46a1a211a4032e7872d2dbbc8022222de58cc1399",
+      "source": {
+        "run": 39208955029,
+        "artifact_id": 12168641903,
+        "receipt": "docs/deposit/chapter2_r5_original_preservation_20261202.json",
+        "receipt_ref": "f61ff3b6cfac1c73e34ccdbb114f4381149d6461",
+        "receipt_blob": "23b4288d05a70a2ff82fcbb6af90b807c7c1d80d"
+      },
+      "library_saved": true,
+      "readback_length_matched": true,
+      "independent_library_copy_sha256_crc_verified": false
+    },
+    {
+      "relative_path": "r5-readaptation-20261202/r5-preservation-readback-receipts-20261202.zip",
+      "bytes": 1198,
+      "sha256": "0bb2f6cb03ad74a00ebde9e3064c185db1e91f1418cdae7a755d8b88b6031cd0",
+      "source": {
+        "run": 46835574490,
+        "artifact_id": 15583143017,
+        "receipt": "docs/deposit/chapter2_r5_original_preservation_20261202.json",
+        "receipt_ref": "f61ff3b6cfac1c73e34ccdbb114f4381149d6461",
+        "receipt_blob": "23b4288d05a70a2ff82fcbb6af90b807c7c1d80d"
+      },
+      "library_saved": true,
+      "readback_length_matched": true,
+      "independent_library_copy_sha256_crc_verified": false,
+      "readback_length_rechecked_date": "2026-12-04"
+    },
+    {
+      "relative_path": "amnat-compact-20261204/AmNat_compact_readonly_kit_verified_20261204.zip",
+      "bytes": 601473,
+      "sha256": "3052f61916b6c03178a0adc184ebb7741bc36742d5e801d481824c5275a5df9a",
+      "source": {
+        "run": 47135706932,
+        "artifact_id": 15739363979,
+        "source_head": "687826ebeb2b73b875b07e352ce4afd65f0dd40b"
+      },
+      "library_saved": true,
+      "readback_length_matched": true,
+      "independent_library_copy_sha256_crc_verified": false
+    }
+  ],
+  "missing_originals_separate": [
+    {
+      "name": "chapter2_public_archive_20261006.zip",
+      "bytes": 518372739,
+      "sha256": "0596de11afea2f9f0b5a781f6d0ddd1fa7ea772f048ec0ccfc06e9ecbbf60695",
+      "state": "historical_verified_bundle_not_currently_located"
+    },
+    {
+      "name": "ch2_fig3_panelA_original_endpoint_artifacts_verified_20261015.zip",
+      "bytes": 945025,
+      "state": "historical_verified_bundle_not_currently_located"
+    },
+    {
+      "name": "R5 standalone Release companions",
+      "count": 8,
+      "state": "not_freshly_retrieved"
+    }
+  ],
+  "limitations": [
+    "Provider digest and matched length are not independent byte readback.",
+    "A pass verifies outer SHA-256 and immediate ZIP CRC only, not a complete nested raw biological audit or original availability.",
+    "No new biological execution or external transfer."
+  ],
+  "submission_ready": false,
+  "latest_length_readback": {
+    "date": "2026-12-04",
+    "copies_with_matching_materialized_length": 17,
+    "bytes": 698365836,
+    "independent_sha256_crc_verified_copies": 0
+  }
+}
