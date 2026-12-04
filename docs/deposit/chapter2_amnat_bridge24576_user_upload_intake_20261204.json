@@ -1,0 +1,52 @@
+{
+  "schema": "amnat_bridge24576_user_upload_intake_v1",
+  "date": "2026-12-04",
+  "status": "USER_UPLOADED_HISTORICAL_BUNDLE_CANDIDATE_PRIVATE_SAVED_LENGTH_MATCH_PENDING_BYTE_AUDIT",
+  "source_original_run": 36311030639,
+  "original_filename": "ch2_fig3_panelA_original_endpoint_artifacts_verified_20261015.zip",
+  "uploaded_filename": "ch2_fig3_panelA_original_endpoint_artifacts_verified_20261015(2).zip",
+  "historical_bundle_bytes": 945025,
+  "private_copy_saved": true,
+  "private_copy_retrieved_bytes": 945025,
+  "private_copy_length_match": true,
+  "uploaded_outer_sha256": null,
+  "uploaded_outer_crc_checked": false,
+  "all_17_original_member_sha256_crc_checked": false,
+  "new_endpoint_means_recalculated": false,
+  "new_repeatability_tensor_recomputed": false,
+  "original_manifest": {
+    "path": "docs/deposit/chapter2_figure3_original_bridge_17artifact_intake_20261015.json",
+    "git_blob_sha1": "d1da110d20077003a4772e507fae97bd0fc6955a",
+    "expected_original_zips": 17,
+    "expected_original_zip_bytes": 926697,
+    "expected_cases": 24576,
+    "independent_visitor_histories": 128,
+    "history_seeds": [
+      74001,
+      74128
+    ],
+    "starts": 3,
+    "demographic_repeats": 8,
+    "code_snapshot_files": 20,
+    "full_annual_genomes": false
+  },
+  "frozen_verifier": {
+    "path": "scripts/verify_chapter2_figure3_original_bridge_intake_20261015.py",
+    "git_blob_sha1": "288dad53a626001149b7ccd77e9d83379e0d36a0",
+    "command": "python -m scripts.verify_chapter2_figure3_original_bridge_intake_20261015 --bundle ORIGINAL_UPLOADED_BUNDLE --out NEW_BRIDGE_READBACK.json",
+    "expected_status": "ORIGINAL_17_ACTIONS_OUTER_SHA256_AND_CRC_CHECKED_8_PANEL_A_MEANS_EXACT"
+  },
+  "repeatability_readout": {
+    "path": "data/results/chapter2_history_demography_repeatability_audit_20261003.json",
+    "git_blob_sha1": "a26b66a440969d9b8946c32701bfb94fc161fa0f",
+    "scope": "Historical readout retained; variance components and split-half inference still require fresh endpoint tensor analysis from authenticated original compact records."
+  },
+  "local_execution_blocker": "Attempted to open the exact attached path in Python twice and via local execution; runtime errors prevented any direct byte inspection. The Library copy materialized at the recorded exact historical length. No hash, CRC or numerical check is inferred from length.",
+  "other_recovery": {
+    "original_evolution_12544": "Recovered Actions bundle 11700689052 from user-located run 38136144236; private saved, independent original-case audit in PR #677, not yet claimed complete."
+  },
+  "new_biological_updates": 0,
+  "external_deposit": false,
+  "anonymous_reviewer_access_verified": false,
+  "submission_ready": false
+}

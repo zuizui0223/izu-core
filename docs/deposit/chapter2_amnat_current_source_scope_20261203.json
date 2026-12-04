@@ -73,7 +73,7 @@
     {
       "family": "original_Q1_R1_R2",
       "source": "data/submission/chapter2_evolution_archive_recovery_20261011.json",
-      "status": "HISTORICAL_COMPLETE_BUNDLE_NOT_LOCATED_CURRENT_AGGREGATE_AND_PROCESS_REVIEW_SAVED",
+      "status": "USER_LOCATED_ORIGINAL_ACTIONS_BUNDLE_PRIVATE_SAVED_FRESH_CASE_AUDIT_PENDING",
       "files": [
         {
           "name": "chapter2_public_archive_20261006.zip",
@@ -81,7 +81,7 @@
           "sha256": "0596de11afea2f9f0b5a781f6d0ddd1fa7ea772f048ec0ccfc06e9ecbbf60695"
         }
       ],
-      "remaining": "Both original summary ZIPs and separate process review ZIP saved privately and read back at original lengths. Historical 50-ZIP bundle (48 shards and 2 summaries, 12544 paths) was previously authenticated but is not currently retrieved. Do not replace missing originals with aggregate files. Library SHA256/CRC pending local compute.",
+      "remaining": "Original Actions run 38136144236 artifact 11700689052 now located and saved privately. Original build log records 50 exact historical ZIPs, 12544 paths; inner assembly SHA differs from historical local wrapper. Fresh exact 50-member and case audit in PR #677. Independent Library copy SHA/CRC remains pending. No claim of replacement biology.",
       "S1_row": 2,
       "label": "Original R1/R2 four-setting A-expression policy",
       "preservation_receipt": "docs/deposit/chapter2_amnat_historical_support_preservation_20261203.json"
@@ -214,15 +214,16 @@
     {
       "claim": "eight-repeat reliability .621 vs .825",
       "source": "docs/CHAPTER2_HISTORY_DEMOGRAPHY_REPEATABILITY_AUDIT_20261003.md",
-      "status": "SUMMARY_SAVED_16_ORIGINAL_ENDPOINT_SHARDS_NOT_LOCATED",
-      "remaining": "Current original Actions listing has only summary ZIP, saved privately and length matched. Original 16 endpoint export ZIPs previously verified in 945025-byte bundle, exact filename known; current copy not located. Original exports are compact terminal arrays, not full annual genomes. Do not reconstruct or replace as originals.",
-      "preservation_receipt": "docs/deposit/chapter2_amnat_clock_bridge_preservation_20261203.json"
+      "status": "USER_UPLOADED_BUNDLE_CANDIDATE_SAVED_LENGTH_MATCH_17_MEMBER_AUDIT_PENDING",
+      "remaining": "User supplied exact historical filename with duplicate-download suffix; privately preserved and re-materialized at 945025 bytes. Direct local ZIP/hash readback blocked by runtime failure. Existing historical verifier pins all 17 original ZIPs, 128 history IDs, 24576 compact endpoints, 20 source snapshots and eight means. Do not declare actual contents matched until executed; no annual genomes.",
+      "preservation_receipt": "docs/deposit/chapter2_amnat_clock_bridge_preservation_20261203.json",
+      "latest_intake": "docs/deposit/chapter2_amnat_bridge24576_user_upload_intake_20261204.json"
     },
     {
       "claim": "51/64 vs 30/64 temporal response order",
       "source": "data/results/chapter2_1005_confirmatory_replication_20261006.json",
-      "status": "ORIGINAL_SUMMARIES_SAVED_FULL_EVOLUTION_BUNDLE_NOT_LOCATED",
-      "remaining": "Original 4096-path confirmation and 8448-path generality aggregate ZIPs saved; historical raw 48 shards absent from current Actions lists. Preserve historical archive identity and keep 51/64 versus 30/64 contrast conditional on setting.",
+      "status": "FULL_CAMPAIGN_ACTIONS_BUNDLE_RECOVERED_FRESH_MEMBER_AUDIT_PENDING",
+      "remaining": "Original campaign summary ZIPs plus the source-run assembled 50-ZIP archive have been recovered; await #677 original member/case verification. Keep temporal contrast conditional on setting.",
       "preservation_receipt": "docs/deposit/chapter2_amnat_historical_support_preservation_20261203.json"
     },
     {
@@ -258,5 +259,12 @@
     "bytes": 1246045,
     "source_scope": "Two original aggregate ZIPs, one original process review and one secondary-colonization ZIP; log-only evidence separately retained.",
     "local_sha256_crc_pending": true
+  },
+  "latest_missing_bundle_followup": {
+    "date": "2026-12-04",
+    "historical_evolution_archive": "Actions bundle located and saved; PR #677 audit pending",
+    "historical_endpoint_archive": "User-uploaded bundle candidate length matched; actual 17-member verification pending",
+    "both_primary_recovery_candidates_in_private_storage": true,
+    "raw_verification_complete": false
   }
 }
