@@ -222,8 +222,8 @@
     {
       "claim": "eight-repeat reliability .621 vs .825",
       "source": "docs/CHAPTER2_HISTORY_DEMOGRAPHY_REPEATABILITY_AUDIT_20261003.md",
-      "status": "USER_UPLOADED_BUNDLE_CANDIDATE_SAVED_LENGTH_MATCH_17_MEMBER_AUDIT_PENDING",
-      "remaining": "User supplied historical filename with duplicate-download suffix; private readback matches 945025-byte length. New #679 reader merged after CI and checks original 17 ZIPs, eight means, four variance-component/ICC/reliability/split-half point estimates from the 128×3×8 paired tensor. Actual uploaded ZIP audit not executed due to local runtime failure. Bootstrap/permutation and full annual genomes are not supplied.",
+      "status": "HISTORICAL_17_ORIGINAL_ZIP_VERIFICATION_RECEIPT_RECONCILED_CURRENT_TENSOR_READBACK_PENDING",
+      "remaining": "User supplied the historical 17-original-ZIP verification receipt and the 945025-byte bundle candidate. Receipt identities, 128 history seeds and eight historical endpoint means match the frozen records; max absolute mean difference 1.1102230246251565e-16. Receipt confirms the historical original endpoint readback, not the current private ZIP bytes. Merged #679 tensor reader still requires actual ZIP access for the eight-repeat reliability, variance components and split-half point estimates. No new bootstrap/permutation inference or full annual genomes.",
       "preservation_receipt": "docs/deposit/chapter2_amnat_clock_bridge_preservation_20261203.json",
       "latest_intake": "docs/deposit/chapter2_amnat_bridge24576_user_upload_intake_20261204.json",
       "latest_verifier": "scripts/audit_amnat_bridge_repeatability_upload_20261204.py"
@@ -273,9 +273,10 @@
   "latest_missing_bundle_followup": {
     "date": "2026-12-04",
     "historical_evolution_archive": "All 50 original ZIPs and 12544 case records freshly authenticated; #677 merged, detailed logged counts confirmed",
-    "historical_endpoint_archive": "User candidate saved and length matched; #679 verifier merged, actual bytes and tensor still unchecked",
+    "historical_endpoint_archive": "Historical 17-original-ZIP verification receipt recovered and reconciled; current upload byte and repeatability tensor readback pending",
     "both_primary_recovery_candidates_in_private_storage": true,
     "raw_verification_complete": false,
-    "private_copy_hash_crc_pending": true
+    "private_copy_hash_crc_pending": true,
+    "historical_endpoint_receipt_matched": true
   }
 }
