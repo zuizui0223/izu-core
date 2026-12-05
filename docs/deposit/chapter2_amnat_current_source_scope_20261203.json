@@ -54,7 +54,7 @@
     {
       "family": "private_return",
       "source": "docs/CHAPTER2_DIRECT_RETURN_ORDER_PILOT_20261112.md",
-      "status": "TRACKED_ENDPOINTS_AND_COMPACT_ISOLATED_REAGGREGATION_PASSED",
+      "status": "ORIGINAL_PLAINTEXT_ENDPOINTS_AND_STATIC_SOURCE_CLOSURE_PINNED_COMPACT_REAGGREGATION_PASSED",
       "files": [
         {
           "path": "data/results/chapter2_direct_return_order_pilot_20261112.csv.gz",
@@ -66,14 +66,15 @@
           "git_blob": "58ff8a1900002e1b1ec9d2382a29c94b63b09bb6"
         }
       ],
-      "remaining": "Endpoint and paired-category checks passed in isolated compact kit #674, merged. Still reconcile original production source revision and complete transitive dependency inventory; not full annual genomes.",
+      "remaining": "Isolated compact reaggregation passed #674; #681 merged after Python 3.10/3.11/3.12 CI confirmed compressed-to-historical-plaintext identity, 14 Python modules and pyproject.toml. Actual November executed checkout and original runtime versions remain undocumented; not annual genomes.",
       "S1_row": 1,
-      "label": "Private maternal-return pilot, first Results section"
+      "label": "Private maternal-return pilot, first Results section",
+      "source_closure_receipt": "docs/deposit/chapter2_amnat_november_source_closure_20261204.json"
     },
     {
       "family": "original_Q1_R1_R2",
       "source": "data/submission/chapter2_evolution_archive_recovery_20261011.json",
-      "status": "ALL_50_ORIGINAL_ZIPS_AND_12544_CASES_FRESHLY_VERIFIED_PRIVATE_COPY_HASH_PENDING",
+      "status": "ALL_ORIGINAL_CASES_VERIFIED_AND_BOTH_FULL_SUMMARY_JSONS_REAGGREGATED_SHA256_EXACT_PRIVATE_COPY_HASH_PENDING",
       "files": [
         {
           "name": "chapter2_public_archive_20261006.zip",
@@ -88,11 +89,12 @@
           "scope": "original Actions wrapper, verified separately from historic local wrapper"
         }
       ],
-      "remaining": "Recovered original Actions bundle 11700689052; #677 merged, actual log confirms 50 exact original ZIPs, 12,544 case pairs, 62,720 NPZ arrays, 1,232 source comparisons, zero mismatches. Independent Library copy SHA256/CRC remains pending; historical local wrapper has a distinct hash. No new biological execution or bootstrap replay.",
+      "remaining": "Merged #677 authenticated all 50 original ZIPs and 12,544 cases. Merged #682 reran the frozen summary programs, including original history-level bootstrap, and reproduced both complete summary JSON SHA256 hashes exactly (166 float and 3464 discrete leaves, maximum error zero). Independent Library copy SHA256/CRC remains pending; historical local wrapper has distinct bytes. Not independent implementation or new biological replay.",
       "S1_row": 2,
       "label": "Original R1/R2 four-setting A-expression policy",
       "preservation_receipt": "docs/deposit/chapter2_amnat_historical_support_preservation_20261203.json",
-      "latest_preservation_receipt": "docs/deposit/chapter2_amnat_evolution12544_actions_recovery_20261204.json"
+      "latest_preservation_receipt": "docs/deposit/chapter2_amnat_evolution12544_actions_recovery_20261204.json",
+      "numerical_reaggregation_receipt": "docs/deposit/chapter2_amnat_evolution12544_frozen_summary_reaggregation_20261204.json"
     },
     {
       "family": "fresh_founder",
@@ -113,7 +115,7 @@
     {
       "family": "common_cohort_bridge",
       "source": "docs/CHAPTER2_COMMON_COHORT_BRIDGE_20261112.md",
-      "status": "TRACKED_ENDPOINTS_AND_COMPACT_ISOLATED_REAGGREGATION_PASSED",
+      "status": "ORIGINAL_PLAINTEXT_ENDPOINTS_AND_STATIC_SOURCE_CLOSURE_PINNED_COMPACT_REAGGREGATION_PASSED",
       "files": [
         {
           "path": "data/results/chapter2_common_cohort_bridge_20261112.csv.gz",
@@ -129,9 +131,10 @@
           "git_blob": "83b2629d99eed9915c757f5586ba901ee566a963"
         }
       ],
-      "remaining": "Saved 256 paths and report rows independently reaggregated in compact kit #674. Original production environment and transitive dependency inventory remain open. Same 32 source identities as private_return.",
+      "remaining": "Isolated compact reaggregation passed #674; #681 merged after Python 3.10/3.11/3.12 CI confirmed compressed-to-historical-plaintext identity, 14 Python modules and pyproject.toml. Actual November executed checkout and original runtime versions remain undocumented; not annual genomes. Same 32 source identities as private_return.",
       "S1_row": 5,
-      "label": "Common-cohort bridge (first, second and fifth Results)"
+      "label": "Common-cohort bridge (first, second and fifth Results)",
+      "source_closure_receipt": "docs/deposit/chapter2_amnat_november_source_closure_20261204.json"
     },
     {
       "family": "matched_repeatability",
@@ -231,10 +234,11 @@
     {
       "claim": "51/64 vs 30/64 temporal response order",
       "source": "data/results/chapter2_1005_confirmatory_replication_20261006.json",
-      "status": "FULL_CAMPAIGN_ORIGINAL_SOURCE_ZIPS_AND_CASE_IDENTITY_VERIFIED",
-      "remaining": "Both original campaigns recovered and audited (#677). Historical order counts and proportions checked arithmetically (#676), not a new raw time-series or bootstrap re-estimation. Preserve setting-dependent interpretation.",
+      "status": "ORIGINAL_4096_CASE_FROZEN_SUMMARY_REAGGREGATION_SHA256_EXACT",
+      "remaining": "Original 4096 stored trace cases reaggregated with original summarizer in #682, all 12 threshold cells and all full-summary values reproduced, including 51/64 versus 30/64 and bootstrap intervals. Preserve setting-dependent interpretation; not new biology or independent implementation.",
       "preservation_receipt": "docs/deposit/chapter2_amnat_historical_support_preservation_20261203.json",
-      "latest_preservation_receipt": "docs/deposit/chapter2_amnat_evolution12544_actions_recovery_20261204.json"
+      "latest_preservation_receipt": "docs/deposit/chapter2_amnat_evolution12544_actions_recovery_20261204.json",
+      "numerical_reaggregation_receipt": "docs/deposit/chapter2_amnat_evolution12544_frozen_summary_reaggregation_20261204.json"
     },
     {
       "claim": "association-disruption did not establish A-specific hitchhiking",
@@ -272,11 +276,18 @@
   },
   "latest_missing_bundle_followup": {
     "date": "2026-12-04",
-    "historical_evolution_archive": "All 50 original ZIPs and 12544 case records freshly authenticated; #677 merged, detailed logged counts confirmed",
-    "historical_endpoint_archive": "Historical 17-original-ZIP verification receipt recovered and reconciled; current upload byte and repeatability tensor readback pending",
+    "historical_evolution_archive": "All original ZIPs/cases authenticated (#677), both full original summary JSONs and bootstrap intervals reaggregated exactly (#682, merged); independent private-copy readback pending",
+    "historical_endpoint_archive": "Historical 17-ZIP receipt reconciliation merged (#683); current upload hash/CRC and independent repeatability tensor calculation pending",
     "both_primary_recovery_candidates_in_private_storage": true,
     "raw_verification_complete": false,
     "private_copy_hash_crc_pending": true,
-    "historical_endpoint_receipt_matched": true
+    "historical_endpoint_receipt_matched": true,
+    "latest_merged_evidence": {
+      "date": "2026-12-05",
+      "main": "4f43018fdddbdc4261dca61686a758e5e0b78931",
+      "november_source_closure_pr": 681,
+      "original_numerical_reaggregation_pr": 682,
+      "historical_endpoint_receipt_pr": 683
+    }
   }
 }
