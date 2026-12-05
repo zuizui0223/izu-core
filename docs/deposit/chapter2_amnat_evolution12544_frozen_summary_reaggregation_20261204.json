@@ -1,0 +1,225 @@
+{
+  "schema": "amnat_evolution12544_frozen_summary_reaggregation_receipt_v1",
+  "date": "2026-12-04",
+  "status": "ORIGINAL_STORED_TRACE_REAGGREGATION_BOTH_FULL_SUMMARY_JSON_SHA256_EXACT",
+  "source_artifact": 11700689052,
+  "source_artifact_sha256": "a1cb9c780cec8ea61e60b76a42a36a22ba304fa85fdb5fc4249856c7cf7f0ec6",
+  "verified_head": "44275706d28820bbb1e0ddf4b6cd7dfa989a9322",
+  "run": 47303874684,
+  "job": 144941872616,
+  "script_git_blob": "3d6f817a9fec763c93c700e7d9e65797a875344d",
+  "passed_steps": [
+    {
+      "name": "Reaggregate historical evolution summaries from admitted original traces",
+      "number": 8,
+      "conclusion": "success"
+    },
+    {
+      "name": "Retain original-trace reaggregation receipts",
+      "number": 9,
+      "conclusion": "success"
+    }
+  ],
+  "verified_success_conditions": {
+    "original_zip_count": 50,
+    "original_case_count": 12544,
+    "confirmatory_cases": 4096,
+    "generality_cases": 8448,
+    "confirmatory_threshold_cells": 12,
+    "generality_settings": 4,
+    "structural_control_pairs": 128,
+    "all_full_summary_objects_match": true,
+    "exact_discrete_values": true,
+    "absolute_float_tolerance": 1e-12,
+    "original_bootstrap_recomputed": true,
+    "actual_float_leaves": 166,
+    "actual_exact_leaves": 3464,
+    "actual_max_abs_difference": 0,
+    "both_full_summary_sha256_exact": true
+  },
+  "receipt_artifact": {
+    "id": 15826330045,
+    "name": "evolution12544-frozen-summary-reaggregation",
+    "bytes": 30959,
+    "sha256": "eea49c4d294ca74e843f68894c5352c89151a0a61f54145480811048e945f3e1",
+    "expires_utc": "2027-03-04T09:09:24Z",
+    "private_library_saved": true,
+    "private_copy_hash_crc_checked": false,
+    "actual_receipt_json_directly_read": false,
+    "actual_receipt_json_read_from_job_log": true
+  },
+  "scope": "Actual emitted JSON receipt read directly from completed successful Python 3.11 job log. Both reaggregated full summary SHA-256 values exactly match the original summary artifact JSON hashes; 166 float leaves and 3464 discrete leaves compared, zero maximum error. Uses original frozen summary implementation, not independent reimplementation. The archived receipt ZIP itself is privately saved but not independently unpacked or hashed. Source CI matrix job 3.10 cancelled when workflow was restored; final head ordinary CI remains required. No new biology, external publication or claim of historical runtime identity.",
+  "workflow_restoration": {
+    "original_ci_blob": "4d37d0d9cfada5312bbb27c5f08e4c5f5f03e722",
+    "temporary_export_removed": true,
+    "require_new_exact_head_ci": true
+  },
+  "new_biological_updates": 0,
+  "external_deposit": false,
+  "submission_ready": false,
+  "emitted_receipt": {
+    "status": "PASS_ORIGINAL_STORED_TRACES_AND_FROZEN_SUMMARY_REAGGREGATION",
+    "original_case_audit_sha256": "cb6ebcea4d99a010b358a783d246297d0c242f96b891b1b6c2f2cb5389c05e7d",
+    "source_zip_count": 50,
+    "source_cases": 12544,
+    "python": "3.11.18",
+    "numpy": "2.4.6",
+    "absolute_float_tolerance": 1e-12,
+    "campaigns": {
+      "confirmatory": {
+        "source_head": "380de3240992db691e1434f8577256ced80d5ae8",
+        "reader_git_blob": "5f96d33710d4a4803b3ea588442fa6ddce30cb61",
+        "cases": 4096,
+        "original_full_summary_sha256": "1951af2f2d5a8be883eae514aa84dce7d6a40407201c9a8cce501d4502773900",
+        "reaggregated_sha256": "1951af2f2d5a8be883eae514aa84dce7d6a40407201c9a8cce501d4502773900",
+        "comparison": {
+          "float_leaves": 98,
+          "exact_leaves": 3410,
+          "max_abs_difference": 0
+        },
+        "adjudication_status": "confirmed",
+        "primary_threshold_counts": [
+          {
+            "setting": "assurance_cost",
+            "assurance_first": 51,
+            "total": 64,
+            "bootstrap95": [
+              0.6875,
+              0.890625
+            ]
+          },
+          {
+            "setting": "prior_selfing",
+            "assurance_first": 30,
+            "total": 64,
+            "bootstrap95": [
+              0.34375,
+              0.59375
+            ]
+          }
+        ]
+      },
+      "assurance_generality": {
+        "source_head": "20e8e2d6ad25545b9cb4941305343b5f010a58f4",
+        "reader_git_blob": "cdb57c781a5d3ebba92c3b7ea7585d854806c25e",
+        "cases": 8448,
+        "original_full_summary_sha256": "d8812507a78264351f72326311f88625a9e01b4ea91c1ec922f8061daf777055",
+        "reaggregated_sha256": "d8812507a78264351f72326311f88625a9e01b4ea91c1ec922f8061daf777055",
+        "comparison": {
+          "float_leaves": 68,
+          "exact_leaves": 54,
+          "max_abs_difference": 0
+        },
+        "adjudication_status": "all_four_confirmed",
+        "figure2_and_interaction": [
+          {
+            "setting": "delayed_control",
+            "fixed_far_change_from_founders": {
+              "mean": -0.31934810946086467,
+              "bootstrap95": [
+                -0.3304668622606291,
+                -0.3073469098015144
+              ]
+            },
+            "fixed_far_minus_near": {
+              "mean": -0.44128242582930155,
+              "bootstrap95": [
+                -0.45637264680001927,
+                -0.42619382796662975
+              ]
+            },
+            "attenuation_evolving_minus_fixed": {
+              "mean": 0.16053937912263527,
+              "bootstrap95": [
+                0.14182360363683624,
+                0.17886069341313543
+              ]
+            },
+            "passes_frozen_rule": true
+          },
+          {
+            "setting": "prior_selfing",
+            "fixed_far_change_from_founders": {
+              "mean": -0.331631067600059,
+              "bootstrap95": [
+                -0.3406965934607362,
+                -0.32230020599675213
+              ]
+            },
+            "fixed_far_minus_near": {
+              "mean": -0.3017682772560246,
+              "bootstrap95": [
+                -0.31716277080639255,
+                -0.286648903532111
+              ]
+            },
+            "attenuation_evolving_minus_fixed": {
+              "mean": 0.22001550050700608,
+              "bootstrap95": [
+                0.20252593015115306,
+                0.23825568991764065
+              ]
+            },
+            "passes_frozen_rule": true
+          },
+          {
+            "setting": "pollen_discount",
+            "fixed_far_change_from_founders": {
+              "mean": -0.3347342602636082,
+              "bootstrap95": [
+                -0.3445588798205342,
+                -0.32454156231730724
+              ]
+            },
+            "fixed_far_minus_near": {
+              "mean": -0.3305353881101559,
+              "bootstrap95": [
+                -0.34608415575972307,
+                -0.31514430511656755
+              ]
+            },
+            "attenuation_evolving_minus_fixed": {
+              "mean": 0.19150080675257763,
+              "bootstrap95": [
+                0.176167693432592,
+                0.20685212769417097
+              ]
+            },
+            "passes_frozen_rule": true
+          },
+          {
+            "setting": "assurance_cost",
+            "fixed_far_change_from_founders": {
+              "mean": -0.3145668892391059,
+              "bootstrap95": [
+                -0.3257255666098675,
+                -0.3031553073824159
+              ]
+            },
+            "fixed_far_minus_near": {
+              "mean": -0.433700386719742,
+              "bootstrap95": [
+                -0.4501496413405144,
+                -0.41710334196857973
+              ]
+            },
+            "attenuation_evolving_minus_fixed": {
+              "mean": 0.10074887480081751,
+              "bootstrap95": [
+                0.0841941106536984,
+                0.11773260968028547
+              ]
+            },
+            "passes_frozen_rule": true
+          }
+        ]
+      }
+    },
+    "new_biological_updates": 0,
+    "bootstrap_recomputed": true,
+    "independent_implementation": false,
+    "original_runtime_identical_claim": false,
+    "private_copy_sha256_crc_verified": false,
+    "submission_ready": false
+  }
+}
