@@ -48,6 +48,51 @@ jobs:
           path: amnat-review-current/
           if-no-files-found: error
           retention-days: 90
+      # Temporary author-side review core assembly; remove after receipt intake.
+      - name: Separate current review PDFs and author-only evidence
+        if: >-
+          github.event_name == 'pull_request' &&
+          github.event.pull_request.head.repo.full_name == github.repository &&
+          github.head_ref == 'archive/amnat-review-core-20261205' &&
+          matrix.python-version == '3.11'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -eu
+          python - <<'PY'
+          import hashlib, os, pathlib, urllib.request
+          path = pathlib.Path(os.environ["RUNNER_TEMP"]) / "original-author-review.zip"
+          req = urllib.request.Request(
+              f"https://api.github.com/repos/{os.environ['REPO']}/actions/artifacts/15503833701/zip",
+              headers={"Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28"},
+          )
+          req.add_unredirected_header("Authorization", f"Bearer {os.environ['GH_TOKEN']}")
+          h = hashlib.sha256()
+          total = 0
+          with urllib.request.urlopen(req, timeout=90) as src, path.open("xb") as dst:
+              for data in iter(lambda: src.read(1024*1024), b""):
+                  total += len(data)
+                  if total > 2629580:
+                      raise ValueError("Original size exceeded")
+                  h.update(data)
+                  dst.write(data)
+          if total != 2629580 or h.hexdigest() != "153edaf6bd630ccde78b4e88e82eaba3ca52218bf5f4b17eb3814b045b0b0df2":
+              raise ValueError("Original review artifact identity mismatch")
+          PY
+          python -m scripts.build_amnat_review_core_20261205 --original "$RUNNER_TEMP/original-author-review.zip" --out "$RUNNER_TEMP/amnat-review-core"
+      - name: Retain separate review documents and author-only evidence
+        if: >-
+          github.event_name == 'pull_request' &&
+          github.event.pull_request.head.repo.full_name == github.repository &&
+          github.head_ref == 'archive/amnat-review-core-20261205' &&
+          matrix.python-version == '3.11'
+        uses: actions/upload-artifact@v4
+        with:
+          name: amnat-review-core-author-only
+          path: ${{ runner.temp }}/amnat-review-core/
+          if-no-files-found: error
+          retention-days: 90
       - name: Run pytest
         run: |
           pytest -q --junitxml=pytest-${{ matrix.python-version }}.xml 2>&1 | tee pytest-${{ matrix.python-version }}.log
