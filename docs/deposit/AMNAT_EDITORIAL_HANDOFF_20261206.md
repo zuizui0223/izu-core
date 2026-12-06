@@ -1,8 +1,22 @@
 # AmNat 2026-12-06 editorial handoff — author-only
 
-Status: **editorial PDF candidate generated and byte-verified; not cleared for submission.** First choice The American Naturalist Major Article; JEB sequential fallback only after a decline or withdrawal.
+Status: **separate layout candidate generated, independently reviewed and saved-copy verified; not cleared for submission.** First choice The American Naturalist Major Article; JEB sequential fallback only after a decline or withdrawal.
 
-## Source and upload candidate
+## Current layout candidate
+
+The [layout execution receipt](chapter2_amnat_layout_export_20261206.json) identifies `amnat-review-documents-layout-20261206.zip`: 342,060 bytes, SHA-256 `531bd420523defa0759bd5e570303f04a409076513d2cca633dc6d7e1bae0960`, exactly eight PDFs. The predecessor package and scientific Markdown remain unchanged.
+
+1. Manuscript now has 30 pages and 754 continuous numbered lines. Title page, complete Abstract, and Introduction begin on pages 1, 2 and 3. All 25 heading chains retain their following body text. The sole textual addition is the title-page manuscript-elements list; all scientific text, figures' legends and references match the predecessor after NFC and whitespace normalization.
+2. Figure 2 removes only the obsolete `B · ` prefix. Two independent raster comparisons (PyMuPDF 144 dpi and Poppler 200 dpi) find zero changed pixels outside that small region. Dimensions, axes, intervals, numbers and remaining text are unchanged. Supplement and Figures 1, 3, 4, 5 and 6 retain exact predecessor bytes.
+3. Independent assistant review checked all manuscript pages, 50,970 glyphs, font embedding, line numbering, text bounds and heading placement. A second build reproduced all eight PDFs and the package byte-for-byte. Assistant QA is not human author approval.
+4. Saved ZIP readback is byte-identical and CRC-valid. Its members are the exact-hash reference. Individually saved PDF previews were container-rewritten on save, so their whole-file hashes differ; all page text and 108 dpi renderings remain identical and metadata contains no author identity.
+5. Figure 5 is unchanged and still needs a separately versioned print-layout adjustment: at 17 cm width its minimum font is 4.38 pt. This candidate does not claim final print-legibility clearance.
+
+Reproduce from the pinned input package with `python scripts/build_chapter2_amnat_layout_export_20261206.py --source-zip /absolute/path/amnat-review-documents-20261206.zip --out /absolute/path/new-output-directory`. Use a new output directory outside the repository. Dependencies: reportlab, pypdf, PyMuPDF, numpy, DejaVu Serif fonts and pdftotext; exact locally executed versions are in the receipt. The script refuses changed source, helper or input PDF hashes. It executes no model and makes no network request.
+
+Repository CI and this local layout execution are separate evidence. The existing workflow still runs the historical 20261201 exporter for matching branches; it does not execute the new layout script. Workflow content and scientific source are unchanged by this follow-up.
+
+## Predecessor editorial candidate and preserved sources
 - Frozen scientific source: `docs/CHAPTER2_AMNAT_MAJOR_ARTICLE_DRAFT_20261117.md`, blob 1d165ddfabd0bc0b00b987cc03004a5ac9da67d2.
 - Separate editorial source: `docs/CHAPTER2_AMNAT_MAJOR_ARTICLE_EDITORIAL_20261206.md`, blob 6f3b818daad98ff55bf3310003aef4a18851266d.
 - Bibliography-only changes: 4 lines (182, 196, 216, 236), exactly the Busch, Grossenbacher, Moir author lists and Xu pages in the December 5 audit. All 37 DOI tokens, all other text, the six figure PDFs and original supplement are unchanged. No new biological calculations or modified registered decisions.
@@ -26,13 +40,17 @@ Enter verified author names, order, affiliations, email addresses and ORCIDs in 
 
 ## Hard gates
 1. Inspect new PDF pages, math glyphs, figures, headings and anonymous metadata; do not upload author-only receipts.
-2. Reconcile the original and current copy inventories. The 945,025-byte historical bridge private copy has now passed fresh local SHA-256/CRC, all 17 member identities and independent endpoint-tensor point-estimate readback (59 values; maximum absolute error 5.55e-16). This does not recover annual genomes or recompute bootstrap/permutation inference. The historical evolution private copy and the other saved ZIPs still need their separately scoped checks. Preserve November runtime uncertainty, missing transfer companions and other unresolved private-copy checks; do not generate replacement trajectories.
+2. Keep custody and scientific coverage separate. The prior 945,025-byte bridge copy passed local SHA-256/CRC, all 17 member identities and independent point-estimate readback (59 values; maximum absolute error 5.55e-16). The [current custody receipt](chapter2_amnat_saved_zip_custody_20261206.json) additionally verifies the pending 17 ZIPs (698,365,836 bytes), the 518,373,628-byte evolution Actions wrapper, its correct inner container, all 50 original ZIP identities and 25,236 immediate-member CRCs. This does not recover annual genomes, repeat bootstrap/permutation inference, retrieve eight missing R5 companions, or establish November runtime provenance. The two supplementary recovery/reaggregation receipt ZIPs (10,990 and 30,959 bytes) are outside this 18-copy check. Do not generate replacement trajectories.
 3. Complete the source-specific data/code dependency closure, runtime metadata, license/rights review, neutral README and anonymous access test. AmNat requires a reviewer-accessible data/code deposit at first submission; permanent public DOI by publication. A GitHub Actions artifact or author-only ZIP alone is insufficient. If an exception is needed, seek editorial approval before submission.
 4. Replace the provisional Data and Code Accessibility paragraph only with the actual verified anonymous link, then rebuild and recheck. Keep all authors' approval and final science/code review as required gates.
 5. Retain the original inconclusive fresh-founder all-four decision, original Q2 both_inconclusive, and resource-specific interpretation. No change to registered G/S outcomes, no new R2 dispatch, no concurrent journal submission.
 
 This is a new editorial candidate, not a final scientific manuscript, complete external data deposit, anonymous review access, or journal submission.
 
+## Resolved container-identity comparison
+
+The first evolution comparison used the separate 2026-10-11 assembly hash `0596de11afea2f9f0b5a781f6d0ddd1fa7ea772f048ec0ccfc06e9ecbbf60695` for the Actions inner ZIP and therefore failed. The pinned original Actions-recovery receipt already identifies the correct inner hash as `ed44adff9ae3833d2257d690f9b7654f0e54b4904751a3b96163d190613f78f8`. Its embedded receipt and independent hash calculations agree. Rechecking with that source-specific identity and the frozen 50-ZIP manifest passed. The initial failed comparison is retained; no original data or historical hash was changed. The distinct 0596de assembly was not retrieved by this check.
+
 ## Executed December 6 follow-up
 
-The [derived execution and readback receipt](chapter2_amnat_editorial_bridge_local_readback_20261206.json) binds the exact source, eight author-review PDFs, private original artifact readback and PDF-only extraction to the successful [CI run](https://github.com/zuizui0223/izu-core/actions/runs/47607793742). Both full and PDF-only ZIPs are saved privately. The recovered historical endpoint bundle passed the independent local point-estimate audit; no additional biological simulations or user original-file bytes were committed. The temporary PDF export workflow is restored to its pre-export content. The new branch head still requires ordinary CI before merge. Keep author-only material out of the anonymous package.
+The [derived execution and readback receipt](chapter2_amnat_editorial_bridge_local_readback_20261206.json) binds the predecessor source, eight author-review PDFs, private original artifact readback and PDF-only extraction to the successful [CI run](https://github.com/zuizui0223/izu-core/actions/runs/47607793742). Both full and PDF-only ZIPs are saved privately. The recovered historical endpoint bundle passed the independent local point-estimate audit; no additional biological simulations or user original-file bytes were committed. The temporary PDF export workflow is restored to its pre-export content. PR #685 merged at `28f8f726e2fc7408349047c9f15be15dbd97be94`; PR #686 merged at `ca83335661c5502e0f1a82fb279d9d44f98829db`, following successful ordinary CI on their final heads. Keep author-only material out of the anonymous package.
