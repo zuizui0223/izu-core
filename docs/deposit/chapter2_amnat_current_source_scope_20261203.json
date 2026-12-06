@@ -222,11 +222,12 @@
       "source": "docs/deposit/chapter2_r5_original_preservation_20261202.json",
       "source_ref": "f61ff3b6cfac1c73e34ccdbb114f4381149d6461",
       "source_pr": 670,
-      "status": "FULL_FROZEN_RAW_READBACK_PREVIOUSLY_PASSED_PRIVATE_COPY_SIZE_SHA256_CRC_VERIFIED",
-      "remaining": "Original 370674547-byte archive saved and private-copy size/SHA256/CRC passed on 2026-12-06. Eight standalone draft Release companions remain unresolved. PR #670 merged at 79afe2f14f4e979bb0e0045e69bc2d1a85ef93a9. Do not publish or alter permissions.",
+      "status": "FULL_RAW_COPY_VERIFIED_FOUR_OF_EIGHT_COMPANION_CONTENTS_IDENTIFIED",
+      "remaining": "Original 370674547-byte archive saved and private-copy size/SHA256/CRC passed on 2026-12-06. Exact contents of four of eight companions are now accounted for: SUMMARY.json in the original ZIP and three receipts in pinned repository blobs. Four contents remain unavailable in checked sources (12205232 bytes), including independent-raw-audit.json required by the historical table builder. Fresh standalone Release retrieval remains 0/8; no reconstruction or publication. PR #670 remains merged at 79afe2f14f4e979bb0e0045e69bc2d1a85ef93a9.",
       "S1_row": 13,
       "label": "Bounded later transfer (Figure 6)",
-      "saved_copy_readback_receipt": "docs/deposit/chapter2_amnat_saved_zip_custody_20261206.json"
+      "saved_copy_readback_receipt": "docs/deposit/chapter2_amnat_saved_zip_custody_20261206.json",
+      "companion_content_inventory": "docs/deposit/chapter2_r5_companion_content_inventory_20261206.json"
     }
   ],
   "additional_article_dependencies": [
@@ -274,7 +275,7 @@
     }
   ],
   "other_historical_scope": "The older 521-ZIP four-cohort archive, tempo/discovery, assigned-order, restoration, and other historical/extended source candidates remain in the prior DOI handoff and intake. This current paper-centered index does not delete them, waive their retention or establish that all are direct current manuscript dependencies. Reconcile the full transitive source graph before any completeness claim. Respect prior provider stop; do not circumvent it.",
-  "technical_limitation": "Local readback is now available. The frozen 17-copy batch and additional Actions evolution wrapper passed fresh size/SHA256/CRC checks, including the 50 nested original ZIP identities. This updates custody only; unlisted copies, missing R5 companions, genotype/annual-state coverage, November runtime provenance, dependency closure and anonymous reviewer access remain separate limitations. No new biological updates.",
+  "technical_limitation": "Local readback is available. The frozen 17-copy batch, additional Actions evolution wrapper and two supplementary receipt ZIPs passed size/SHA256/CRC, including the 50 nested original ZIP identities. Four of eight R5 companion contents are located exactly in retained ZIP/repository sources; four remain unavailable in checked sources, and standalone Release retrieval remains 0/8. Custody does not establish complete genotype/annual-state coverage, November runtime provenance, dependency closure or anonymous reviewer access. No new biological updates or statistical recomputation.",
   "external_deposit": false,
   "anonymous_reviewer_access_verified": false,
   "submission_ready": false,
@@ -335,6 +336,43 @@
     "receipt": "docs/deposit/chapter2_amnat_layout_export_20261206.json",
     "scientific_source_unchanged": true,
     "package_sha256": "531bd420523defa0759bd5e570303f04a409076513d2cca633dc6d7e1bae0960",
+    "human_author_approval": false,
+    "submission_ready": false
+  },
+  "latest_followup_receipt_custody_20261206": {
+    "receipt": "docs/deposit/chapter2_amnat_followup_receipt_custody_20261206.json",
+    "additional_saved_zips_verified": 2,
+    "bytes": 41949,
+    "immediate_members_crc_checked": 9,
+    "stored_summary_pairs_byte_identical": 2,
+    "scientific_programs_rerun": false,
+    "complete_archive": false
+  },
+  "latest_r5_companion_inventory_20261206": {
+    "receipt": "docs/deposit/chapter2_r5_companion_content_inventory_20261206.json",
+    "expected_companions": 8,
+    "exact_contents_located": 4,
+    "exact_contents_in_original_zip": 1,
+    "exact_contents_in_pinned_repository": 3,
+    "contents_not_found_in_checked_sources": 4,
+    "fresh_standalone_release_assets_retrieved": 0,
+    "historical_table_builder_original_inputs_complete": false,
+    "complete_archive": false
+  },
+  "latest_figure5_print_candidate_20261206": {
+    "receipt": "docs/deposit/chapter2_amnat_figure5_print_export_20261206.json",
+    "preceding_layout_candidate": "docs/deposit/chapter2_amnat_layout_export_20261206.json",
+    "scientific_source_unchanged": true,
+    "package_sha256": "abb3f3afc1f5eac53832782bc72fa1cd32ac47813e35ab1d88362dbcffca31a1",
+    "pdf_members": 8,
+    "only_changed_pdf": "Figure5.pdf",
+    "unchanged_pdf_count": 7,
+    "page_width_mm": 170,
+    "page_height_mm": 197.55555555555554,
+    "minimum_font_pt": 8.5,
+    "minimum_cap_height_mm": 2.1859992133246524,
+    "technical_print_legibility_pass": true,
+    "saved_zip_byte_identity_verified": true,
     "human_author_approval": false,
     "submission_ready": false
   }

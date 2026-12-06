@@ -1,0 +1,391 @@
+{
+  "schema": "amnat_figure5_print_verification_v1",
+  "date": "2026-12-06",
+  "status": "INDEPENDENT_TECHNICAL_QA_AND_SAVED_COPY_READBACK_PASS_AUTHOR_REVIEW_PENDING",
+  "execution_receipt": "docs/deposit/chapter2_amnat_figure5_print_export_20261206.json",
+  "execution_receipt_sha256": "c8d7a2d1d707d6b3079d4ef9b40bdd8f8e68bc6d01728de3c6bda1ed57763bbb",
+  "independent_qa_source": {
+    "file": "FIGURE5_PRINT_INDEPENDENT_QA.json",
+    "bytes": 11348,
+    "sha256": "bd0106f3f2b78455fcc715c53bc0a88ffa9a71cd42395eb2fec79f3c093773c8",
+    "private_absolute_paths_replaced_with_basenames_in_derived_record": true
+  },
+  "independent_qa": {
+    "status": "INDEPENDENT_TECHNICAL_QA_PASS_AUTHOR_REVIEW_PENDING",
+    "reviewer": "figure5_contract independent child agent",
+    "date": "2026-12-06",
+    "inputs": {
+      "Figure5.pdf": "5041a72186787ab72ceddcd8af05f224894a0c324d1e4ecd7ca7488bcc66bbde",
+      "FIGURE5_CONTENT_CONTRACT.json": "6e83ebcec88cb6a756168886a9ff8437ac3ae35b09ee8fb84e4142ad2e634736",
+      "figure_05_persistence_options.svg": "20d0a393097047e1c1dcee903da2ad981bbd9a06e729e70efa89abc083ad4c12",
+      "Figure5-print-20261206.pdf": "8de375051c738aee055851130b65719bad912b4dcb6f6cf3a75b3dbe60dae136",
+      "figure_05_persistence_options_print_20261206.svg": "fdf423f7f3ad1845c14321be66c357fb2f0921e50d1961ee51ad322631b1556a",
+      "build_chapter2_amnat_figure5_print_20261206.py": "a3fac94ae63e895820a0290ef8eb118c9b3d0795723dcb1aa43f8a7ca6118ef0",
+      "amnat-review-documents-layout-20261206.zip": "531bd420523defa0759bd5e570303f04a409076513d2cca633dc6d7e1bae0960",
+      "amnat-review-documents-printfig5-20261206.zip": "abb3f3afc1f5eac53832782bc72fa1cd32ac47813e35ab1d88362dbcffca31a1"
+    },
+    "scope": "Read-only comparison of scientific content and exported print layout; no scientific reanalysis.",
+    "text": {
+      "all_63_source_elements_preserved": true,
+      "pdf_text_order_exact_after_NFC_and_whitespace_normalization": true,
+      "numeric_token_multiset_exact": true,
+      "numeric_token_count": 49,
+      "numeric_token_multiset": {
+        "+35.57": 1,
+        "+43.89": 1,
+        "+8.33": 1,
+        "+92.71": 1,
+        "-8.33": 1,
+        "0": 2,
+        "0.55%": 1,
+        "100": 2,
+        "100.00%": 2,
+        "25": 2,
+        "25,600": 3,
+        "36.1%": 1,
+        "36.11%": 1,
+        "37.5%": 1,
+        "37.50%": 1,
+        "45.8%": 1,
+        "45.83%": 1,
+        "5": 6,
+        "5.41%": 1,
+        "50": 2,
+        "54.17%": 1,
+        "54.2%": 1,
+        "6.69": 1,
+        "62.0%": 1,
+        "62.5%": 1,
+        "62.50%": 1,
+        "75": 2,
+        "80": 2,
+        "9.96": 1,
+        "92.05": 1,
+        "93.36": 1,
+        "94.6%": 1,
+        "97.5%": 2,
+        "98.12%": 1
+      },
+      "scientific_metadata_exact": true,
+      "original_rounding_and_qualifications_preserved": true
+    },
+    "graphic_preservation": {
+      "source_svg_data_marks": 18,
+      "pdf_visible_data_rectangles": 16,
+      "zero_width_extinction_marks_for_B8": 2,
+      "data_attributes_and_SVG_colors_exact": true,
+      "actual_PDF_bar_geometry_checks": [
+        {
+          "panel": "A",
+          "row": "A fixed",
+          "category": "loss of high-I support",
+          "old_pdf_fraction": 0.5417187578628221,
+          "new_pdf_fraction": 0.5417189825148809,
+          "absolute_fraction_error": 2.246520588444767e-07,
+          "stack_offset_error": null,
+          "new_pdf_drawing_index": 15
+        },
+        {
+          "panel": "A",
+          "row": "A evolving",
+          "category": "loss of high-I support",
+          "old_pdf_fraction": 0.625,
+          "new_pdf_fraction": 0.625,
+          "absolute_fraction_error": 0.0,
+          "stack_offset_error": null,
+          "new_pdf_drawing_index": 16
+        },
+        {
+          "panel": "B",
+          "row": "B4.5 fixed",
+          "category": "survival",
+          "old_pdf_fraction": 0.05410171975644122,
+          "new_pdf_fraction": 0.0541014898390997,
+          "absolute_fraction_error": 2.299173415196143e-07,
+          "stack_offset_error": null,
+          "new_pdf_drawing_index": 17
+        },
+        {
+          "panel": "B",
+          "row": "B4.5 evol.",
+          "category": "survival",
+          "old_pdf_fraction": 0.9811718828628221,
+          "new_pdf_fraction": 0.9811721075148809,
+          "absolute_fraction_error": 2.246520588444767e-07,
+          "stack_offset_error": null,
+          "new_pdf_drawing_index": 18
+        },
+        {
+          "panel": "B",
+          "row": "B8 fixed",
+          "category": "survival",
+          "old_pdf_fraction": 1.0,
+          "new_pdf_fraction": 1.0,
+          "absolute_fraction_error": 0.0,
+          "stack_offset_error": null,
+          "new_pdf_drawing_index": 19
+        },
+        {
+          "panel": "B",
+          "row": "B8 evol.",
+          "category": "survival",
+          "old_pdf_fraction": 1.0,
+          "new_pdf_fraction": 1.0,
+          "absolute_fraction_error": 0.0,
+          "stack_offset_error": null,
+          "new_pdf_drawing_index": 20
+        },
+        {
+          "panel": "C",
+          "row": "B8 A fixed",
+          "category": "accessible",
+          "old_pdf_fraction": 0.45828131889329804,
+          "new_pdf_fraction": 0.45828110650675186,
+          "absolute_fraction_error": 2.1238654618338515e-07,
+          "stack_offset_error": 0.0,
+          "new_pdf_drawing_index": 21
+        },
+        {
+          "panel": "C",
+          "row": "B8 A fixed",
+          "category": "closed",
+          "old_pdf_fraction": 0.541718681106702,
+          "new_pdf_fraction": 0.5417188934932481,
+          "absolute_fraction_error": 2.12386546127874e-07,
+          "stack_offset_error": 2.1238654618338515e-07,
+          "new_pdf_drawing_index": 22
+        },
+        {
+          "panel": "C",
+          "row": "B8 A evolving",
+          "category": "accessible",
+          "old_pdf_fraction": 0.375,
+          "new_pdf_fraction": 0.375,
+          "absolute_fraction_error": 0.0,
+          "stack_offset_error": 0.0,
+          "new_pdf_drawing_index": 23
+        },
+        {
+          "panel": "C",
+          "row": "B8 A evolving",
+          "category": "closed",
+          "old_pdf_fraction": 0.625,
+          "new_pdf_fraction": 0.625,
+          "absolute_fraction_error": 0.0,
+          "stack_offset_error": 0.0,
+          "new_pdf_drawing_index": 24
+        },
+        {
+          "panel": "C",
+          "row": "B4.5 A fixed",
+          "category": "accessible",
+          "old_pdf_fraction": 0.00546875,
+          "new_pdf_fraction": 0.005468760105158319,
+          "absolute_fraction_error": 1.0105158319492769e-08,
+          "stack_offset_error": 0.0,
+          "new_pdf_drawing_index": 25
+        },
+        {
+          "panel": "C",
+          "row": "B4.5 A fixed",
+          "category": "closed",
+          "old_pdf_fraction": 0.0486328125,
+          "new_pdf_fraction": 0.04863281755257916,
+          "absolute_fraction_error": 5.052579160613746e-09,
+          "stack_offset_error": 1.3641963731401974e-07,
+          "new_pdf_drawing_index": 26
+        },
+        {
+          "panel": "C",
+          "row": "B4.5 A fixed",
+          "category": "extinct",
+          "old_pdf_fraction": 0.9458984375,
+          "new_pdf_fraction": 0.9458983465535751,
+          "absolute_fraction_error": 9.094642494655858e-08,
+          "stack_offset_error": 9.094642487716964e-08,
+          "new_pdf_drawing_index": 27
+        },
+        {
+          "panel": "C",
+          "row": "B4.5 A evolving",
+          "category": "accessible",
+          "old_pdf_fraction": 0.3611328125,
+          "new_pdf_fraction": 0.36113279228968337,
+          "absolute_fraction_error": 2.0210316642454984e-08,
+          "stack_offset_error": 0.0,
+          "new_pdf_drawing_index": 28
+        },
+        {
+          "panel": "C",
+          "row": "B4.5 A evolving",
+          "category": "closed",
+          "old_pdf_fraction": 0.6200389936067019,
+          "new_pdf_fraction": 0.62003907462619,
+          "absolute_fraction_error": 8.101948811845006e-08,
+          "stack_offset_error": 2.0210316642454984e-08,
+          "new_pdf_drawing_index": 29
+        },
+        {
+          "panel": "C",
+          "row": "B4.5 A evolving",
+          "category": "extinct",
+          "old_pdf_fraction": 0.01882819389329806,
+          "new_pdf_fraction": 0.018828133084126654,
+          "absolute_fraction_error": 6.080917140660613e-08,
+          "stack_offset_error": 6.080917136497277e-08,
+          "new_pdf_drawing_index": 30
+        }
+      ],
+      "max_fraction_error": 2.299173415196143e-07,
+      "fraction_tolerance": 1e-06,
+      "pdf_fill_RGB_absolute_tolerance": 0.0001,
+      "tolerance_reason": "Source PDF uses rounded color and single-precision geometry; original SVG colors are preserved exactly."
+    },
+    "print_layout": {
+      "width_mm": 170.00001313951282,
+      "height_mm": 197.55555555555554,
+      "page_dimensions_pass_tolerance_mm": 0.001,
+      "minimum_font_size_pt": 8.5,
+      "embedded_font_measurements": [
+        {
+          "name": "AAAAAA+DejaVuSans-Bold",
+          "embedded_bytes": 35180,
+          "embedded_sha256": "ad178c2fbb46396b5a0d5d8bed28695f371d26c6fb805cd752a861b5d34541b3",
+          "units_per_em": 2048,
+          "H_glyph_name": "glyph00042",
+          "H_y_min": 0,
+          "H_y_max": 1493,
+          "minimum_used_size_pt": 8.5,
+          "cap_height_mm": 2.1859992133246524
+        },
+        {
+          "name": "AAAAAA+DejaVuSans",
+          "embedded_bytes": 35720,
+          "embedded_sha256": "4f36a2903c6ed92efbafe139ab451ff39804393dfc58ff84d8a7ae8197ed922d",
+          "units_per_em": 2048,
+          "H_glyph_name": "glyph00043",
+          "H_y_min": 0,
+          "H_y_max": 1493,
+          "minimum_used_size_pt": 8.5,
+          "cap_height_mm": 2.1859992133246524
+        }
+      ],
+      "minimum_measured_cap_height_mm": 2.1859992133246524,
+      "all_text_within_page": true,
+      "text_overlap_pairs": []
+    },
+    "independent_render": {
+      "renderer": "Poppler pdftoppm",
+      "dpi": 180,
+      "path": "Figure5_print_poppler_180dpi.png",
+      "visual_review_completed": true,
+      "observations": [
+        "Title, panel labels, percentages, intervals, and lower notes are legible in the render.",
+        "No clipped or visibly colliding text; bars, legends, and policy/budget groups remain unambiguous.",
+        "C retains the tiny accessible segment for B4.5 fixed and tiny extinct segment for B4.5 evolving.",
+        "Registered-versus-exploratory distinction and the final no-mediation/no-return/no-independence qualification remain visible."
+      ]
+    },
+    "renderer_code_review": {
+      "read_complete": true,
+      "scientific_reanalysis_found": false,
+      "network_operations_found": false,
+      "source_writes_found": false,
+      "assessment": "Frozen hashes guard inputs; ordered text and data attributes are retained, transformed bars derive from original vector geometry. Count/vector ratio checks are source identities, not new statistical inference. The derived ZIP changes only Figure5.pdf."
+    },
+    "archive": {
+      "crc_pass": true,
+      "pdf_members": 8,
+      "unchanged_members": [
+        "Figure1.pdf",
+        "Figure2.pdf",
+        "Figure3.pdf",
+        "Figure4.pdf",
+        "Figure6.pdf",
+        "Manuscript.pdf",
+        "Supplement.pdf"
+      ],
+      "Figure5_member_exactly_matches_reviewed_pdf": true,
+      "baseline_note": "Compared against hash-locked layout ZIP 531bd420..., which already incorporates the prior Manuscript/Figure2 changes; not against the earlier layout/before directory."
+    },
+    "material_defects": [],
+    "limitations": [
+      "This is automated and agent visual technical QA, not physical paper proof or human author approval.",
+      "The 2 mm target is cap height of the actual embedded flat-cap H glyph, not lowercase x-height.",
+      "Any later publisher scaling or font substitution needs a fresh final-size check."
+    ],
+    "scientific_values_recomputed": false,
+    "author_visual_approval": false,
+    "submission_ready": false,
+    "submitted": false
+  },
+  "deterministic_second_build": [
+    {
+      "name": "Figure5-print-20261206.pdf",
+      "bytes": 45957,
+      "sha256": "8de375051c738aee055851130b65719bad912b4dcb6f6cf3a75b3dbe60dae136",
+      "identical": true
+    },
+    {
+      "name": "amnat-review-documents-printfig5-20261206.zip",
+      "bytes": 328004,
+      "sha256": "abb3f3afc1f5eac53832782bc72fa1cd32ac47813e35ab1d88362dbcffca31a1",
+      "identical": true
+    },
+    {
+      "name": "chapter2_amnat_figure5_print_export_20261206.json",
+      "bytes": 26473,
+      "sha256": "c8d7a2d1d707d6b3079d4ef9b40bdd8f8e68bc6d01728de3c6bda1ed57763bbb",
+      "identical": true
+    },
+    {
+      "name": "figure_05_persistence_options_print_20261206.svg",
+      "bytes": 20310,
+      "sha256": "fdf423f7f3ad1845c14321be66c357fb2f0921e50d1961ee51ad322631b1556a",
+      "identical": true
+    }
+  ],
+  "saved_copy_readback": {
+    "date": "2026-12-06",
+    "zip": {
+      "name": "amnat-review-documents-printfig5-20261206.zip",
+      "bytes": 328004,
+      "sha256": "abb3f3afc1f5eac53832782bc72fa1cd32ac47813e35ab1d88362dbcffca31a1",
+      "saved_copy_byte_identical": true,
+      "crc_pass": true,
+      "pdf_members": 8
+    },
+    "standalone_pdf_preview": {
+      "name": "Figure5-print-20261206.pdf",
+      "local_original_bytes": 45957,
+      "local_original_sha256": "8de375051c738aee055851130b65719bad912b4dcb6f6cf3a75b3dbe60dae136",
+      "saved_copy_bytes": 70926,
+      "saved_copy_sha256": "8a09241a6168f9695607be7107b7b5dd13cce8513a84ad21c800a5d215d4e6b2",
+      "container_rewritten_on_save": true,
+      "all_text_exact": true,
+      "page_size_exact": true,
+      "render_dpi": 144,
+      "changed_pixels": 0,
+      "metadata": {
+        "format": "PDF 1.4",
+        "title": "",
+        "author": "",
+        "subject": "",
+        "keywords": "",
+        "creator": "",
+        "producer": "",
+        "creationDate": "",
+        "modDate": "",
+        "trapped": "",
+        "encryption": null
+      }
+    },
+    "exact_hash_reference": "ZIP member Figure5.pdf",
+    "human_author_approval": false
+  },
+  "repository_ci_runs_new_print_renderer": false,
+  "human_author_approval": false,
+  "final_journal_typeset_approval": false,
+  "submission_ready": false,
+  "submitted": false
+}

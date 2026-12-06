@@ -1,0 +1,125 @@
+{
+  "schema": "amnat_followup_receipt_saved_copy_readback_v1",
+  "date_jst": "2026-12-06",
+  "status": "PASS",
+  "scope": "Saved-copy identity, ZIP integrity, actual archived receipt JSON and stored-summary byte comparison only.",
+  "sources": [
+    {
+      "path": "docs/deposit/chapter2_amnat_evolution12544_actions_recovery_20261204.json",
+      "git_blob_sha1": "deb152bbd52037920320347f0a6fa975bec97b8f",
+      "bytes": 5695,
+      "sha256": "93ce4320ce981943e700f7d40e6b496109aa70e0a5837193899b3104cf5d61b2"
+    },
+    {
+      "path": "docs/deposit/chapter2_amnat_evolution12544_frozen_summary_reaggregation_20261204.json",
+      "git_blob_sha1": "6447a93d11bd2b6fdc0e2abb9266bbf4e6198025",
+      "bytes": 8101,
+      "sha256": "abb4ddb991c8b8f612d108874ade39ab33d839ee47ad43bf078c7bd1f6af1604"
+    }
+  ],
+  "files": [
+    {
+      "file": "evolution12544-recovered-source-readback-20261204.zip",
+      "bytes": 10990,
+      "sha256": "5f762c138bfc4c2f879d4ad3504d8da23827b0387ee8bd612dde4d51f24dbc58",
+      "size_sha256_crc_passed": true,
+      "exact_member_set_passed": true,
+      "members": {
+        "bundle-readback.json": {
+          "bytes": 1336,
+          "sha256": "4d1ab439e90a6c371ae7bf53d469cb475e8c79c2db46c868b0dc5cb931062e07"
+        },
+        "original-case-audit.json": {
+          "bytes": 53993,
+          "sha256": "13ff5403a49f15b683525daaafd45c10dec71ae4200876de97f576c33315d538"
+        }
+      }
+    },
+    {
+      "file": "evolution12544-frozen-summary-reaggregation-20261204.zip",
+      "bytes": 30959,
+      "sha256": "eea49c4d294ca74e843f68894c5352c89151a0a61f54145480811048e945f3e1",
+      "size_sha256_crc_passed": true,
+      "exact_member_set_passed": true,
+      "members": {
+        "REAGGREGATION_RECEIPT.json": {
+          "bytes": 5052,
+          "sha256": "1598959c90e8e276738972df4b3137ef116c0168f82dfc80497d57d94fd6a2f8"
+        },
+        "bundle-readback.json": {
+          "bytes": 1336,
+          "sha256": "8d694d59925c685ce262c360763c823da67819fd4ce6efb6da3c77da1ef98f7b"
+        },
+        "original-case-audit.json": {
+          "bytes": 53993,
+          "sha256": "cb6ebcea4d99a010b358a783d246297d0c242f96b891b1b6c2f2cb5389c05e7d"
+        },
+        "confirmatory-original-summary.json": {
+          "bytes": 140528,
+          "sha256": "1951af2f2d5a8be883eae514aa84dce7d6a40407201c9a8cce501d4502773900"
+        },
+        "confirmatory-reaggregated.json": {
+          "bytes": 140528,
+          "sha256": "1951af2f2d5a8be883eae514aa84dce7d6a40407201c9a8cce501d4502773900"
+        },
+        "assurance_generality-original-summary.json": {
+          "bytes": 7122,
+          "sha256": "d8812507a78264351f72326311f88625a9e01b4ea91c1ec922f8061daf777055"
+        },
+        "assurance_generality-reaggregated.json": {
+          "bytes": 7122,
+          "sha256": "d8812507a78264351f72326311f88625a9e01b4ea91c1ec922f8061daf777055"
+        }
+      }
+    }
+  ],
+  "total_zip_bytes": 41949,
+  "immediate_zip_members_checked": 9,
+  "archived_receipt_json_objects_equal_recorded_emitted_json": true,
+  "both_case_audit_hash_links_verified": true,
+  "stored_summary_pairs": [
+    {
+      "campaign": "confirmatory",
+      "bytes": 140528,
+      "sha256": "1951af2f2d5a8be883eae514aa84dce7d6a40407201c9a8cce501d4502773900",
+      "stored_pair_byte_identical": true
+    },
+    {
+      "campaign": "assurance_generality",
+      "bytes": 7122,
+      "sha256": "d8812507a78264351f72326311f88625a9e01b4ea91c1ec922f8061daf777055",
+      "stored_pair_byte_identical": true
+    }
+  ],
+  "verification_script_sha256": "9ddd76a3190e1d5d2fd10ec2cb676a94ec5efe334926d6b09d48b86a78ab994c",
+  "runtime": {
+    "python": "3.12.16"
+  },
+  "historical_receipt_flags_preserved": true,
+  "scientific_summary_programs_executed": false,
+  "bootstrap_or_permutation_executed": false,
+  "new_biological_updates": 0,
+  "case_semantics_reverified": false,
+  "complete_external_archive_verified": false,
+  "anonymous_reviewer_access_verified": false,
+  "human_author_approval": false,
+  "submission_ready": false,
+  "limitations": [
+    "These two receipt ZIPs extend the previous 18-copy custody check; they are not new biological evidence.",
+    "Stored original/reaggregated summary JSONs match byte-for-byte; no numerical calculations were rerun here.",
+    "False private-copy flags within historical archived receipts retain their original time-specific meaning.",
+    "R5 companion files, runtime closure, source dependencies and reviewer access require separate evidence."
+  ],
+  "public_derivative": {
+    "kind": "sanitized_provenance_receipt",
+    "original_full_receipt_filename": "followup_receipts_readback_20261206.json",
+    "original_full_receipt_bytes": 4509,
+    "original_full_receipt_sha256": "e7bf8b8f1406cf2303ecac6dbc69ce66d14be340657baa2ea2073e164313112a",
+    "transformation": "Only private local locators were removed or replaced by artifact basenames. Frozen identities, byte-check observations, evidence references and limitations are retained. No new scientific computation.",
+    "original_full_receipt_retained_privately": true,
+    "public_derivative_implies_public_access_to_originals": false
+  },
+  "repository": "zuizui0223/izu-core",
+  "commit": "47ae7b81971a191177053ab04e59badbc33c70f1",
+  "verification_script_path": "scripts/audit_amnat_followup_receipts_20261206.py"
+}
