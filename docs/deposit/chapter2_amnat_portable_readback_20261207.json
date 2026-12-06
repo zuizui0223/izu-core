@@ -1,0 +1,159 @@
+{
+  "schema": "amnat_portable_readback_execution_receipt_v1",
+  "date_jst": "2026-12-07",
+  "status": "PORTABLE_AUTHOR_SIDE_SIX_PROCEDURES_VERIFIED_NOT_ANONYMOUS_DEPOSIT",
+  "verified_head": "36b10df316f5737d7421f4512c990055a6ce3b51",
+  "source_main": "4447432c91d2b455526041f8cf74a5e800e30eb5",
+  "workflow_run": 47709999407,
+  "job_id": 146273209302,
+  "build_receipt": {
+    "members": 36,
+    "new_biological_updates": 0,
+    "original_r5_included": false,
+    "status": "PORTABLE_AUTHOR_KIT_BUILT",
+    "submission_ready": false,
+    "zip_bytes": 623948,
+    "zip_sha256": "84e22d467b4bf4e256d6d7b0c28ce0269998b1b1cbf681a3571a3b9e3f1a98fe"
+  },
+  "duplicate_zip_build_byte_identical": true,
+  "readback_receipt": {
+    "anonymous_reviewer_access_verified": false,
+    "author_side_only": true,
+    "compact_four": {
+      "anonymous_reviewer_access_verified": false,
+      "complete_external_archive_verified": false,
+      "git_history_required": false,
+      "kit_files_verified": 25,
+      "new_biological_updates": 0,
+      "numpy": "2.2.6",
+      "pandas": "2.2.3",
+      "procedures": [
+        "November 64/256 saved endpoints",
+        "1536 event receipts",
+        "14 bridge numerical report rows",
+        "B8 known-source prediction matrix"
+      ],
+      "python": "3.12.16",
+      "source_bytes_verified": 1102346,
+      "source_files_verified": 21,
+      "status": "COMPACT_READONLY_KIT_ALL_FOUR_CHECKS_PASS",
+      "submission_ready": false
+    },
+    "complete_archive": false,
+    "git_checkout_required": false,
+    "kit_members_verified": 36,
+    "network_retrieval_in_readback": false,
+    "new_biological_updates": 0,
+    "new_intervals": false,
+    "package_versions": {
+      "numpy": "2.2.6",
+      "pandas": "2.2.3",
+      "python-dateutil": "2.9.0.post0",
+      "pytz": "2025.2",
+      "six": "1.17.0",
+      "tzdata": "2025.2"
+    },
+    "python": "3.12.16",
+    "r5_two": {
+      "direct_table_inputs_extracted": 67,
+      "historical_table": {
+        "candidate_bytes": 125431,
+        "candidate_table_sha256": "2a4d0df379b04000faf3010ccb31ec861270542d5eb02e2ff54ced851a43268f",
+        "cohort_rows": 64,
+        "difference_count": 0,
+        "differences": [],
+        "direct_release_retrieval": false,
+        "exact_independent_input": true,
+        "historical_bytes": 125431,
+        "historical_table_sha256": "2a4d0df379b04000faf3010ccb31ec861270542d5eb02e2ff54ced851a43268f",
+        "interval_difference_rows": 440,
+        "json_values_exact": true,
+        "maximum_float_difference": 0,
+        "new_biological_updates": 0,
+        "new_intervals": false,
+        "schema": "r5_recovered_original_table_verification_v1",
+        "source_pins": {
+          "docs/audits/CHAPTER2_READAPTATION_DESCRIPTIVE_TABLES_20261019.json": "39d76613330b76a63b330b29166213e693fd03df",
+          "docs/audits/CHAPTER2_READAPTATION_INDEPENDENT_AUDIT_20261019.json": "9643fec0a8376cbabdb7c146868be35dde58157d",
+          "scripts/summarize_readaptation_results_20261019.py": "539fea814e6e12347387d2badfc76e9cf6a9c8ca"
+        },
+        "status": "PASS_EXACT_TABLE_BYTES",
+        "submission_ready": false,
+        "table_rows": 10
+      },
+      "original_zip_bytes": 370674547,
+      "original_zip_sha256": "3a8014a0706daec862a9dad46a1a211a4032e7872d2dbbc8022222de58cc1399",
+      "recovery": {
+        "admitted_interval_differences": {
+          "bytes": 85622,
+          "crlf": false,
+          "format": "sorted indent 2",
+          "newline": true,
+          "sha256": "bd041b0b82e3f41a1bb9289eb5403cc49d1fe93d66d2588cc4dce2731e1f64db",
+          "status": "EXACT_HISTORICAL_BYTES"
+        },
+        "allocated": 10240,
+        "cohorts": 64,
+        "conditional_groups": 320,
+        "direct_release_asset_retrieval": false,
+        "historical_deltas_applied": 440,
+        "independent_raw_audit": {
+          "bytes": 12114598,
+          "crlf": false,
+          "format": "sorted compact",
+          "newline": true,
+          "sha256": "5e221fc9765b3f35742466556a64d97b32b6b4d31d926b18984c77dc3059e9cc",
+          "status": "EXACT_HISTORICAL_BYTES"
+        },
+        "maximum_recorded_difference": 1.6653345369377348e-16,
+        "new_interval_calculations": false,
+        "producer_sha256": "e6d2cef5cc8963a5debd37b9ad325181becabfefa6d05e43b6ffc0f2b2fe2b03",
+        "recovered_draft_bytes_publicly_uploaded": false,
+        "replayed_biology": false,
+        "schema": "r5_frozen_delta_companion_recovery_v1",
+        "source_kind": "exact original ZIP",
+        "source_pins": {
+          "docs/audits/CHAPTER2_READAPTATION_DESCRIPTIVE_TABLES_20261019.json": "39d76613330b76a63b330b29166213e693fd03df",
+          "docs/audits/CHAPTER2_READAPTATION_INDEPENDENT_AUDIT_20261019.json": "9643fec0a8376cbabdb7c146868be35dde58157d",
+          "docs/deposit/chapter2_r5_original_preservation_20261202.json": "23b4288d05a70a2ff82fcbb6af90b807c7c1d80d"
+        },
+        "status": "EXACT_INDEPENDENT_AUDIT_RECOVERY_PASS",
+        "submission_ready": false
+      }
+    },
+    "status": "PORTABLE_READBACK_ALL_SIX_PROCEDURES_PASS",
+    "submission_ready": false
+  },
+  "artifact": {
+    "id": 16011684601,
+    "name": "amnat-portable-author-readback-20261207",
+    "bytes": 622966,
+    "sha256": "0cd4bf74f9cf8dce15a548115cca4d409e58848657afb809c723c484216f40f1",
+    "library_saved": true,
+    "library_path": "/amnat-portable-author-readback-20261207.zip",
+    "saved_copy_independent_hash_crc_verified": false
+  },
+  "scope": {
+    "original_r5_zip_external": true,
+    "original_r5_direct_table_inputs": 67,
+    "original_and_reconstructed_private_bytes_not_uploaded": true,
+    "reconstructed_private_files_only_ephemeral_in_ci": true,
+    "existing_compact_procedures": 4,
+    "new_portable_r5_procedures": 2,
+    "network_isolation_note": "No network retrieval is invoked by the readback code; the CI network was not physically disabled. Setup installed pinned packages and retrieved the original authorized Actions artifact.",
+    "historical_environment_note": "This lock is for the tested read-only kit, not the historical production environments or the full repository. Exact Python 3.12.16 and six installed package versions recorded; no wheel hashes or immutable OS image digest asserted.",
+    "unresolved": [
+      "Complete raw input closure for all article and supplementary analyses",
+      "Figure 2 and 5 full original-archive procedures in a standalone reviewer package",
+      "Other Figure 3 and 4 historical sources",
+      "Historical R5 run/artifact metadata",
+      "Anonymous presentation, rights and access checks",
+      "Author signoff"
+    ]
+  },
+  "temporary_workflow_removed_in_followup": true,
+  "new_biological_updates": 0,
+  "external_deposit": false,
+  "anonymous_reviewer_access_verified": false,
+  "submission_ready": false
+}

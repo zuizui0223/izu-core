@@ -388,5 +388,18 @@
     "full_table_byte_identical": true,
     "reconstructed_files_saved_privately": false,
     "complete_archive": false
+  },
+  "latest_portable_readback_20261207": {
+    "receipt": "docs/deposit/chapter2_amnat_portable_readback_20261207.json",
+    "source_kit_members": 36,
+    "source_kit_bytes": 623948,
+    "all_six_read_only_procedures_pass": true,
+    "original_r5_outer_hash_verified_in_ci": true,
+    "r5_table_inputs_extracted": 67,
+    "git_checkout_required_for_this_kit": false,
+    "private_library_saved": true,
+    "independent_saved_copy_hash_crc_verified": false,
+    "complete_archive": false,
+    "anonymous_reviewer_access_verified": false
   }
 }
