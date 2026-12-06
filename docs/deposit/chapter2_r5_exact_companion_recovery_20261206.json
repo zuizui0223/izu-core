@@ -1,0 +1,104 @@
+{
+  "schema": "r5_exact_companion_and_table_readback_v1",
+  "date_jst": "2026-12-06",
+  "status": "PASS_EXACT_RECOVERY_AND_HISTORICAL_DESCRIPTIVE_TABLES",
+  "prior_inventory": "docs/deposit/chapter2_r5_companion_content_inventory_20261206.json",
+  "source_head": "846ed6cb0b58c28bbec57f7416b448db77031738",
+  "workflow_run": 47659669424,
+  "job_id": 146114074325,
+  "recovery": {
+    "admitted_interval_differences": {
+      "bytes": 85622,
+      "crlf": false,
+      "format": "sorted indent 2",
+      "newline": true,
+      "sha256": "bd041b0b82e3f41a1bb9289eb5403cc49d1fe93d66d2588cc4dce2731e1f64db",
+      "status": "EXACT_HISTORICAL_BYTES"
+    },
+    "allocated": 10240,
+    "cohorts": 64,
+    "conditional_groups": 320,
+    "direct_release_asset_retrieval": false,
+    "historical_deltas_applied": 440,
+    "independent_raw_audit": {
+      "bytes": 12114598,
+      "crlf": false,
+      "format": "sorted compact",
+      "newline": true,
+      "sha256": "5e221fc9765b3f35742466556a64d97b32b6b4d31d926b18984c77dc3059e9cc",
+      "status": "EXACT_HISTORICAL_BYTES"
+    },
+    "maximum_recorded_difference": 1.6653345369377348e-16,
+    "new_interval_calculations": false,
+    "producer_sha256": "e6d2cef5cc8963a5debd37b9ad325181becabfefa6d05e43b6ffc0f2b2fe2b03",
+    "recovered_draft_bytes_publicly_uploaded": false,
+    "replayed_biology": false,
+    "schema": "r5_frozen_delta_companion_recovery_v1",
+    "source_kind": "original Actions extracted members",
+    "source_pins": {
+      "docs/audits/CHAPTER2_READAPTATION_DESCRIPTIVE_TABLES_20261019.json": "39d76613330b76a63b330b29166213e693fd03df",
+      "docs/audits/CHAPTER2_READAPTATION_INDEPENDENT_AUDIT_20261019.json": "9643fec0a8376cbabdb7c146868be35dde58157d",
+      "docs/deposit/chapter2_r5_original_preservation_20261202.json": "23b4288d05a70a2ff82fcbb6af90b807c7c1d80d"
+    },
+    "status": "EXACT_INDEPENDENT_AUDIT_RECOVERY_PASS",
+    "submission_ready": false
+  },
+  "tables": {
+    "candidate_bytes": 125431,
+    "candidate_table_sha256": "2a4d0df379b04000faf3010ccb31ec861270542d5eb02e2ff54ced851a43268f",
+    "cohort_rows": 64,
+    "difference_count": 0,
+    "differences": [],
+    "direct_release_retrieval": false,
+    "exact_independent_input": true,
+    "historical_bytes": 125431,
+    "historical_table_sha256": "2a4d0df379b04000faf3010ccb31ec861270542d5eb02e2ff54ced851a43268f",
+    "interval_difference_rows": 440,
+    "json_values_exact": true,
+    "maximum_float_difference": 0,
+    "new_biological_updates": 0,
+    "new_intervals": false,
+    "schema": "r5_recovered_original_table_verification_v1",
+    "source_pins": {
+      "docs/audits/CHAPTER2_READAPTATION_DESCRIPTIVE_TABLES_20261019.json": "39d76613330b76a63b330b29166213e693fd03df",
+      "docs/audits/CHAPTER2_READAPTATION_INDEPENDENT_AUDIT_20261019.json": "9643fec0a8376cbabdb7c146868be35dde58157d",
+      "scripts/summarize_readaptation_results_20261019.py": "539fea814e6e12347387d2badfc76e9cf6a9c8ca"
+    },
+    "status": "PASS_EXACT_TABLE_BYTES",
+    "submission_ready": false,
+    "table_rows": 10
+  },
+  "artifacts": [
+    {
+      "run": 47659404455,
+      "id": 15991737797,
+      "bytes": 930,
+      "sha256": "8cfec4a320ca3458626a6db9daac09821889d4836b4eece783a0a4aac156e687",
+      "saved_private_library": true
+    },
+    {
+      "run": 47659669424,
+      "id": 15991443078,
+      "bytes": 1626,
+      "sha256": "bfe70d80700568552e888af4975c7558a7d4593a8c39c974a0954c26cdf882d9",
+      "saved_private_library": true
+    }
+  ],
+  "custody": {
+    "existing_exact_contents": 4,
+    "new_exactly_reconstructed_contents": 2,
+    "accounted_for_by_copy_or_exact_recovery": 6,
+    "expected_companions": 8,
+    "remaining_metadata_only": [
+      "artifact-metadata.json",
+      "run-metadata.json"
+    ],
+    "direct_release_assets_retrieved": 0,
+    "reconstructed_bytes_retained_in_private_library": false,
+    "receipt_zip_local_hash_crc_verified": false,
+    "limitations": "Exact bytes were generated and checked in ephemeral Actions workspace. Only receipts were uploaded and privately saved; recovered files were not retained or publicly uploaded. Local runtime could not execute the recovery in this turn. Original table inputs are reproducible, not a complete external deposit."
+  },
+  "new_biological_updates": 0,
+  "anonymous_reviewer_access_verified": false,
+  "submission_ready": false
+}
