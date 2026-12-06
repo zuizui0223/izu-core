@@ -1,0 +1,88 @@
+{
+  "schema": "amnat_editorial_bridge_local_readback_v1",
+  "date": "2026-12-06",
+  "status": "AUTHOR_REVIEW_PDF_BYTES_AND_HISTORICAL_BRIDGE_POINT_ESTIMATES_VERIFIED",
+  "editorial": {
+    "source_pr": 686,
+    "source_head": "38418ece6e29ae05c42024856f87bb353721c71e",
+    "execution_merge_checkout": "c0af5c755deb6d2ca87f92581c650af94e906ffb",
+    "ci_run": 47607793742,
+    "python311_job": 145950294263,
+    "scientific_gate_run": 47607793716,
+    "artifact_id": 15969971522,
+    "artifact_bytes": 2660362,
+    "artifact_sha256": "9b37fc148528715bc6638e2346942d1dead86f51de3ef987cc5f76eabdfd77b0",
+    "original_download_sha256_crc_verified": true,
+    "private_library_copy_sha256_crc_verified": true,
+    "manuscript_pages": 29,
+    "manuscript_lines_checked": 751,
+    "supplement_pages": 5,
+    "supplement_blocks_and_cells_checked": 66,
+    "review_pdfs": 8,
+    "all_pdf_member_sha256_verified": true,
+    "six_figure_bytes_unchanged": true,
+    "review_pdf_only_zip": "amnat-review-documents-20261206.zip",
+    "review_pdf_only_zip_bytes": 342085,
+    "review_pdf_only_zip_sha256": "3bc424a003de4387b1aee27049dc52a9005e27c6d79c46ae9146579b5e967561",
+    "review_pdf_only_zip_crc_and_member_bytes_verified": true,
+    "all_40_pages_rendered_for_assistant_layout_review": true,
+    "layout_observations": [
+      "Abstract continues onto page 2; page 8 ends with an orphan subsection heading.",
+      "Figure 2 retains an isolated B panel label from its source artwork; verify final print-size labels including dense Figure 5."
+    ],
+    "human_visual_approval": false,
+    "source_article_blob": "6f3b818daad98ff55bf3310003aef4a18851266d",
+    "supplement_blob": "4605614a7fec930714916372c511e14d06ed3377"
+  },
+  "bridge": {
+    "original_run": 36311030639,
+    "private_copy_outer_bytes": 945025,
+    "private_copy_outer_sha256": "aa560cb53a63bca2edd13fdb241b61911ec3f28e49f7a0a356ad7fc2330dcf9f",
+    "outer_crc_verified": true,
+    "original_member_zip_sha256_crc_verified": 17,
+    "source_cases": 24576,
+    "independent_histories": 128,
+    "source_snapshot_members": 20,
+    "source_snapshots_identical_across_shards": true,
+    "paired_individual_tensor_shape": [
+      128,
+      3,
+      8
+    ],
+    "numeric_values_compared": 59,
+    "maximum_absolute_error": 5.551115123125783e-16,
+    "tolerance": 1e-12,
+    "reference_blobs": {
+      "manifest": "d1da110d20077003a4772e507fae97bd0fc6955a",
+      "summary": "a0fdb9ccba5c2f9c3e564c3e4a1b205ab8693322",
+      "repeatability": "a26b66a440969d9b8946c32701bfb94fc161fa0f"
+    },
+    "eight_repeat_mean_reliability": {
+      "natural": 0.6211230991301661,
+      "richness_matched": 0.36861227049987805,
+      "visitor_pool": 0.10291763944166847,
+      "large_plants": 0.8246529353907934
+    },
+    "split_half_correlation": {
+      "natural": 0.6896586861959891,
+      "richness_matched": 0.42415580430257954,
+      "visitor_pool": 0.21407060656596144,
+      "large_plants": 0.8517982916805621
+    },
+    "full_local_receipt_sha256": "3f07ca545d7c282265037671cbf0d80c9603cee23cacabefa567411e97ae6900",
+    "local_independent_reader_sha256": "d8d5ab5c1012281b5b5e49967d0cc94c52a2606c5dce788de1059b5044dab264",
+    "method": "Independent local Python reader used manifest identities and point-estimate reference values fetched directly from GitHub; not execution of the existing frozen reader. Compared original endpoints, means, balanced variance components, ICC, reliability, split-half correlations and differences. Full detailed receipt saved privately; no user original bytes committed.",
+    "bootstrap_permutation_recomputed": false,
+    "full_annual_genomes_available": false
+  },
+  "remaining": [
+    "Other private ZIP batch readbacks including historical evolution private copy",
+    "R5 standalone companions and alternative historical packaging",
+    "Complete data/code dependency closure and runtime/rights/anonymous access",
+    "Final layout polish and human approval"
+  ],
+  "new_biological_updates": 0,
+  "external_deposit": false,
+  "anonymous_reviewer_access_verified": false,
+  "submission_ready": false
+}
