@@ -28,8 +28,10 @@
       "private_library_save_success": true,
       "private_copy_materialized_bytes": 1857529,
       "private_copy_length_matches": true,
-      "private_copy_sha256_crc_checked": false,
-      "fresh_raw_recomputation": false
+      "private_copy_sha256_crc_checked": true,
+      "fresh_raw_recomputation": false,
+      "saved_copy_readback_receipt": "docs/deposit/chapter2_amnat_saved_zip_custody_20261206.json",
+      "private_copy_checked_date": "2026-12-06"
     },
     {
       "family": "confirm160_derived_variation_prediction",
@@ -45,8 +47,10 @@
       "private_library_save_success": true,
       "private_copy_materialized_bytes": 107470327,
       "private_copy_length_matches": true,
-      "private_copy_sha256_crc_checked": false,
-      "fresh_raw_recomputation": false
+      "private_copy_sha256_crc_checked": true,
+      "fresh_raw_recomputation": false,
+      "saved_copy_readback_receipt": "docs/deposit/chapter2_amnat_saved_zip_custody_20261206.json",
+      "private_copy_checked_date": "2026-12-06"
     }
   ],
   "newly_saved_original_bytes": 109327856,
