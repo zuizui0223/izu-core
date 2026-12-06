@@ -225,11 +225,12 @@
     {
       "claim": "eight-repeat reliability .621 vs .825",
       "source": "docs/CHAPTER2_HISTORY_DEMOGRAPHY_REPEATABILITY_AUDIT_20261003.md",
-      "status": "HISTORICAL_17_ORIGINAL_ZIP_VERIFICATION_RECEIPT_RECONCILED_CURRENT_TENSOR_READBACK_PENDING",
-      "remaining": "User supplied the historical 17-original-ZIP verification receipt and the 945025-byte bundle candidate. Receipt identities, 128 history seeds and eight historical endpoint means match the frozen records; max absolute mean difference 1.1102230246251565e-16. Receipt confirms the historical original endpoint readback, not the current private ZIP bytes. Merged #679 tensor reader still requires actual ZIP access for the eight-repeat reliability, variance components and split-half point estimates. No new bootstrap/permutation inference or full annual genomes.",
+      "status": "ORIGINAL_17_ZIPS_AND_INDEPENDENT_LOCAL_POINT_ESTIMATES_VERIFIED",
+      "remaining": "All 17 original source ZIPs, 24,576 cases, 128 histories, 20 source snapshot files, eight means and repeatability point estimates independently checked on actual private copy. 59 values agree within 5.55e-16. Original annual genomes unavailable; historical bootstrap/permutation not recalculated. No new biology.",
       "preservation_receipt": "docs/deposit/chapter2_amnat_clock_bridge_preservation_20261203.json",
       "latest_intake": "docs/deposit/chapter2_amnat_bridge24576_user_upload_intake_20261204.json",
-      "latest_verifier": "scripts/audit_amnat_bridge_repeatability_upload_20261204.py"
+      "latest_verifier": "scripts/audit_amnat_bridge_repeatability_upload_20261204.py",
+      "latest_readback": "docs/deposit/chapter2_amnat_editorial_bridge_local_readback_20261206.json"
     },
     {
       "claim": "51/64 vs 30/64 temporal response order",
@@ -277,7 +278,7 @@
   "latest_missing_bundle_followup": {
     "date": "2026-12-04",
     "historical_evolution_archive": "All original ZIPs/cases authenticated (#677), both full original summary JSONs and bootstrap intervals reaggregated exactly (#682, merged); independent private-copy readback pending",
-    "historical_endpoint_archive": "Historical 17-ZIP receipt reconciliation merged (#683); current upload hash/CRC and independent repeatability tensor calculation pending",
+    "historical_endpoint_archive": "Actual private 945025-byte bundle independently SHA256/CRC verified, all 17 original ZIP identities, 24576 cases and repeatability point estimates matched on 2026-12-06; annual genomes and historical bootstrap/permutation not recovered or rerun.",
     "both_primary_recovery_candidates_in_private_storage": true,
     "raw_verification_complete": false,
     "private_copy_hash_crc_pending": true,
@@ -288,6 +289,15 @@
       "november_source_closure_pr": 681,
       "original_numerical_reaggregation_pr": 682,
       "historical_endpoint_receipt_pr": 683
-    }
+    },
+    "historical_endpoint_private_copy_hash_crc_verified": true,
+    "historical_endpoint_repeatability_point_estimates_verified": true,
+    "latest_actual_readback": "docs/deposit/chapter2_amnat_editorial_bridge_local_readback_20261206.json"
+  },
+  "latest_readback_20261206": {
+    "receipt": "docs/deposit/chapter2_amnat_editorial_bridge_local_readback_20261206.json",
+    "historical_endpoint_private_copy_verified": true,
+    "editorial_review_zip_private_copy_verified": true,
+    "complete_archive": false
   }
 }
