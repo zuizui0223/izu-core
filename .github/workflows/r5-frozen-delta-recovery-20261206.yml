@@ -28,11 +28,15 @@ jobs:
       - name: Recover exact historical bytes without running the model
         run: |
           python scripts/recover_r5_frozen_delta_companions_20261206.py --actions-directory "$RUNNER_TEMP/r5-frozen-original" --private-output "$RUNNER_TEMP/r5-recovered-private" --receipt r5-recovery-receipt/receipt.json
+      - name: Rebuild descriptive tables from byte-exact recovered inputs
+        run: |
+          python -m pip install numpy==2.2.6
+          python scripts/verify_r5_recovered_table_20261206.py --actions-directory "$RUNNER_TEMP/r5-frozen-original" --recovered-directory "$RUNNER_TEMP/r5-recovered-private" --receipt r5-recovery-receipt/table-verification.json
       - name: Save receipt only, never recovered draft bytes
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: r5-frozen-delta-recovery-receipt
-          path: r5-recovery-receipt/receipt.json
+          path: r5-recovery-receipt/
           if-no-files-found: warn
           retention-days: 90
