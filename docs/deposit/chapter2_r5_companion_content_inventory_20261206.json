@@ -1,0 +1,381 @@
+{
+  "schema": "izucore_r5_companion_content_inventory_v1",
+  "date_jst": "2026-12-06",
+  "status": "PASS_SCOPED_BYTE_INVENTORY_WITH_FOUR_UNRECOVERED_COMPANIONS",
+  "repository": "zuizui0223/izu-core",
+  "commit": "47ae7b81971a191177053ab04e59badbc33c70f1",
+  "git_tree": "061060ef1c05a6949004dde1a4d8056d3263d6dd",
+  "task_scope": "Resolve eight historical standalone R5 companion identities and locate exact byte copies in previously saved raw ZIP and current repository blobs.",
+  "original_inventory_consistency": {
+    "preservation_receipt": true,
+    "historical_asset_readback": true,
+    "archive_intake": true,
+    "identities_agree": 8
+  },
+  "summary": {
+    "standalone_companions": 8,
+    "release_assets_freshly_retrieved": 0,
+    "exact_contents_preserved": 4,
+    "exact_contents_in_original_zip": 1,
+    "exact_contents_in_current_repository": 3,
+    "contents_not_found": 4,
+    "unresolved_names": [
+      "admitted-interval-differences.json",
+      "artifact-metadata.json",
+      "independent-raw-audit.json",
+      "run-metadata.json"
+    ],
+    "unresolved_expected_bytes": 12205232
+  },
+  "original_zip": {
+    "expected_bytes": 370674547,
+    "expected_sha256": "3a8014a0706daec862a9dad46a1a211a4032e7872d2dbbc8022222de58cc1399",
+    "prior_whole_archive_verification": {
+      "receipt": "amnat-private-zip-readback-20261206.json",
+      "json_pointer": "/frozen_batch/results/14",
+      "status": "PASS",
+      "sha256_matched": true,
+      "zip_crc_passed": true,
+      "receipt_sha256": "7aa45fd2d70535fd2b1b5429a616b4a62a5ebd288ba74e4b96f175cba4af44e8",
+      "public_summary_path": "docs/deposit/chapter2_amnat_saved_zip_custody_20261206.json",
+      "public_summary_git_blob": "15d2c393de972622f56d469ebf23b4be06eb9460",
+      "public_summary_is_same_bytes_as_private_receipt": false
+    },
+    "whole_archive_sha256_repeated": false,
+    "whole_archive_crc_repeated": false,
+    "central_directory_members_inspected": 20613,
+    "targeted_payload_members_read": [
+      "SUMMARY.json",
+      "COMPLETE.json"
+    ],
+    "file": "readaptation-checkpoint-1.zip"
+  },
+  "current_repository_scope": {
+    "tree_truncated": false,
+    "tree_entries": 5123,
+    "blob_entries": 4966,
+    "exact_size_blob_candidates": 4,
+    "candidate_blobs_fetched_and_hash_checked": 4,
+    "note": "Whole-file bytes in this pinned Git tree; repository history, external large-file objects and inaccessible Release assets are outside this absence check."
+  },
+  "companions": [
+    {
+      "name": "admitted-interval-differences.json",
+      "bytes": 85622,
+      "sha256": "bd041b0b82e3f41a1bb9289eb5403cc49d1fe93d66d2588cc4dce2731e1f64db",
+      "asset_id": 655608160,
+      "release_tag": "readaptation-e6617838-20261019",
+      "release_id": 417008964,
+      "role": "Interior beta-quantile reconciliation difference inventory.",
+      "role_basis": "Filename and historical independent receipt; original companion content unavailable.",
+      "release_asset_retrieved_this_task": false,
+      "exact_bytes_preserved_in_checked_sources": false,
+      "original_zip_same_name_or_size_candidates": [],
+      "current_git_blob_same_size_candidate_checks": [],
+      "exact_byte_matches": []
+    },
+    {
+      "name": "artifact-metadata.json",
+      "bytes": 767,
+      "sha256": "c2ab2034b55314bf978668524cf748fd99d09880a1ad64b20d6c299c2369cedc",
+      "asset_id": 655543236,
+      "release_tag": "readaptation-e6617838-20261019",
+      "release_id": 417008964,
+      "role": "Original Actions artifact metadata companion.",
+      "role_basis": "Filename and original release inventory; original companion content unavailable.",
+      "release_asset_retrieved_this_task": false,
+      "exact_bytes_preserved_in_checked_sources": false,
+      "original_zip_same_name_or_size_candidates": [],
+      "current_git_blob_same_size_candidate_checks": [],
+      "exact_byte_matches": []
+    },
+    {
+      "name": "independent-audit-receipt.json",
+      "bytes": 922,
+      "sha256": "88f9d1493a6b0301afa7087772967b0c0dd631aeae1d8cc676a7566ab94f28d3",
+      "asset_id": 655608162,
+      "release_tag": "readaptation-e6617838-20261019",
+      "release_id": 417008964,
+      "role": "Independent raw-readback admission, producer/independent hashes and interval reconciliation receipt.",
+      "role_basis": "Exact original bytes read from current repository copy.",
+      "release_asset_retrieved_this_task": false,
+      "exact_bytes_preserved_in_checked_sources": true,
+      "original_zip_same_name_or_size_candidates": [],
+      "current_git_blob_same_size_candidate_checks": [
+        {
+          "path": "docs/audits/CHAPTER2_READAPTATION_INDEPENDENT_AUDIT_20261019.json",
+          "bytes": 922,
+          "sha256": "88f9d1493a6b0301afa7087772967b0c0dd631aeae1d8cc676a7566ab94f28d3",
+          "git_blob": "9643fec0a8376cbabdb7c146868be35dde58157d",
+          "sha256_matches": true
+        }
+      ],
+      "exact_byte_matches": [
+        {
+          "kind": "current_repository_blob",
+          "repository_path": "docs/audits/CHAPTER2_READAPTATION_INDEPENDENT_AUDIT_20261019.json",
+          "commit": "47ae7b81971a191177053ab04e59badbc33c70f1",
+          "git_blob": "9643fec0a8376cbabdb7c146868be35dde58157d",
+          "bytes": 922,
+          "sha256": "88f9d1493a6b0301afa7087772967b0c0dd631aeae1d8cc676a7566ab94f28d3",
+          "url": "https://github.com/zuizui0223/izu-core/blob/47ae7b81971a191177053ab04e59badbc33c70f1/docs/audits/CHAPTER2_READAPTATION_INDEPENDENT_AUDIT_20261019.json",
+          "retained_private_copy_filename": "independent-audit-receipt.json"
+        }
+      ]
+    },
+    {
+      "name": "independent-raw-audit.json",
+      "bytes": 12114598,
+      "sha256": "5e221fc9765b3f35742466556a64d97b32b6b4d31d926b18984c77dc3059e9cc",
+      "asset_id": 655608163,
+      "release_tag": "readaptation-e6617838-20261019",
+      "release_id": 417008964,
+      "role": "Independent raw-reader output required by the historical descriptive table builder.",
+      "role_basis": "Historical table-builder source and independent receipt bind this input and its hash; original companion content unavailable.",
+      "release_asset_retrieved_this_task": false,
+      "exact_bytes_preserved_in_checked_sources": false,
+      "original_zip_same_name_or_size_candidates": [],
+      "current_git_blob_same_size_candidate_checks": [],
+      "exact_byte_matches": []
+    },
+    {
+      "name": "release-readback-receipt.json",
+      "bytes": 257,
+      "sha256": "60211afc43051b82769d3fb3f57e5a9bedd13c93ba359b1c1deead9a0367d59e",
+      "asset_id": 655608159,
+      "release_tag": "readaptation-e6617838-20261019",
+      "release_id": 417008964,
+      "role": "Historical ZIP release readback identity, length, draft and immutable flags.",
+      "role_basis": "Exact original bytes read from current repository copy.",
+      "release_asset_retrieved_this_task": false,
+      "exact_bytes_preserved_in_checked_sources": true,
+      "original_zip_same_name_or_size_candidates": [],
+      "current_git_blob_same_size_candidate_checks": [
+        {
+          "path": "docs/audits/CHAPTER2_READAPTATION_RELEASE_READBACK_20261019.json",
+          "bytes": 257,
+          "sha256": "60211afc43051b82769d3fb3f57e5a9bedd13c93ba359b1c1deead9a0367d59e",
+          "git_blob": "c0eda003f138b1e95477840b5c0aecdc00aa79fa",
+          "sha256_matches": true
+        }
+      ],
+      "exact_byte_matches": [
+        {
+          "kind": "current_repository_blob",
+          "repository_path": "docs/audits/CHAPTER2_READAPTATION_RELEASE_READBACK_20261019.json",
+          "commit": "47ae7b81971a191177053ab04e59badbc33c70f1",
+          "git_blob": "c0eda003f138b1e95477840b5c0aecdc00aa79fa",
+          "bytes": 257,
+          "sha256": "60211afc43051b82769d3fb3f57e5a9bedd13c93ba359b1c1deead9a0367d59e",
+          "url": "https://github.com/zuizui0223/izu-core/blob/47ae7b81971a191177053ab04e59badbc33c70f1/docs/audits/CHAPTER2_READAPTATION_RELEASE_READBACK_20261019.json",
+          "retained_private_copy_filename": "release-readback-receipt.json"
+        }
+      ]
+    },
+    {
+      "name": "run-metadata.json",
+      "bytes": 4245,
+      "sha256": "97a7fee70ee3d9f0fa9c32be5893613a279440bd67f5b5aebbac0ee3a43b6a4c",
+      "asset_id": 655543227,
+      "release_tag": "readaptation-e6617838-20261019",
+      "release_id": 417008964,
+      "role": "Original workflow-run metadata companion.",
+      "role_basis": "Filename and original release inventory; original companion content unavailable. It is not raw ZIP RUN.json (3,236 bytes).",
+      "release_asset_retrieved_this_task": false,
+      "exact_bytes_preserved_in_checked_sources": false,
+      "original_zip_same_name_or_size_candidates": [],
+      "current_git_blob_same_size_candidate_checks": [
+        {
+          "path": "legacy/pre-model3/docs/constraint_mechanism_abm_v2_lineage_branching_20260819.md",
+          "bytes": 4245,
+          "sha256": "ccdcd75a2e0bb318264957a4ae889b5bd2a6150a75a0675545e5ae405533ec50",
+          "git_blob": "9339628f344e6015bfd3686a5af36bd97aaf76c5",
+          "sha256_matches": false
+        }
+      ],
+      "exact_byte_matches": []
+    },
+    {
+      "name": "strict-comparison-failure.json",
+      "bytes": 707,
+      "sha256": "4ba4a0096f6915c700d66a81080931147205b37edd70f3058c5632fcb6f00737",
+      "asset_id": 655608166,
+      "release_tag": "readaptation-e6617838-20261019",
+      "release_id": 417008964,
+      "role": "Preserved strict canonical comparison failure before scoped numerical reconciliation.",
+      "role_basis": "Exact original bytes read from current repository copy.",
+      "release_asset_retrieved_this_task": false,
+      "exact_bytes_preserved_in_checked_sources": true,
+      "original_zip_same_name_or_size_candidates": [],
+      "current_git_blob_same_size_candidate_checks": [
+        {
+          "path": "docs/audits/CHAPTER2_READAPTATION_STRICT_COMPARISON_FAILURE_20261019.json",
+          "bytes": 707,
+          "sha256": "4ba4a0096f6915c700d66a81080931147205b37edd70f3058c5632fcb6f00737",
+          "git_blob": "eff1ba3c1a06228f29a1a7ce534dc65cdbcbbc2e",
+          "sha256_matches": true
+        }
+      ],
+      "exact_byte_matches": [
+        {
+          "kind": "current_repository_blob",
+          "repository_path": "docs/audits/CHAPTER2_READAPTATION_STRICT_COMPARISON_FAILURE_20261019.json",
+          "commit": "47ae7b81971a191177053ab04e59badbc33c70f1",
+          "git_blob": "eff1ba3c1a06228f29a1a7ce534dc65cdbcbbc2e",
+          "bytes": 707,
+          "sha256": "4ba4a0096f6915c700d66a81080931147205b37edd70f3058c5632fcb6f00737",
+          "url": "https://github.com/zuizui0223/izu-core/blob/47ae7b81971a191177053ab04e59badbc33c70f1/docs/audits/CHAPTER2_READAPTATION_STRICT_COMPARISON_FAILURE_20261019.json",
+          "retained_private_copy_filename": "strict-comparison-failure.json"
+        }
+      ]
+    },
+    {
+      "name": "SUMMARY.json",
+      "bytes": 12114729,
+      "sha256": "e6d2cef5cc8963a5debd37b9ad325181becabfefa6d05e43b6ffc0f2b2fe2b03",
+      "asset_id": 655608206,
+      "release_tag": "readaptation-e6617838-20261019",
+      "release_id": 417008964,
+      "role": "Producer summary required as campaign/SUMMARY.json by the historical table builder.",
+      "role_basis": "Exact bytes read from original ZIP and linked by COMPLETE.json; statistical contents were not recomputed.",
+      "release_asset_retrieved_this_task": false,
+      "exact_bytes_preserved_in_checked_sources": true,
+      "original_zip_same_name_or_size_candidates": [
+        {
+          "name": "SUMMARY.json",
+          "bytes": 12114729,
+          "crc32": "652bd16e"
+        }
+      ],
+      "current_git_blob_same_size_candidate_checks": [],
+      "exact_byte_matches": [
+        {
+          "kind": "original_zip_member",
+          "archive": "readaptation-checkpoint-1.zip",
+          "member": "SUMMARY.json",
+          "bytes": 12114729,
+          "sha256": "e6d2cef5cc8963a5debd37b9ad325181becabfefa6d05e43b6ffc0f2b2fe2b03",
+          "crc32": "652bd16e",
+          "crc_matches": true
+        }
+      ]
+    }
+  ],
+  "source_evidence": [
+    {
+      "path": "docs/deposit/chapter2_r5_original_preservation_20261202.json",
+      "commit": "47ae7b81971a191177053ab04e59badbc33c70f1",
+      "git_blob": "23b4288d05a70a2ff82fcbb6af90b807c7c1d80d",
+      "bytes": 7230,
+      "sha256": "e286ceb1ae443bf31e62005776c1753b03cbddf717f97a05ed89b07dfb1be17b",
+      "git_blob_verified": true,
+      "url": "https://github.com/zuizui0223/izu-core/blob/47ae7b81971a191177053ab04e59badbc33c70f1/docs/deposit/chapter2_r5_original_preservation_20261202.json"
+    },
+    {
+      "path": "docs/audits/CHAPTER2_READAPTATION_INDEPENDENT_AUDIT_20261019.json",
+      "commit": "47ae7b81971a191177053ab04e59badbc33c70f1",
+      "git_blob": "9643fec0a8376cbabdb7c146868be35dde58157d",
+      "bytes": 922,
+      "sha256": "88f9d1493a6b0301afa7087772967b0c0dd631aeae1d8cc676a7566ab94f28d3",
+      "git_blob_verified": true,
+      "url": "https://github.com/zuizui0223/izu-core/blob/47ae7b81971a191177053ab04e59badbc33c70f1/docs/audits/CHAPTER2_READAPTATION_INDEPENDENT_AUDIT_20261019.json"
+    },
+    {
+      "path": "docs/audits/CHAPTER2_READAPTATION_AUDIT_ASSET_READBACK_20261019.json",
+      "commit": "47ae7b81971a191177053ab04e59badbc33c70f1",
+      "git_blob": "408134198adc820d2be0c01b1393665d7ae9dae0",
+      "bytes": 1354,
+      "sha256": "b08bafaccdf06320794430b31305b78dd25db94b4bfab5d6461a5c832cc30f2c",
+      "git_blob_verified": true,
+      "url": "https://github.com/zuizui0223/izu-core/blob/47ae7b81971a191177053ab04e59badbc33c70f1/docs/audits/CHAPTER2_READAPTATION_AUDIT_ASSET_READBACK_20261019.json"
+    },
+    {
+      "path": "scripts/summarize_readaptation_results_20261019.py",
+      "commit": "47ae7b81971a191177053ab04e59badbc33c70f1",
+      "git_blob": "539fea814e6e12347387d2badfc76e9cf6a9c8ca",
+      "bytes": 7195,
+      "sha256": "07c32fc463b2107787d59ba9cbc647dfbefde5e050adcb8e513aad461f99b369",
+      "git_blob_verified": true,
+      "url": "https://github.com/zuizui0223/izu-core/blob/47ae7b81971a191177053ab04e59badbc33c70f1/scripts/summarize_readaptation_results_20261019.py"
+    },
+    {
+      "path": "docs/deposit/chapter2_amnat_archive_intake_20261201.json",
+      "commit": "47ae7b81971a191177053ab04e59badbc33c70f1",
+      "git_blob": "82429c27dd0ae91aff77954a2e801dc32b637969",
+      "bytes": 72531,
+      "sha256": "bdddc2508d732feb97da7c51934336841ddf4a1e85b83958ca30cb2dd39d927f",
+      "git_blob_verified": true,
+      "url": "https://github.com/zuizui0223/izu-core/blob/47ae7b81971a191177053ab04e59badbc33c70f1/docs/deposit/chapter2_amnat_archive_intake_20261201.json"
+    },
+    {
+      "path": "docs/audits/CHAPTER2_READAPTATION_RELEASE_READBACK_20261019.json",
+      "commit": "47ae7b81971a191177053ab04e59badbc33c70f1",
+      "git_blob": "c0eda003f138b1e95477840b5c0aecdc00aa79fa",
+      "bytes": 257,
+      "sha256": "60211afc43051b82769d3fb3f57e5a9bedd13c93ba359b1c1deead9a0367d59e",
+      "git_blob_verified": true,
+      "url": "https://github.com/zuizui0223/izu-core/blob/47ae7b81971a191177053ab04e59badbc33c70f1/docs/audits/CHAPTER2_READAPTATION_RELEASE_READBACK_20261019.json"
+    },
+    {
+      "path": "docs/audits/CHAPTER2_READAPTATION_STRICT_COMPARISON_FAILURE_20261019.json",
+      "commit": "47ae7b81971a191177053ab04e59badbc33c70f1",
+      "git_blob": "eff1ba3c1a06228f29a1a7ce534dc65cdbcbbc2e",
+      "bytes": 707,
+      "sha256": "4ba4a0096f6915c700d66a81080931147205b37edd70f3058c5632fcb6f00737",
+      "git_blob_verified": true,
+      "url": "https://github.com/zuizui0223/izu-core/blob/47ae7b81971a191177053ab04e59badbc33c70f1/docs/audits/CHAPTER2_READAPTATION_STRICT_COMPARISON_FAILURE_20261019.json"
+    },
+    {
+      "path": "legacy/pre-model3/docs/constraint_mechanism_abm_v2_lineage_branching_20260819.md",
+      "commit": "47ae7b81971a191177053ab04e59badbc33c70f1",
+      "git_blob": "9339628f344e6015bfd3686a5af36bd97aaf76c5",
+      "bytes": 4245,
+      "sha256": "ccdcd75a2e0bb318264957a4ae889b5bd2a6150a75a0675545e5ae405533ec50",
+      "git_blob_verified": true,
+      "url": "https://github.com/zuizui0223/izu-core/blob/47ae7b81971a191177053ab04e59badbc33c70f1/legacy/pre-model3/docs/constraint_mechanism_abm_v2_lineage_branching_20260819.md"
+    }
+  ],
+  "historical_table_builder": {
+    "path": "scripts/summarize_readaptation_results_20261019.py",
+    "git_blob": "539fea814e6e12347387d2badfc76e9cf6a9c8ca",
+    "examined_not_executed": true,
+    "required_inputs": [
+      "campaign/",
+      "independent-raw-audit.json",
+      "independent-audit-receipt.json"
+    ],
+    "original_campaign_payload_available": true,
+    "independent_receipt_exact_bytes_available": true,
+    "independent_raw_audit_exact_bytes_available": false,
+    "original_input_set_complete": false,
+    "remaining_required_companion": "independent-raw-audit.json"
+  },
+  "limits": [
+    "Fresh retrieval of eight standalone historical Release assets remains 0/8; exact repository/ZIP copies do not prove present Release access or external reviewer access.",
+    "Four exact companion contents are accounted for. The four unresolved contents were not regenerated or reconstructed.",
+    "No same-name or same-size whole-file entry exists for seven companions in the original ZIP. This does not concern substrings or embedded arrays.",
+    "Filename-derived roles for unavailable metadata/difference files are identified as such; metadata identity is not a claim of having read their content.",
+    "Historical strict-comparison failure remains preserved evidence. Later exact/reconciled readbacks do not erase it.",
+    "No scientific output, interval, significance test, simulation, biological replay or table was recomputed."
+  ],
+  "release_access_attempted": false,
+  "privileges_changed": false,
+  "external_writes": false,
+  "repository_writes": false,
+  "new_biological_execution": false,
+  "new_statistical_computation": false,
+  "full_release_inventory_recovered": false,
+  "submission_ready": false,
+  "public_derivative": {
+    "kind": "sanitized_provenance_receipt",
+    "original_full_receipt_filename": "r5-companion-content-inventory-20261206.json",
+    "original_full_receipt_bytes": 18089,
+    "original_full_receipt_sha256": "a0ab5281f90e08f9000a138b37ce9f08f47a1160a62a0c21d79a2b8a74b75f1d",
+    "transformation": "Only private local locators were removed or replaced by artifact basenames. Frozen identities, byte-check observations, evidence references and limitations are retained. No new scientific computation.",
+    "original_full_receipt_retained_privately": true,
+    "public_derivative_implies_public_access_to_originals": false
+  },
+  "complete_external_archive_verified": false,
+  "anonymous_reviewer_access_verified": false,
+  "human_author_approval": false
+}

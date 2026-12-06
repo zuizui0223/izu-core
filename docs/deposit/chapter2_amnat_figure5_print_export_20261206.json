@@ -1,0 +1,1162 @@
+{
+  "schema": "amnat-figure5-print-layout-v1",
+  "date": "2026-12-06",
+  "status": "TECHNICAL_QA_PASS_AUTHOR_REVIEW_PENDING",
+  "base_commit": "47ae7b81971a191177053ab04e59badbc33c70f1",
+  "scope": "Separate typography/layout derivative; no scientific analysis rerun",
+  "input_zip": {
+    "sha256": "531bd420523defa0759bd5e570303f04a409076513d2cca633dc6d7e1bae0960",
+    "bytes": 342060
+  },
+  "source_svg": {
+    "path": "figures/chapter2_nee_five_results/figure_05_persistence_options.svg",
+    "blob_sha": "f5838dc6d74d9907ced0c7cb14b9193a4e662859",
+    "sha256": "20d0a393097047e1c1dcee903da2ad981bbd9a06e729e70efa89abc083ad4c12"
+  },
+  "compact_source": {
+    "path": "docs/audits/CHAPTER2_CONFIRM160_COMPACT_RESULTS_20261019.json",
+    "blob_sha": "3a831be990369f779d7e8d53b5df614e85f52e81",
+    "sha256": "7dbfbf819b1b03ce50b09c688e00dd07d8bcfe4036aeb7380392127a69f3596f"
+  },
+  "original_figure5_sha256": "5041a72186787ab72ceddcd8af05f224894a0c324d1e4ecd7ca7488bcc66bbde",
+  "output_files": [
+    {
+      "name": "Figure5-print-20261206.pdf",
+      "bytes": 45957,
+      "sha256": "8de375051c738aee055851130b65719bad912b4dcb6f6cf3a75b3dbe60dae136"
+    },
+    {
+      "name": "figure_05_persistence_options_print_20261206.svg",
+      "bytes": 20310,
+      "sha256": "fdf423f7f3ad1845c14321be66c357fb2f0921e50d1961ee51ad322631b1556a"
+    },
+    {
+      "name": "amnat-review-documents-printfig5-20261206.zip",
+      "bytes": 328004,
+      "sha256": "abb3f3afc1f5eac53832782bc72fa1cd32ac47813e35ab1d88362dbcffca31a1"
+    }
+  ],
+  "pdf_members": [
+    {
+      "name": "Figure1.pdf",
+      "bytes": 19891,
+      "sha256": "66aaa73329ba4d5b2ba58550d83f9b9e331a9a74fc727d40be03f4a3da53487d",
+      "unchanged": true
+    },
+    {
+      "name": "Figure2.pdf",
+      "bytes": 41784,
+      "sha256": "cdd53739ea32b52a63ab25d0906a6ed579ef8ccd33f3864c5a70f5ce5fcf2ce6",
+      "unchanged": true
+    },
+    {
+      "name": "Figure3.pdf",
+      "bytes": 21752,
+      "sha256": "8a76e250d565bdd0063e8d1c413602cb3e1e58425fb500a904809f0d38f4ceaf",
+      "unchanged": true
+    },
+    {
+      "name": "Figure4.pdf",
+      "bytes": 30685,
+      "sha256": "be6861cbedaf48559e402de457d1db28cc7d29c1b03ece25289af382d409a0d1",
+      "unchanged": true
+    },
+    {
+      "name": "Figure5.pdf",
+      "bytes": 45957,
+      "sha256": "8de375051c738aee055851130b65719bad912b4dcb6f6cf3a75b3dbe60dae136",
+      "unchanged": false
+    },
+    {
+      "name": "Figure6.pdf",
+      "bytes": 23460,
+      "sha256": "f940cc43dc8f05720107a9b370b81ad02e17acbb0cfd4cb766e2c2631677fcdb",
+      "unchanged": true
+    },
+    {
+      "name": "Manuscript.pdf",
+      "bytes": 120264,
+      "sha256": "dc6c1e134b2486f9e51bbe906dc700a89b5d57a50bf4b41da128a96e4fd2e031",
+      "unchanged": true
+    },
+    {
+      "name": "Supplement.pdf",
+      "bytes": 70798,
+      "sha256": "901a97bacc72d0a370a67d46053fca59879bf5fa313e868fd967055acf4c6948",
+      "unchanged": true
+    }
+  ],
+  "unchanged_pdf_count": 7,
+  "qa": {
+    "text_normalized_exact": true,
+    "source_text_blocks": 63,
+    "numeric_tokens_equal": true,
+    "numeric_token_count": 49,
+    "numeric_token_multiset": {
+      "+35.57": 1,
+      "+43.89": 1,
+      "+8.33": 1,
+      "+92.71": 1,
+      "-8.33": 1,
+      "0": 2,
+      "0.55%": 1,
+      "100": 2,
+      "100.00%": 2,
+      "25": 2,
+      "25,600": 3,
+      "36.1%": 1,
+      "36.11%": 1,
+      "37.5%": 1,
+      "37.50%": 1,
+      "45.8%": 1,
+      "45.83%": 1,
+      "5": 6,
+      "5.41%": 1,
+      "50": 2,
+      "54.17%": 1,
+      "54.2%": 1,
+      "6.69": 1,
+      "62.0%": 1,
+      "62.5%": 1,
+      "62.50%": 1,
+      "75": 2,
+      "80": 2,
+      "9.96": 1,
+      "92.05": 1,
+      "93.36": 1,
+      "94.6%": 1,
+      "97.5%": 2,
+      "98.12%": 1
+    },
+    "source_lock_text_exact": true,
+    "source_lock_sha256": "8e565576246b878c8c21e7e7ee55962e8f3ebab24bc895d70560c428e9cfb1a0",
+    "data_marks_exact": 18,
+    "zero_width_marks_preserved": 2,
+    "mark_checks": [
+      {
+        "source_index": 0,
+        "data": {
+          "data-kind": "closure",
+          "data-policy": "fixed",
+          "data-count": "13868",
+          "data-denom": "25600"
+        },
+        "color": "#2b5e89",
+        "old_fraction": 0.54171875,
+        "new_fraction": 0.54171875
+      },
+      {
+        "source_index": 1,
+        "data": {
+          "data-kind": "closure",
+          "data-policy": "evolving",
+          "data-count": "16000",
+          "data-denom": "25600"
+        },
+        "color": "#c97748",
+        "old_fraction": 0.625,
+        "new_fraction": 0.625
+      },
+      {
+        "source_index": 2,
+        "data": {
+          "data-kind": "survival",
+          "data-arm": "fixed_B4p5",
+          "data-count": "1385",
+          "data-denom": "25600"
+        },
+        "color": "#2b5e89",
+        "old_fraction": 0.0541015625,
+        "new_fraction": 0.054101562500000006
+      },
+      {
+        "source_index": 3,
+        "data": {
+          "data-kind": "survival",
+          "data-arm": "evolving_B4p5",
+          "data-count": "25118",
+          "data-denom": "25600"
+        },
+        "color": "#c97748",
+        "old_fraction": 0.981171875,
+        "new_fraction": 0.9811718749999999
+      },
+      {
+        "source_index": 4,
+        "data": {
+          "data-kind": "survival",
+          "data-arm": "fixed_B8",
+          "data-count": "25600",
+          "data-denom": "25600"
+        },
+        "color": "#2b5e89",
+        "old_fraction": 1.0,
+        "new_fraction": 1.0
+      },
+      {
+        "source_index": 5,
+        "data": {
+          "data-kind": "survival",
+          "data-arm": "evolving_B8",
+          "data-count": "25600",
+          "data-denom": "25600"
+        },
+        "color": "#c97748",
+        "old_fraction": 1.0,
+        "new_fraction": 1.0
+      },
+      {
+        "source_index": 6,
+        "data": {
+          "data-kind": "three_state",
+          "data-budget": "B8",
+          "data-policy": "fixed",
+          "data-state": "alive_accessible",
+          "data-count": "11732",
+          "data-denom": "25600"
+        },
+        "color": "#2f836d",
+        "old_fraction": 0.45828125,
+        "new_fraction": 0.45828125
+      },
+      {
+        "source_index": 7,
+        "data": {
+          "data-kind": "three_state",
+          "data-budget": "B8",
+          "data-policy": "fixed",
+          "data-state": "alive_closed",
+          "data-count": "13868",
+          "data-denom": "25600"
+        },
+        "color": "#e1a55d",
+        "old_fraction": 0.54171875,
+        "new_fraction": 0.54171875
+      },
+      {
+        "source_index": 8,
+        "data": {
+          "data-kind": "three_state",
+          "data-budget": "B8",
+          "data-policy": "fixed",
+          "data-state": "extinct",
+          "data-count": "0",
+          "data-denom": "25600"
+        },
+        "color": "#98a5b4",
+        "old_fraction": 0.0,
+        "new_fraction": 0.0
+      },
+      {
+        "source_index": 9,
+        "data": {
+          "data-kind": "three_state",
+          "data-budget": "B8",
+          "data-policy": "evolving",
+          "data-state": "alive_accessible",
+          "data-count": "9600",
+          "data-denom": "25600"
+        },
+        "color": "#2f836d",
+        "old_fraction": 0.375,
+        "new_fraction": 0.375
+      },
+      {
+        "source_index": 10,
+        "data": {
+          "data-kind": "three_state",
+          "data-budget": "B8",
+          "data-policy": "evolving",
+          "data-state": "alive_closed",
+          "data-count": "16000",
+          "data-denom": "25600"
+        },
+        "color": "#e1a55d",
+        "old_fraction": 0.625,
+        "new_fraction": 0.625
+      },
+      {
+        "source_index": 11,
+        "data": {
+          "data-kind": "three_state",
+          "data-budget": "B8",
+          "data-policy": "evolving",
+          "data-state": "extinct",
+          "data-count": "0",
+          "data-denom": "25600"
+        },
+        "color": "#98a5b4",
+        "old_fraction": 0.0,
+        "new_fraction": 0.0
+      },
+      {
+        "source_index": 12,
+        "data": {
+          "data-kind": "three_state",
+          "data-budget": "B4p5",
+          "data-policy": "fixed",
+          "data-state": "alive_accessible",
+          "data-count": "140",
+          "data-denom": "25600"
+        },
+        "color": "#2f836d",
+        "old_fraction": 0.00546875,
+        "new_fraction": 0.0054687500000000005
+      },
+      {
+        "source_index": 13,
+        "data": {
+          "data-kind": "three_state",
+          "data-budget": "B4p5",
+          "data-policy": "fixed",
+          "data-state": "alive_closed",
+          "data-count": "1245",
+          "data-denom": "25600"
+        },
+        "color": "#e1a55d",
+        "old_fraction": 0.0486328125,
+        "new_fraction": 0.048632812500000004
+      },
+      {
+        "source_index": 14,
+        "data": {
+          "data-kind": "three_state",
+          "data-budget": "B4p5",
+          "data-policy": "fixed",
+          "data-state": "extinct",
+          "data-count": "24215",
+          "data-denom": "25600"
+        },
+        "color": "#98a5b4",
+        "old_fraction": 0.9458984375,
+        "new_fraction": 0.9458984375
+      },
+      {
+        "source_index": 15,
+        "data": {
+          "data-kind": "three_state",
+          "data-budget": "B4p5",
+          "data-policy": "evolving",
+          "data-state": "alive_accessible",
+          "data-count": "9245",
+          "data-denom": "25600"
+        },
+        "color": "#2f836d",
+        "old_fraction": 0.3611328125,
+        "new_fraction": 0.3611328125
+      },
+      {
+        "source_index": 16,
+        "data": {
+          "data-kind": "three_state",
+          "data-budget": "B4p5",
+          "data-policy": "evolving",
+          "data-state": "alive_closed",
+          "data-count": "15873",
+          "data-denom": "25600"
+        },
+        "color": "#e1a55d",
+        "old_fraction": 0.6200390625000001,
+        "new_fraction": 0.6200390625
+      },
+      {
+        "source_index": 17,
+        "data": {
+          "data-kind": "three_state",
+          "data-budget": "B4p5",
+          "data-policy": "evolving",
+          "data-state": "extinct",
+          "data-count": "482",
+          "data-denom": "25600"
+        },
+        "color": "#98a5b4",
+        "old_fraction": 0.018828124999999998,
+        "new_fraction": 0.018828125
+      }
+    ],
+    "page_mm": [
+      170.00001313951282,
+      197.55555555555554
+    ],
+    "minimum_font_points": 8.5,
+    "minimum_cap_height_mm": 2.1859992133246524,
+    "embedded_fonts": [
+      {
+        "font_sha256": "ad178c2fbb46396b5a0d5d8bed28695f371d26c6fb805cd752a861b5d34541b3",
+        "units_per_em": 2048,
+        "H_bounds_units": [
+          188,
+          0,
+          1526,
+          1493
+        ],
+        "cap_height_ratio": 0.72900390625,
+        "pdf_font": "AAAAAA+DejaVuSans-Bold",
+        "embedded_bytes": 35180,
+        "cap_height_mm_at_minimum_font": 2.1859992133246524
+      },
+      {
+        "font_sha256": "4f36a2903c6ed92efbafe139ab451ff39804393dfc58ff84d8a7ae8197ed922d",
+        "units_per_em": 2048,
+        "H_bounds_units": [
+          201,
+          0,
+          1339,
+          1493
+        ],
+        "cap_height_ratio": 0.72900390625,
+        "pdf_font": "AAAAAA+DejaVuSans",
+        "embedded_bytes": 35720,
+        "cap_height_mm_at_minimum_font": 2.1859992133246524
+      }
+    ],
+    "text_bounds_pass": true,
+    "text_overlap_pairs": [],
+    "technical_print_legibility_pass": true
+  },
+  "text_layout": [
+    {
+      "source_index": 0,
+      "text": "Figure 5  ·  Reproductive buffering and later genetic accessibility",
+      "x": 12,
+      "y": 18,
+      "size_pt": 12,
+      "anchor": "start",
+      "lines": [
+        "Figure 5  ·  Reproductive buffering and later genetic accessibility"
+      ]
+    },
+    {
+      "source_index": 1,
+      "text": "Registered G/S outcomes above; the all-start three-state decomposition below is explicitly exploratory.",
+      "x": 12,
+      "y": 33.5,
+      "size_pt": 8.5,
+      "anchor": "start",
+      "lines": [
+        "Registered G/S outcomes above; the all-start three-state decomposition below is explicitly exploratory."
+      ]
+    },
+    {
+      "source_index": 2,
+      "text": "A  HIGH-I genetic closure at B8",
+      "x": 22,
+      "y": 65,
+      "size_pt": 10.5,
+      "anchor": "start",
+      "lines": [
+        "A  HIGH-I genetic closure at B8"
+      ]
+    },
+    {
+      "source_index": 3,
+      "text": "Preregistered G · all 25,600 paths survive",
+      "x": 22,
+      "y": 80,
+      "size_pt": 8.5,
+      "anchor": "start",
+      "lines": [
+        "Preregistered G · all 25,600 paths survive"
+      ]
+    },
+    {
+      "source_index": 4,
+      "text": "0",
+      "x": 36,
+      "y": 199.0,
+      "size_pt": 8.5,
+      "anchor": "end",
+      "lines": [
+        "0"
+      ]
+    },
+    {
+      "source_index": 5,
+      "text": "25",
+      "x": 36,
+      "y": 178.0,
+      "size_pt": 8.5,
+      "anchor": "end",
+      "lines": [
+        "25"
+      ]
+    },
+    {
+      "source_index": 6,
+      "text": "50",
+      "x": 36,
+      "y": 157.0,
+      "size_pt": 8.5,
+      "anchor": "end",
+      "lines": [
+        "50"
+      ]
+    },
+    {
+      "source_index": 7,
+      "text": "75",
+      "x": 36,
+      "y": 136.0,
+      "size_pt": 8.5,
+      "anchor": "end",
+      "lines": [
+        "75"
+      ]
+    },
+    {
+      "source_index": 8,
+      "text": "100",
+      "x": 36,
+      "y": 115.0,
+      "size_pt": 8.5,
+      "anchor": "end",
+      "lines": [
+        "100"
+      ]
+    },
+    {
+      "source_index": 9,
+      "text": "54.17%",
+      "x": 99.0548898778957,
+      "y": 146.495625,
+      "size_pt": 8.5,
+      "anchor": "middle",
+      "lines": [
+        "54.17%"
+      ]
+    },
+    {
+      "source_index": 10,
+      "text": "A fixed",
+      "x": 99.0548898778957,
+      "y": 209,
+      "size_pt": 8.5,
+      "anchor": "middle",
+      "lines": [
+        "A fixed"
+      ]
+    },
+    {
+      "source_index": 11,
+      "text": "62.50%",
+      "x": 168.752624671916,
+      "y": 139.5,
+      "size_pt": 8.5,
+      "anchor": "middle",
+      "lines": [
+        "62.50%"
+      ]
+    },
+    {
+      "source_index": 12,
+      "text": "A evolving",
+      "x": 168.752624671916,
+      "y": 209,
+      "size_pt": 8.5,
+      "anchor": "middle",
+      "lines": [
+        "A evolving"
+      ]
+    },
+    {
+      "source_index": 13,
+      "text": "G = +8.33 pp",
+      "x": 22,
+      "y": 233,
+      "size_pt": 9.5,
+      "anchor": "start",
+      "lines": [
+        "G = +8.33 pp"
+      ]
+    },
+    {
+      "source_index": 14,
+      "text": "adjusted 97.5% CI [6.69, 9.96] pp",
+      "x": 22,
+      "y": 245,
+      "size_pt": 8.5,
+      "anchor": "start",
+      "lines": [
+        "adjusted 97.5% CI [6.69, 9.96] pp"
+      ]
+    },
+    {
+      "source_index": 15,
+      "text": "B  Survival to census 80",
+      "x": 256.9448818897638,
+      "y": 65,
+      "size_pt": 10.5,
+      "anchor": "start",
+      "lines": [
+        "B  Survival to census 80"
+      ]
+    },
+    {
+      "source_index": 16,
+      "text": "Preregistered S · A policy × resource-budget interaction",
+      "x": 256.9448818897638,
+      "y": 80,
+      "size_pt": 8.5,
+      "anchor": "start",
+      "lines": [
+        "Preregistered S · A policy × resource-budget",
+        "interaction"
+      ]
+    },
+    {
+      "source_index": 17,
+      "text": "0",
+      "x": 270,
+      "y": 199.0,
+      "size_pt": 8.5,
+      "anchor": "end",
+      "lines": [
+        "0"
+      ]
+    },
+    {
+      "source_index": 18,
+      "text": "25",
+      "x": 270,
+      "y": 178.0,
+      "size_pt": 8.5,
+      "anchor": "end",
+      "lines": [
+        "25"
+      ]
+    },
+    {
+      "source_index": 19,
+      "text": "50",
+      "x": 270,
+      "y": 157.0,
+      "size_pt": 8.5,
+      "anchor": "end",
+      "lines": [
+        "50"
+      ]
+    },
+    {
+      "source_index": 20,
+      "text": "75",
+      "x": 270,
+      "y": 136.0,
+      "size_pt": 8.5,
+      "anchor": "end",
+      "lines": [
+        "75"
+      ]
+    },
+    {
+      "source_index": 21,
+      "text": "100",
+      "x": 270,
+      "y": 115.0,
+      "size_pt": 8.5,
+      "anchor": "end",
+      "lines": [
+        "100"
+      ]
+    },
+    {
+      "source_index": 22,
+      "text": "5.41%",
+      "x": 295,
+      "y": 187.45546875,
+      "size_pt": 8.5,
+      "anchor": "middle",
+      "lines": [
+        "5.41%"
+      ]
+    },
+    {
+      "source_index": 23,
+      "text": "fixed",
+      "x": 295,
+      "y": 209,
+      "size_pt": 8.5,
+      "anchor": "middle",
+      "lines": [
+        "fixed"
+      ]
+    },
+    {
+      "source_index": 24,
+      "text": "98.12%",
+      "x": 340,
+      "y": 109.5815625,
+      "size_pt": 8.5,
+      "anchor": "middle",
+      "lines": [
+        "98.12%"
+      ]
+    },
+    {
+      "source_index": 25,
+      "text": "evol.",
+      "x": 340,
+      "y": 209,
+      "size_pt": 8.5,
+      "anchor": "middle",
+      "lines": [
+        "evol."
+      ]
+    },
+    {
+      "source_index": 26,
+      "text": "100.00%",
+      "x": 399,
+      "y": 108.0,
+      "size_pt": 8.5,
+      "anchor": "middle",
+      "lines": [
+        "100.00%"
+      ]
+    },
+    {
+      "source_index": 27,
+      "text": "fixed",
+      "x": 399,
+      "y": 209,
+      "size_pt": 8.5,
+      "anchor": "middle",
+      "lines": [
+        "fixed"
+      ]
+    },
+    {
+      "source_index": 28,
+      "text": "100.00%",
+      "x": 444,
+      "y": 108.0,
+      "size_pt": 8.5,
+      "anchor": "middle",
+      "lines": [
+        "100.00%"
+      ]
+    },
+    {
+      "source_index": 29,
+      "text": "evol.",
+      "x": 444,
+      "y": 209,
+      "size_pt": 8.5,
+      "anchor": "middle",
+      "lines": [
+        "evol."
+      ]
+    },
+    {
+      "source_index": 30,
+      "text": "B4.5",
+      "x": 317.5,
+      "y": 223,
+      "size_pt": 8.5,
+      "anchor": "middle",
+      "lines": [
+        "B4.5"
+      ]
+    },
+    {
+      "source_index": 31,
+      "text": "B8",
+      "x": 421.5,
+      "y": 223,
+      "size_pt": 8.5,
+      "anchor": "middle",
+      "lines": [
+        "B8"
+      ]
+    },
+    {
+      "source_index": 32,
+      "text": "S = +92.71 pp",
+      "x": 256.9448818897638,
+      "y": 233,
+      "size_pt": 9.5,
+      "anchor": "start",
+      "lines": [
+        "S = +92.71 pp"
+      ]
+    },
+    {
+      "source_index": 33,
+      "text": "adjusted 97.5% CI [92.05, 93.36] pp",
+      "x": 256.9448818897638,
+      "y": 245,
+      "size_pt": 8.5,
+      "anchor": "start",
+      "lines": [
+        "adjusted 97.5% CI [92.05, 93.36] pp"
+      ]
+    },
+    {
+      "source_index": 34,
+      "text": "C  Three possible states after pollinator loss",
+      "x": 22,
+      "y": 279,
+      "size_pt": 10.5,
+      "anchor": "start",
+      "lines": [
+        "C  Three possible states after pollinator loss"
+      ]
+    },
+    {
+      "source_index": 35,
+      "text": "Census 80 · same original all-start denominator (25,600) · no new hypothesis test",
+      "x": 22,
+      "y": 292,
+      "size_pt": 8.5,
+      "anchor": "start",
+      "lines": [
+        "Census 80 · same original all-start denominator (25,600) · no new hypothesis test"
+      ]
+    },
+    {
+      "source_index": 36,
+      "text": "Alive + upper-I target accessible",
+      "x": 34,
+      "y": 310,
+      "size_pt": 8.5,
+      "anchor": "start",
+      "lines": [
+        "Alive + upper-I target accessible"
+      ]
+    },
+    {
+      "source_index": 37,
+      "text": "Alive but upper-I closed",
+      "x": 212,
+      "y": 310,
+      "size_pt": 8.5,
+      "anchor": "start",
+      "lines": [
+        "Alive but upper-I closed"
+      ]
+    },
+    {
+      "source_index": 38,
+      "text": "Extinct",
+      "x": 352,
+      "y": 310,
+      "size_pt": 8.5,
+      "anchor": "start",
+      "lines": [
+        "Extinct"
+      ]
+    },
+    {
+      "source_index": 39,
+      "text": "B8",
+      "x": 22,
+      "y": 339,
+      "size_pt": 8.5,
+      "anchor": "start",
+      "lines": [
+        "B8"
+      ]
+    },
+    {
+      "source_index": 40,
+      "text": "A fixed",
+      "x": 52,
+      "y": 339,
+      "size_pt": 8.5,
+      "anchor": "start",
+      "lines": [
+        "A fixed"
+      ]
+    },
+    {
+      "source_index": 41,
+      "text": "45.8%",
+      "x": 183.20046875,
+      "y": 339,
+      "size_pt": 8.5,
+      "anchor": "middle",
+      "lines": [
+        "45.8%"
+      ]
+    },
+    {
+      "source_index": 42,
+      "text": "54.2%",
+      "x": 334.20046875,
+      "y": 339,
+      "size_pt": 8.5,
+      "anchor": "middle",
+      "lines": [
+        "54.2%"
+      ]
+    },
+    {
+      "source_index": 43,
+      "text": "45.83%",
+      "x": 428,
+      "y": 339,
+      "size_pt": 8.5,
+      "anchor": "start",
+      "lines": [
+        "45.83%"
+      ]
+    },
+    {
+      "source_index": 44,
+      "text": "B8",
+      "x": 22,
+      "y": 366,
+      "size_pt": 8.5,
+      "anchor": "start",
+      "lines": [
+        "B8"
+      ]
+    },
+    {
+      "source_index": 45,
+      "text": "A evolving",
+      "x": 52,
+      "y": 366,
+      "size_pt": 8.5,
+      "anchor": "start",
+      "lines": [
+        "A evolving"
+      ]
+    },
+    {
+      "source_index": 46,
+      "text": "37.5%",
+      "x": 170.625,
+      "y": 366,
+      "size_pt": 8.5,
+      "anchor": "middle",
+      "lines": [
+        "37.5%"
+      ]
+    },
+    {
+      "source_index": 47,
+      "text": "62.5%",
+      "x": 321.625,
+      "y": 366,
+      "size_pt": 8.5,
+      "anchor": "middle",
+      "lines": [
+        "62.5%"
+      ]
+    },
+    {
+      "source_index": 48,
+      "text": "37.50%",
+      "x": 428,
+      "y": 366,
+      "size_pt": 8.5,
+      "anchor": "start",
+      "lines": [
+        "37.50%"
+      ]
+    },
+    {
+      "source_index": 49,
+      "text": "B4.5",
+      "x": 22,
+      "y": 402,
+      "size_pt": 8.5,
+      "anchor": "start",
+      "lines": [
+        "B4.5"
+      ]
+    },
+    {
+      "source_index": 50,
+      "text": "A fixed",
+      "x": 52,
+      "y": 402,
+      "size_pt": 8.5,
+      "anchor": "start",
+      "lines": [
+        "A fixed"
+      ]
+    },
+    {
+      "source_index": 51,
+      "text": "94.6%",
+      "x": 273.1693359375,
+      "y": 402,
+      "size_pt": 8.5,
+      "anchor": "middle",
+      "lines": [
+        "94.6%"
+      ]
+    },
+    {
+      "source_index": 52,
+      "text": "0.55%",
+      "x": 428,
+      "y": 402,
+      "size_pt": 8.5,
+      "anchor": "start",
+      "lines": [
+        "0.55%"
+      ]
+    },
+    {
+      "source_index": 53,
+      "text": "B4.5",
+      "x": 22,
+      "y": 429,
+      "size_pt": 8.5,
+      "anchor": "start",
+      "lines": [
+        "B4.5"
+      ]
+    },
+    {
+      "source_index": 54,
+      "text": "A evolving",
+      "x": 52,
+      "y": 429,
+      "size_pt": 8.5,
+      "anchor": "start",
+      "lines": [
+        "A evolving"
+      ]
+    },
+    {
+      "source_index": 55,
+      "text": "36.1%",
+      "x": 168.5310546875,
+      "y": 429,
+      "size_pt": 8.5,
+      "anchor": "middle",
+      "lines": [
+        "36.1%"
+      ]
+    },
+    {
+      "source_index": 56,
+      "text": "62.0%",
+      "x": 316.6880078125,
+      "y": 429,
+      "size_pt": 8.5,
+      "anchor": "middle",
+      "lines": [
+        "62.0%"
+      ]
+    },
+    {
+      "source_index": 57,
+      "text": "36.11%",
+      "x": 428,
+      "y": 429,
+      "size_pt": 8.5,
+      "anchor": "start",
+      "lines": [
+        "36.11%"
+      ]
+    },
+    {
+      "source_index": 58,
+      "text": "Green percentage = alive with high-I support; orange = alive but target closed; gray = extinct.",
+      "x": 22,
+      "y": 448,
+      "size_pt": 8.5,
+      "anchor": "start",
+      "lines": [
+        "Green percentage = alive with high-I support; orange = alive but target closed; gray = extinct."
+      ]
+    },
+    {
+      "source_index": 59,
+      "text": "D · POST-HOC contrast; crossed-source intervals in source audit",
+      "x": 22,
+      "y": 482,
+      "size_pt": 10.5,
+      "anchor": "start",
+      "lines": [
+        "D · POST-HOC contrast; crossed-source intervals in source audit"
+      ]
+    },
+    {
+      "source_index": 60,
+      "text": "P(alive + high-I access), evolving - fixed:  B8 -8.33 pp    |    B4.5 +35.57 pp",
+      "x": 22,
+      "y": 498,
+      "size_pt": 8.5,
+      "anchor": "start",
+      "lines": [
+        "P(alive + high-I access), evolving - fixed:  B8 -8.33 pp    |    B4.5 +35.57 pp"
+      ]
+    },
+    {
+      "source_index": 61,
+      "text": "Difference of descriptive contrasts = +43.89 pp; B4.5 result strongly reflects prevention of extinction.",
+      "x": 22,
+      "y": 513,
+      "size_pt": 8.5,
+      "anchor": "start",
+      "lines": [
+        "Difference of descriptive contrasts = +43.89 pp; B4.5 result strongly reflects prevention of extinction."
+      ]
+    },
+    {
+      "source_index": 62,
+      "text": "G/S registered inference is not the descriptive joint endpoint; no genetic mediation, actual pollinator-return recovery or 25,600 independent islands.",
+      "x": 12,
+      "y": 540,
+      "size_pt": 8.5,
+      "anchor": "start",
+      "lines": [
+        "G/S registered inference is not the descriptive joint endpoint; no genetic mediation, actual pollinator-return",
+        "recovery or 25,600 independent islands."
+      ]
+    }
+  ],
+  "runtime": {
+    "python": "3.12.16",
+    "packages": {
+      "reportlab": "4.4.9",
+      "PyMuPDF": "1.26.6",
+      "fonttools": "4.61.1"
+    },
+    "font_files": {
+      "normal": {
+        "basename": "DejaVuSans.ttf",
+        "font_sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+        "units_per_em": 2048,
+        "H_bounds_units": [
+          201,
+          0,
+          1339,
+          1493
+        ],
+        "cap_height_ratio": 0.72900390625
+      },
+      "bold": {
+        "basename": "DejaVuSans-Bold.ttf",
+        "font_sha256": "a4c5bc453ca281d90ea079e596da7ae0dfeb5777497c29ec254e76d97ff6f890",
+        "units_per_em": 2048,
+        "H_bounds_units": [
+          188,
+          0,
+          1526,
+          1493
+        ],
+        "cap_height_ratio": 0.72900390625
+      }
+    }
+  },
+  "journal_target": {
+    "width_mm": 170,
+    "maximum_height_mm": 220,
+    "minimum_cap_height_mm": 2,
+    "url": "https://www.journals.uchicago.edu/journals/an/instruct",
+    "checked_date": "2026-12-06",
+    "final_typeset_approval": false
+  },
+  "scientific_values_recomputed": false,
+  "new_intervals_computed": false,
+  "frozen_originals_replaced": false,
+  "author_visual_approval": false,
+  "submission_ready": false,
+  "submitted": false
+}
