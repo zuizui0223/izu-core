@@ -1,0 +1,307 @@
+{
+  "status": "LAYOUT_ONLY_AUTHOR_REVIEW_CANDIDATE_TEXT_AND_PIXEL_CHECKED",
+  "source_base_commit": "ca83335661c5502e0f1a82fb279d9d44f98829db",
+  "source": {
+    "path": "docs/CHAPTER2_AMNAT_MAJOR_ARTICLE_EDITORIAL_20261206.md",
+    "sha256": "45ec35a8713da7e57836cd3404072bb73161525f5f75ab67fe13e8439780efae",
+    "git_blob_sha1": "6f3b818daad98ff55bf3310003aef4a18851266d"
+  },
+  "frozen_helper_sha256": "d445008e02e6d91bfa132bdb34a34cc80accc7ef748cfce69d39ced3d51b063b",
+  "layout_script_sha256": "927d54d84d85387aa10f9f5f336f155227b3ae406dea38a97563d485755bb19c",
+  "input_zip": {
+    "bytes": 342085,
+    "sha256": "3bc424a003de4387b1aee27049dc52a9005e27c6d79c46ae9146579b5e967561",
+    "crc": "PASS"
+  },
+  "input_pdf_pins": {
+    "Figure1.pdf": {
+      "bytes": 19891,
+      "sha256": "66aaa73329ba4d5b2ba58550d83f9b9e331a9a74fc727d40be03f4a3da53487d"
+    },
+    "Figure2.pdf": {
+      "bytes": 41958,
+      "sha256": "5239169b1b0bf8cc0aa8fe46db190587ce7611d20ad0152f7352eef34b5f6143"
+    },
+    "Figure3.pdf": {
+      "bytes": 21752,
+      "sha256": "8a76e250d565bdd0063e8d1c413602cb3e1e58425fb500a904809f0d38f4ceaf"
+    },
+    "Figure4.pdf": {
+      "bytes": 30685,
+      "sha256": "be6861cbedaf48559e402de457d1db28cc7d29c1b03ece25289af382d409a0d1"
+    },
+    "Figure5.pdf": {
+      "bytes": 58635,
+      "sha256": "5041a72186787ab72ceddcd8af05f224894a0c324d1e4ecd7ca7488bcc66bbde"
+    },
+    "Figure6.pdf": {
+      "bytes": 23460,
+      "sha256": "f940cc43dc8f05720107a9b370b81ad02e17acbb0cfd4cb766e2c2631677fcdb"
+    },
+    "Manuscript.pdf": {
+      "bytes": 119850,
+      "sha256": "cc9e2f15e678cbcb6f437c697e83d1b22dad122f9321e42c4de4bcb2b0cc3bb2"
+    },
+    "Supplement.pdf": {
+      "bytes": 70798,
+      "sha256": "901a97bacc72d0a370a67d46053fca59879bf5fa313e868fd967055acf4c6948"
+    }
+  },
+  "files": [
+    {
+      "file": "Figure1.pdf",
+      "pages": 1,
+      "bytes": 19891,
+      "sha256": "66aaa73329ba4d5b2ba58550d83f9b9e331a9a74fc727d40be03f4a3da53487d",
+      "author_identifier_screen": "PASS_LIMITED",
+      "author_metadata": ""
+    },
+    {
+      "file": "Figure2.pdf",
+      "pages": 1,
+      "bytes": 41784,
+      "sha256": "cdd53739ea32b52a63ab25d0906a6ed579ef8ccd33f3864c5a70f5ce5fcf2ce6",
+      "author_identifier_screen": "PASS_LIMITED",
+      "author_metadata": ""
+    },
+    {
+      "file": "Figure3.pdf",
+      "pages": 1,
+      "bytes": 21752,
+      "sha256": "8a76e250d565bdd0063e8d1c413602cb3e1e58425fb500a904809f0d38f4ceaf",
+      "author_identifier_screen": "PASS_LIMITED",
+      "author_metadata": ""
+    },
+    {
+      "file": "Figure4.pdf",
+      "pages": 1,
+      "bytes": 30685,
+      "sha256": "be6861cbedaf48559e402de457d1db28cc7d29c1b03ece25289af382d409a0d1",
+      "author_identifier_screen": "PASS_LIMITED",
+      "author_metadata": ""
+    },
+    {
+      "file": "Figure5.pdf",
+      "pages": 1,
+      "bytes": 58635,
+      "sha256": "5041a72186787ab72ceddcd8af05f224894a0c324d1e4ecd7ca7488bcc66bbde",
+      "author_identifier_screen": "PASS_LIMITED",
+      "author_metadata": ""
+    },
+    {
+      "file": "Figure6.pdf",
+      "pages": 1,
+      "bytes": 23460,
+      "sha256": "f940cc43dc8f05720107a9b370b81ad02e17acbb0cfd4cb766e2c2631677fcdb",
+      "author_identifier_screen": "PASS_LIMITED",
+      "author_metadata": ""
+    },
+    {
+      "file": "Manuscript.pdf",
+      "pages": 30,
+      "bytes": 120264,
+      "sha256": "dc6c1e134b2486f9e51bbe906dc700a89b5d57a50bf4b41da128a96e4fd2e031",
+      "author_identifier_screen": "PASS_LIMITED",
+      "author_metadata": "Anonymous"
+    },
+    {
+      "file": "Supplement.pdf",
+      "pages": 5,
+      "bytes": 70798,
+      "sha256": "901a97bacc72d0a370a67d46053fca59879bf5fa313e868fd967055acf4c6948",
+      "author_identifier_screen": "PASS_LIMITED",
+      "author_metadata": "Anonymous"
+    }
+  ],
+  "package": {
+    "name": "amnat-review-documents-layout-20261206.zip",
+    "bytes": 342060,
+    "sha256": "531bd420523defa0759bd5e570303f04a409076513d2cca633dc6d7e1bae0960",
+    "pdf_count": 8,
+    "crc": "PASS"
+  },
+  "manuscript": {
+    "title_page": 1,
+    "abstract_page": 2,
+    "introduction_first_page": 3,
+    "continuous_lines_checked": 754,
+    "source_and_previous_pdf_text_identical_except_declared_addition": true,
+    "text_normalization": "NFC and whitespace only; Markdown formatting removed",
+    "title_page_addition": "Manuscript elements: Main text with Literature Cited and figure legends; six separate figure PDFs (Figures 1-6); one supplementary PDF (supplementary methods and Table S1).",
+    "heading_chains_checked": [
+      {
+        "heading": "Reproductive assurance can evolve first while floral investment varies in an island plant model",
+        "page": 1
+      },
+      {
+        "heading": "Abstract",
+        "page": 2
+      },
+      {
+        "heading": "Introduction",
+        "page": 3
+      },
+      {
+        "heading": "Material and Methods",
+        "page": 5
+      },
+      {
+        "heading": "Model traits, reproductive accounting and finite inheritance",
+        "page": 5
+      },
+      {
+        "heading": "Individually retained versus pooled assurance returns",
+        "page": 6
+      },
+      {
+        "heading": "Fixed versus evolving A and the resource-dependent investment gap",
+        "page": 7
+      },
+      {
+        "heading": "Repeatability and predictions across archived sources",
+        "page": 8
+      },
+      {
+        "heading": "Registered genetic support and demographic persistence",
+        "page": 8
+      },
+      {
+        "heading": "Exploratory later transfers and inferential boundaries",
+        "page": 9
+      },
+      {
+        "heading": "Results",
+        "page": 10
+      },
+      {
+        "heading": "Private assurance returns and investment decline without assurance evolution",
+        "page": 10
+      },
+      {
+        "heading": "Assurance policy changes investment contrasts across environments",
+        "page": 12
+      },
+      {
+        "heading": "Repeatability, visitor matching and finite genetic realization",
+        "page": 13
+      },
+      {
+        "heading": "Persistence and founder-relative genetic options",
+        "page": 14
+      },
+      {
+        "heading": "Transfer separates support from realized response",
+        "page": 16
+      },
+      {
+        "heading": "Discussion",
+        "page": 17
+      },
+      {
+        "heading": "Founder variation and the private assurance benefit",
+        "page": 18
+      },
+      {
+        "heading": "Assurance does not determine one floral trajectory",
+        "page": 18
+      },
+      {
+        "heading": "From favorable reproductive returns to inherited change",
+        "page": 20
+      },
+      {
+        "heading": "Population persistence and genetic options",
+        "page": 20
+      },
+      {
+        "heading": "Subsequent environments and empirical tests",
+        "page": 21
+      },
+      {
+        "heading": "Figure Legends",
+        "page": 23
+      },
+      {
+        "heading": "Data and Code Accessibility",
+        "page": 25
+      },
+      {
+        "heading": "Literature Cited",
+        "page": 25
+      }
+    ],
+    "body_font_points": 12,
+    "body_line_spacing_points": 24
+  },
+  "figure2": {
+    "removed_text": "B \u00b7 ",
+    "rectangle_points": [
+      26.661766052246094,
+      66.95453643798828,
+      73.12316131591797,
+      101.2899169921875
+    ],
+    "raster_comparison_dpi": 144,
+    "pixels_changed_inside_marker": 941,
+    "pixels_changed_outside_marker": 0,
+    "all_remaining_text_unchanged": true,
+    "graphics_and_images_removal_disabled": true
+  },
+  "byte_identical_pdfs": [
+    "Figure1.pdf",
+    "Figure3.pdf",
+    "Figure4.pdf",
+    "Figure5.pdf",
+    "Figure6.pdf",
+    "Supplement.pdf"
+  ],
+  "figure5_print_size_check": {
+    "width_mm": 170,
+    "scale": 0.4171772333753426,
+    "minimum_source_font_points": 10.5,
+    "minimum_scaled_font_points": 4.380360950441098,
+    "final_print_legibility_approved": false,
+    "note": "Original bytes retained; small labels need a separate production-layout revision."
+  },
+  "runtime": {
+    "python": "3.12.16",
+    "reportlab": "4.4.9",
+    "pypdf": "6.21.4",
+    "PyMuPDF": "1.26.6",
+    "numpy": "2.3.5"
+  },
+  "automated_visual_comparison_completed": true,
+  "human_visual_review_completed": false,
+  "author_approval": false,
+  "anonymous_review_access_verified": false,
+  "complete_external_archive_verified": false,
+  "new_biological_updates": 0,
+  "external_deposit": false,
+  "submission_ready": false,
+  "note": "Author-side receipt and QA only; package contains only eight anonymous review PDFs.",
+  "independent_assistant_qa": {
+    "status": "PASS_WITH_FIGURE5_PRINT_SIZE_LIMITATION",
+    "receipt_sha256": "cff9877a6ae427432a1bd4d554aaf0af1cdcffa870f5dcac5e947d7f5fb29a16",
+    "glyphs_checked": 50970,
+    "missing_glyphs": 0,
+    "text_boundary_violations": 0,
+    "manuscript_fonts_embedded": 3,
+    "figure2_poppler_comparison_dpi": 200,
+    "figure2_pixels_changed_outside_marker": 0,
+    "human_author_approval": false
+  },
+  "deterministic_rebuild": {
+    "eight_pdf_bytes_identical": true,
+    "zip_bytes_identical": true
+  },
+  "saved_package_readback": {
+    "size_bytes": 342060,
+    "sha256": "531bd420523defa0759bd5e570303f04a409076513d2cca633dc6d7e1bae0960",
+    "crc": "PASS",
+    "pdf_count": 8,
+    "byte_identical_to_built_package": true,
+    "standalone_pdf_preview_files_rewritten_on_save": true,
+    "standalone_pdf_text_and_108dpi_rendering_unchanged": true,
+    "exact_hash_identity_source": "The eight PDF members of the ZIP package."
+  }
+}

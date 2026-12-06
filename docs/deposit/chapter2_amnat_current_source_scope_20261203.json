@@ -28,8 +28,10 @@
       "private_library_save_success": true,
       "private_copy_materialized_bytes": 1857529,
       "private_copy_length_matches": true,
-      "private_copy_sha256_crc_checked": false,
-      "fresh_raw_recomputation": false
+      "private_copy_sha256_crc_checked": true,
+      "fresh_raw_recomputation": false,
+      "saved_copy_readback_receipt": "docs/deposit/chapter2_amnat_saved_zip_custody_20261206.json",
+      "private_copy_checked_date": "2026-12-06"
     },
     {
       "family": "confirm160_derived_variation_prediction",
@@ -45,8 +47,10 @@
       "private_library_save_success": true,
       "private_copy_materialized_bytes": 107470327,
       "private_copy_length_matches": true,
-      "private_copy_sha256_crc_checked": false,
-      "fresh_raw_recomputation": false
+      "private_copy_sha256_crc_checked": true,
+      "fresh_raw_recomputation": false,
+      "saved_copy_readback_receipt": "docs/deposit/chapter2_amnat_saved_zip_custody_20261206.json",
+      "private_copy_checked_date": "2026-12-06"
     }
   ],
   "newly_saved_original_bytes": 109327856,
@@ -74,27 +78,34 @@
     {
       "family": "original_Q1_R1_R2",
       "source": "data/submission/chapter2_evolution_archive_recovery_20261011.json",
-      "status": "ALL_ORIGINAL_CASES_VERIFIED_AND_BOTH_FULL_SUMMARY_JSONS_REAGGREGATED_SHA256_EXACT_PRIVATE_COPY_HASH_PENDING",
+      "status": "ALL_ORIGINAL_CASES_AND_FULL_SUMMARIES_PREVIOUSLY_VERIFIED_ACTIONS_PRIVATE_COPY_HASH_CRC_VERIFIED",
       "files": [
         {
           "name": "chapter2_public_archive_20261006.zip",
           "bytes": 518372739,
-          "sha256": "0596de11afea2f9f0b5a781f6d0ddd1fa7ea772f048ec0ccfc06e9ecbbf60695"
+          "sha256": "0596de11afea2f9f0b5a781f6d0ddd1fa7ea772f048ec0ccfc06e9ecbbf60695",
+          "scope": "Distinct 2026-10-11 assembly; not the inner container of the Actions wrapper and not retrieved by the December 6 custody readback."
         },
         {
           "name": "chapter2-public-archive-20261006-actions-38136144236.zip",
           "bytes": 518373628,
           "sha256": "a1cb9c780cec8ea61e60b76a42a36a22ba304fa85fdb5fc4249856c7cf7f0ec6",
           "source_artifact_id": 11700689052,
-          "scope": "original Actions wrapper, verified separately from historic local wrapper"
+          "scope": "original Actions wrapper, verified separately from historic local wrapper",
+          "inner_actions_zip": {
+            "bytes": 518372739,
+            "sha256": "ed44adff9ae3833d2257d690f9b7654f0e54b4904751a3b96163d190613f78f8",
+            "scope": "Original Actions-produced inner ZIP, separately pinned from the historical assembly."
+          }
         }
       ],
-      "remaining": "Merged #677 authenticated all 50 original ZIPs and 12,544 cases. Merged #682 reran the frozen summary programs, including original history-level bootstrap, and reproduced both complete summary JSON SHA256 hashes exactly (166 float and 3464 discrete leaves, maximum error zero). Independent Library copy SHA256/CRC remains pending; historical local wrapper has distinct bytes. Not independent implementation or new biological replay.",
+      "remaining": "Merged #677 authenticated all 50 original ZIPs and 12,544 cases. Merged #682 reproduced both full summary JSON SHA256 hashes exactly, including original history-level bootstrap (166 float and 3464 discrete leaves, maximum error zero). The saved Actions wrapper, Actions-specific inner container and all 50 original ZIPs passed fresh size/SHA256/CRC on 2026-12-06. Historical 0596de11 assembly remains distinct and was not retrieved in this readback. No new biological replay or statistical recomputation.",
       "S1_row": 2,
       "label": "Original R1/R2 four-setting A-expression policy",
       "preservation_receipt": "docs/deposit/chapter2_amnat_historical_support_preservation_20261203.json",
       "latest_preservation_receipt": "docs/deposit/chapter2_amnat_evolution12544_actions_recovery_20261204.json",
-      "numerical_reaggregation_receipt": "docs/deposit/chapter2_amnat_evolution12544_frozen_summary_reaggregation_20261204.json"
+      "numerical_reaggregation_receipt": "docs/deposit/chapter2_amnat_evolution12544_frozen_summary_reaggregation_20261204.json",
+      "saved_copy_readback_receipt": "docs/deposit/chapter2_amnat_saved_zip_custody_20261206.json"
     },
     {
       "family": "fresh_founder",
@@ -107,10 +118,11 @@
     {
       "family": "pollen_baseline",
       "source": "docs/audits/CHAPTER2_BASELINE_POLLEN_384_INDEPENDENT_REVIEW_20261019.json",
-      "status": "NEW_PRIVATE_COPY_LENGTH_MATCH_ONLY",
-      "remaining": "Complete SHA256/CRC check of the new private copy. Saved summaries and per-update reproduction records are original output; full state hashes cannot be regenerated.",
+      "status": "ORIGINAL_PRIVATE_COPY_SIZE_SHA256_CRC_VERIFIED",
+      "remaining": "Saved summaries and per-update reproduction records retain original output. Fresh saved-copy size/SHA256/CRC passed on 2026-12-06; full state hashes cannot be regenerated.",
       "S1_row": 4,
-      "label": "Pollen-baseline interaction"
+      "label": "Pollen-baseline interaction",
+      "saved_copy_readback_receipt": "docs/deposit/chapter2_amnat_saved_zip_custody_20261206.json"
     },
     {
       "family": "common_cohort_bridge",
@@ -148,7 +160,7 @@
     {
       "family": "known_source_prediction",
       "source": "docs/audits/CHAPTER2_FOUNDER_PREDICTABILITY_MATRIX_20261021.json",
-      "status": "RAW_PARENT_VERIFIED_DERIVED_ARTIFACT_PRIVATE_LENGTH_MATCH_ONLY",
+      "status": "RAW_PARENT_VERIFIED_DERIVED_PRIVATE_COPY_SIZE_SHA256_CRC_VERIFIED",
       "parent": "confirm160",
       "files": [
         {
@@ -157,9 +169,10 @@
           "git_blob": "86cd2c1262077276d00722ff6240a9bd40dfa6d1"
         }
       ],
-      "remaining": "Compact kit #674 reproduced stored-matrix prediction scores. Derived archive private-copy SHA256/CRC still pending; no independent biological cohort.",
+      "remaining": "Compact kit #674 reproduced stored-matrix prediction scores. Saved derived archive size/SHA256/CRC passed on 2026-12-06; no independent biological cohort or new prediction reanalysis.",
       "S1_row": 7,
-      "label": "Founder × visitor known-source prediction"
+      "label": "Founder \u00d7 visitor known-source prediction",
+      "saved_copy_readback_receipt": "docs/deposit/chapter2_amnat_saved_zip_custody_20261206.json"
     },
     {
       "family": "atom_density_ABM",
@@ -197,30 +210,33 @@
       "family": "confirm160_exploratory",
       "source": "docs/CHAPTER2_VARIATION_CLOCK_RESULTS_20261019.md",
       "additional_source": "docs/CHAPTER2_CROSSED_ACCESS_SIGN_REVERSAL_20261023.md",
-      "status": "RAW_PARENT_VERIFIED_DERIVED_ARTIFACT_PRIVATE_LENGTH_MATCH_ONLY",
+      "status": "RAW_PARENT_VERIFIED_DERIVED_PRIVATE_COPY_SIZE_SHA256_CRC_VERIFIED",
       "parent": "confirm160",
-      "remaining": "Same derived artifact as known-source prediction; don't count it twice. Include derived protocols, receipts and code.",
+      "remaining": "Same derived artifact as known-source prediction; do not count it twice. Saved-copy size/SHA256/CRC passed on 2026-12-06. Include derived protocols, receipts and code.",
       "S1_row": 12,
-      "label": "Exploratory R4 supplementary readouts"
+      "label": "Exploratory R4 supplementary readouts",
+      "saved_copy_readback_receipt": "docs/deposit/chapter2_amnat_saved_zip_custody_20261206.json"
     },
     {
       "family": "bounded_transfer",
       "source": "docs/deposit/chapter2_r5_original_preservation_20261202.json",
       "source_ref": "f61ff3b6cfac1c73e34ccdbb114f4381149d6461",
       "source_pr": 670,
-      "status": "FULL_FROZEN_RAW_READBACK_PASSED_PRIVATE_COPY_LENGTH_MATCH_ONLY",
-      "remaining": "Original 370674547-byte archive saved. Final CI succeeded; original Library SHA256/CRC and eight standalone draft Release companions unresolved. PR #670 merged at 79afe2f14f4e979bb0e0045e69bc2d1a85ef93a9. Do not publish or alter permissions.",
+      "status": "FULL_FROZEN_RAW_READBACK_PREVIOUSLY_PASSED_PRIVATE_COPY_SIZE_SHA256_CRC_VERIFIED",
+      "remaining": "Original 370674547-byte archive saved and private-copy size/SHA256/CRC passed on 2026-12-06. Eight standalone draft Release companions remain unresolved. PR #670 merged at 79afe2f14f4e979bb0e0045e69bc2d1a85ef93a9. Do not publish or alter permissions.",
       "S1_row": 13,
-      "label": "Bounded later transfer (Figure 6)"
+      "label": "Bounded later transfer (Figure 6)",
+      "saved_copy_readback_receipt": "docs/deposit/chapter2_amnat_saved_zip_custody_20261206.json"
     }
   ],
   "additional_article_dependencies": [
     {
       "claim": "701/768 vs 134/768 A event by t25",
       "source": "docs/CHAPTER2_GENETIC_ACCESS_PAIRED_CLOCK_20261014.md",
-      "status": "SIX_ORIGINAL_DRIVE_MIRRORS_HASH_MATCH_PRIVATE_COPIES_LENGTH_MATCH_RECEIPT_ARITHMETIC_PASS",
-      "remaining": "All six original ZIPs (213877225 bytes) located, provider SHA256 matches frozen identities, saved to Library and retrieved at correct lengths. All 1536 original verified event receipts independently reaggregated, without new biology. Private-copy SHA256/CRC and fresh genotype readback pending local compute.",
-      "preservation_receipt": "docs/deposit/chapter2_amnat_clock_bridge_preservation_20261203.json"
+      "status": "SIX_ORIGINAL_PRIVATE_COPIES_SIZE_SHA256_CRC_VERIFIED_PRIOR_RECEIPT_ARITHMETIC_PASS",
+      "remaining": "All six original ZIPs (213877225 bytes) passed fresh saved-copy size/SHA256/CRC on 2026-12-06. Prior independent reaggregation of 1536 original event receipts is unchanged. Fresh genotype readback remains pending; no new biology.",
+      "preservation_receipt": "docs/deposit/chapter2_amnat_clock_bridge_preservation_20261203.json",
+      "saved_copy_readback_receipt": "docs/deposit/chapter2_amnat_saved_zip_custody_20261206.json"
     },
     {
       "claim": "eight-repeat reliability .621 vs .825",
@@ -251,13 +267,14 @@
     {
       "claim": "small secondary colonisation marker-retention limitation",
       "source": "docs/CHAPTER2_SECONDARY_COLONIZATION_EXPLORATORY_READOUT_20261020.md",
-      "status": "ORIGINAL_240_FUTURE_ARTIFACT_SAVED_LENGTH_MATCH_HISTORICAL_AUDIT_CHECKED",
-      "remaining": "Original 69140-byte Actions ZIP saved and privately retrieved at correct length. Historical 30-group and paired selected-marker retention report reconciled; local fresh raw audit and SHA256/CRC pending. Do not conflate marker retention, recipient occupancy and performance.",
-      "preservation_receipt": "docs/deposit/chapter2_amnat_historical_support_preservation_20261203.json"
+      "status": "ORIGINAL_240_FUTURE_ARTIFACT_PRIVATE_COPY_SIZE_SHA256_CRC_VERIFIED_HISTORICAL_AUDIT_CHECKED",
+      "remaining": "Original 69140-byte Actions ZIP passed fresh saved-copy size/SHA256/CRC on 2026-12-06. Historical 30-group and paired selected-marker retention report remains reconciled; a fresh case-level raw audit is not part of this custody check. Do not conflate marker retention, recipient occupancy and performance.",
+      "preservation_receipt": "docs/deposit/chapter2_amnat_historical_support_preservation_20261203.json",
+      "saved_copy_readback_receipt": "docs/deposit/chapter2_amnat_saved_zip_custody_20261206.json"
     }
   ],
   "other_historical_scope": "The older 521-ZIP four-cohort archive, tempo/discovery, assigned-order, restoration, and other historical/extended source candidates remain in the prior DOI handoff and intake. This current paper-centered index does not delete them, waive their retention or establish that all are direct current manuscript dependencies. Reconcile the full transitive source graph before any completeness claim. Respect prior provider stop; do not circumvent it.",
-  "technical_limitation": "Local compute unavailable: materialized length is not SHA-256 or CRC verification. Current receipt checks are provider metadata and existing historical evidence only for the two new copies. No new biological updates.",
+  "technical_limitation": "Local readback is now available. The frozen 17-copy batch and additional Actions evolution wrapper passed fresh size/SHA256/CRC checks, including the 50 nested original ZIP identities. This updates custody only; unlisted copies, missing R5 companions, genotype/annual-state coverage, November runtime provenance, dependency closure and anonymous reviewer access remain separate limitations. No new biological updates.",
   "external_deposit": false,
   "anonymous_reviewer_access_verified": false,
   "submission_ready": false,
@@ -266,22 +283,24 @@
     "clock_originals": 6,
     "bridge_original_summary": 1,
     "additional_original_bytes_saved": 213885137,
-    "local_sha256_crc_pending": true
+    "local_sha256_crc_pending": false,
+    "local_sha256_crc_readback": "docs/deposit/chapter2_amnat_saved_zip_custody_20261206.json"
   },
   "historical_support_followup": {
     "receipt": "docs/deposit/chapter2_amnat_historical_support_preservation_20261203.json",
     "additional_artifacts_saved": 4,
     "bytes": 1246045,
     "source_scope": "Two original aggregate ZIPs, one original process review and one secondary-colonization ZIP; log-only evidence separately retained.",
-    "local_sha256_crc_pending": true
+    "local_sha256_crc_pending": false,
+    "local_sha256_crc_readback": "docs/deposit/chapter2_amnat_saved_zip_custody_20261206.json"
   },
   "latest_missing_bundle_followup": {
     "date": "2026-12-04",
-    "historical_evolution_archive": "All original ZIPs/cases authenticated (#677), both full original summary JSONs and bootstrap intervals reaggregated exactly (#682, merged); independent private-copy readback pending",
+    "historical_evolution_archive": "All original ZIPs/cases previously authenticated (#677), both full summaries and bootstrap reaggregated exactly (#682); fresh saved Actions outer/inner and all 50 original ZIP identity/CRC checks passed on 2026-12-06. Distinct historical assembly not retrieved.",
     "historical_endpoint_archive": "Actual private 945025-byte bundle independently SHA256/CRC verified, all 17 original ZIP identities, 24576 cases and repeatability point estimates matched on 2026-12-06; annual genomes and historical bootstrap/permutation not recovered or rerun.",
     "both_primary_recovery_candidates_in_private_storage": true,
     "raw_verification_complete": false,
-    "private_copy_hash_crc_pending": true,
+    "private_copy_hash_crc_pending": false,
     "historical_endpoint_receipt_matched": true,
     "latest_merged_evidence": {
       "date": "2026-12-05",
@@ -292,12 +311,31 @@
     },
     "historical_endpoint_private_copy_hash_crc_verified": true,
     "historical_endpoint_repeatability_point_estimates_verified": true,
-    "latest_actual_readback": "docs/deposit/chapter2_amnat_editorial_bridge_local_readback_20261206.json"
+    "latest_actual_readback": "docs/deposit/chapter2_amnat_editorial_bridge_local_readback_20261206.json",
+    "private_copy_hash_crc_scope": "Both primary recovered candidates: endpoint via prior December 6 receipt; evolution Actions wrapper via current custody receipt. Does not cover unlisted copies or standalone R5 companions.",
+    "historical_evolution_private_copy_hash_crc_verified": true,
+    "latest_saved_copy_readback": "docs/deposit/chapter2_amnat_saved_zip_custody_20261206.json"
   },
   "latest_readback_20261206": {
     "receipt": "docs/deposit/chapter2_amnat_editorial_bridge_local_readback_20261206.json",
     "historical_endpoint_private_copy_verified": true,
     "editorial_review_zip_private_copy_verified": true,
     "complete_archive": false
+  },
+  "latest_saved_copy_readback_20261206": {
+    "receipt": "docs/deposit/chapter2_amnat_saved_zip_custody_20261206.json",
+    "frozen_batch_verified": 17,
+    "frozen_batch_bytes": 698365836,
+    "additional_actions_wrapper_bytes": 518373628,
+    "original_zips_verified": 50,
+    "original_zip_members_crc_checked": 25236,
+    "complete_archive": false
+  },
+  "latest_layout_candidate_20261206": {
+    "receipt": "docs/deposit/chapter2_amnat_layout_export_20261206.json",
+    "scientific_source_unchanged": true,
+    "package_sha256": "531bd420523defa0759bd5e570303f04a409076513d2cca633dc6d7e1bae0960",
+    "human_author_approval": false,
+    "submission_ready": false
   }
 }
