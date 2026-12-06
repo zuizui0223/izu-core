@@ -1,0 +1,91 @@
+{
+  "schema": "amnat_review_core_author_only_execution_receipt_v1",
+  "date": "2026-12-05",
+  "status": "EIGHT_CURRENT_PDF_BYTES_VERIFIED_SEPARATE_DOCUMENT_AND_AUTHOR_EVIDENCE_ZIPS_BUILT_PRIVATE_COPY_LENGTH_MATCH",
+  "verified_pr": 685,
+  "verified_head": "80874291857d6dd1aeb5db49588a46bfe6fd670c",
+  "run_id": 47473516273,
+  "job_id": 145527474239,
+  "script_git_blob": "6a53890519f05b2b96fd12fe19529d98dfda5452",
+  "passed_steps": [
+    {
+      "name": "Separate current review PDFs and author-only evidence",
+      "number": 8,
+      "conclusion": "success"
+    },
+    {
+      "name": "Retain separate review documents and author-only evidence",
+      "number": 9,
+      "conclusion": "success"
+    }
+  ],
+  "actual_emitted_build_receipt": {
+    "status": "EIGHT_CURRENT_PDFS_SEPARATED_AND_AUTHOR_FIGURE_EVIDENCE_BUILT",
+    "original_pdf_artifact_id": 15503833701,
+    "original_pdf_artifact_sha256": "153edaf6bd630ccde78b4e88e82eaba3ca52218bf5f4b17eb3814b045b0b0df2",
+    "all_eight_original_pdf_hashes_match": true,
+    "all_six_tracked_figure_pdfs_match": true,
+    "pdf_files": [
+      "Figure1.pdf",
+      "Figure2.pdf",
+      "Figure3.pdf",
+      "Figure4.pdf",
+      "Figure5.pdf",
+      "Figure6.pdf",
+      "Manuscript.pdf",
+      "Supplement.pdf"
+    ],
+    "direct_figure_displays": 6,
+    "document_zip": {
+      "file": "review-documents.zip",
+      "bytes": 341725,
+      "sha256": "495ba4305b1603f0ce705b2810e5344e24cd4c31c6d0a27acb11f307547fa43c",
+      "members": 8,
+      "all_members_crc_and_exact_byte_match": true
+    },
+    "author_evidence_zip": {
+      "file": "author-figure-evidence.zip",
+      "bytes": 704230,
+      "sha256": "6d54e920fe2ea883c57e1f2430cbad955ff0bfd987167fb22ad07eef00372156",
+      "members": 40,
+      "all_members_crc_and_exact_byte_match": true
+    },
+    "nested_compact_kit": {
+      "status": "PARTIAL_AUTHOR_SIDE_KIT_BUILT",
+      "source_files": 21,
+      "source_bytes": 1102346,
+      "zip_members": 26,
+      "zip_bytes": 598561,
+      "zip_sha256": "590344214dd571eaf3abb6bba4c29c4c5ec2b178b3e4dec11e87de60fe624f04",
+      "all_members_crc_and_exact_byte_match": true,
+      "new_biological_updates": 0,
+      "submission_ready": false
+    },
+    "author_only": true,
+    "pdf_rendered_or_edited": false,
+    "human_visual_qa_completed": false,
+    "new_biological_updates": 0,
+    "complete_archive": false,
+    "external_deposit": false,
+    "anonymous_reviewer_access_verified": false,
+    "submission_ready": false
+  },
+  "original_actions_artifact": {
+    "id": 15912688042,
+    "name": "amnat-review-core-author-only",
+    "bytes": 1043712,
+    "sha256": "b622578e3fc192fc90ff418bd7de5b5f3109b899f556daf6e34f7fe318287e97",
+    "expires_utc": "2027-03-05T03:29:20Z",
+    "private_library_saved": true,
+    "private_library_listed_size_bytes": 1043712,
+    "private_copy_sha256_crc_checked": false
+  },
+  "scope": "Actual build receipt read from completed job log; both inner ZIP inventories and CRC/payload bytes verified on the runner. The private Library outer artifact copy is saved and length-matched, not independently hashed or unpacked here. The eight PDF files are unchanged from the prior admitted export, not newly rendered or visually reviewed. The 40-member author evidence ZIP is partial, includes identifying provenance and must not be shared with anonymous reviewers. No complete original cohort archive, new biological execution, external deposit or submission authorization.",
+  "workflow_restoration": {
+    "original_ci_blob": "4d37d0d9cfada5312bbb27c5f08e4c5f5f03e722",
+    "temporary_steps_removed": true,
+    "require_new_exact_head_ci": true
+  },
+  "new_biological_updates": 0,
+  "submission_ready": false
+}
