@@ -1,0 +1,55 @@
+name: AmNat portable evolution readback (temporary)
+on:
+  pull_request:
+    branches: [main]
+jobs:
+  portable:
+    if: github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'archive/amnat-evolution-portable-20261207'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    permissions:
+      contents: read
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Build exact historical source kits twice
+        run: |
+          set -eu
+          mkdir -p "$RUNNER_TEMP/portable-output"
+          python -m scripts.build_amnat_evolution_portable_20261207 --out "$RUNNER_TEMP/portable-output/amnat-evolution-portable-20261207.zip" | tee "$RUNNER_TEMP/portable-output/build.json"
+          python -m scripts.build_amnat_evolution_portable_20261207 --out "$RUNNER_TEMP/repeat.zip"
+          cmp "$RUNNER_TEMP/repeat.zip" "$RUNNER_TEMP/portable-output/amnat-evolution-portable-20261207.zip"
+      - name: Read already preserved original archive
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/11700689052/zip" > "$RUNNER_TEMP/original.zip"
+          echo "a1cb9c780cec8ea61e60b76a42a36a22ba304fa85fdb5fc4249856c7cf7f0ec6  $RUNNER_TEMP/original.zip" | sha256sum -c -
+      - name: Run frozen summaries outside any Git checkout
+        run: |
+          set -eu
+          mkdir "$RUNNER_TEMP/kit"
+          python -m zipfile -e "$RUNNER_TEMP/portable-output/amnat-evolution-portable-20261207.zip" "$RUNNER_TEMP/kit"
+          python -m venv "$RUNNER_TEMP/venv"
+          "$RUNNER_TEMP/venv/bin/python" -m pip install -r "$RUNNER_TEMP/kit/requirements.txt"
+          "$RUNNER_TEMP/venv/bin/python" -m pip check
+          cd "$RUNNER_TEMP/kit"
+          test ! -e .git
+          "$RUNNER_TEMP/venv/bin/python" -B verify.py --original "$RUNNER_TEMP/original.zip" --out "$RUNNER_TEMP/results"
+          cp "$RUNNER_TEMP/results/receipt.json" "$RUNNER_TEMP/portable-output/"
+          "$RUNNER_TEMP/venv/bin/python" -m pip freeze --all > "$RUNNER_TEMP/portable-output/environment.txt"
+      - name: Retain only public tracked-source kit and compact verification receipts
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: amnat-evolution-portable-author-20261207
+          path: ${{ runner.temp }}/portable-output/
+          if-no-files-found: error
+          retention-days: 90
