@@ -401,5 +401,19 @@
     "independent_saved_copy_hash_crc_verified": false,
     "complete_archive": false,
     "anonymous_reviewer_access_verified": false
+  },
+  "latest_evolution_portable_readback_20261207": {
+    "receipt": "docs/deposit/chapter2_amnat_evolution_portable_readback_20261207.json",
+    "source_members": 40,
+    "kit_members": 46,
+    "original_zips": 50,
+    "original_member_crc_reads": 25236,
+    "original_cases": 12544,
+    "both_full_summary_sha256_exact": true,
+    "git_checkout_required": false,
+    "private_library_saved": true,
+    "independent_saved_copy_hash_crc_verified": false,
+    "complete_archive": false,
+    "anonymous_reviewer_access_verified": false
   }
 }
