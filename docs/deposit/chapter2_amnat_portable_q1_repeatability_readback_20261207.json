@@ -1,0 +1,178 @@
+{
+  "schema": "amnat_portable_q1_repeatability_readback_v1",
+  "date_jst": "2026-12-07",
+  "status": "AGGREGATE_AND_MATCHED_ORIGINAL_ENDPOINT_READBACK_PASS_RAW_PRIVATE_ROUTES_PREFLIGHT_ONLY",
+  "verified_head": "940ff74f5afe1036e61f09cbfc910a43ba07e06e",
+  "base": "c702514af4717997b4acc36277deddef148ddce1",
+  "workflow_run": 47748646697,
+  "job_id": 146396143035,
+  "build_receipt": {
+    "bytes": 163290,
+    "members": 56,
+    "private_raw_data_included": false,
+    "q1_original_source_files": 27,
+    "sha256": "6a26bd239f12884b183b568526261cec96ffa4399da17b02cbcf9ed80498978c",
+    "status": "PORTABLE_Q1_REPEATABILITY_KIT_BUILT"
+  },
+  "duplicate_kit_build_byte_identical": true,
+  "aggregate_readback": {
+    "absolute_founder_relative_R1_recomputed": false,
+    "anonymous_reviewer_access_verified": false,
+    "git_checkout_required": false,
+    "kit_members": 56,
+    "new_biological_updates": 0,
+    "numpy_version": "2.3.5",
+    "package_versions": {
+      "numpy": "2.3.5",
+      "psutil": "7.2.2",
+      "scipy": "1.17.1",
+      "threadpoolctl": "3.8.0"
+    },
+    "python": "3.11.18",
+    "raw_trajectories_reverified": 0,
+    "recorded_original_cases_not_reverified": 1088,
+    "rows": [
+      {
+        "D_mean": 0.09612172296330863,
+        "interval95": [
+          0.02201964857215239,
+          0.16860743202546297
+        ],
+        "maximum_abs_difference": 1.3877787807814457e-17,
+        "positive_founders": 8,
+        "setting": "delayed_control",
+        "setting_pass": true
+      },
+      {
+        "D_mean": 0.1924651667465477,
+        "interval95": [
+          0.11075597420349503,
+          0.27558889974580625
+        ],
+        "maximum_abs_difference": 2.7755575615628914e-17,
+        "positive_founders": 8,
+        "setting": "prior_selfing",
+        "setting_pass": true
+      },
+      {
+        "D_mean": 0.16301179218475836,
+        "interval95": [
+          0.047328698844637536,
+          0.27369049484768204
+        ],
+        "maximum_abs_difference": 0,
+        "positive_founders": 7,
+        "setting": "pollen_discount",
+        "setting_pass": true
+      },
+      {
+        "D_mean": 0.04427079114203726,
+        "interval95": [
+          -0.04406478047975595,
+          0.13083733087450233
+        ],
+        "maximum_abs_difference": 4.163336342344337e-17,
+        "positive_founders": 6,
+        "setting": "assurance_cost",
+        "setting_pass": false
+      }
+    ],
+    "status": "AGGREGATE_ARITHMETIC_REPRODUCED_ONLY",
+    "stored_verdict": "fresh_founder_4setting_inconclusive",
+    "submission_ready": false
+  },
+  "matched_readback": {
+    "all_settings_match": true,
+    "anonymous_reviewer_access_verified": false,
+    "central_far_identical": {
+      "assurance_cost": {
+        "A": 66,
+        "I": 20
+      },
+      "delayed_control": {
+        "A": 107,
+        "I": 17
+      },
+      "pollen_discount": {
+        "A": 111,
+        "I": 16
+      },
+      "prior_selfing": {
+        "A": 111,
+        "I": 7
+      }
+    },
+    "comparison": {
+      "exact_leaves": 336,
+      "float_leaves": 120,
+      "max_abs_difference": 0
+    },
+    "git_checkout_required": false,
+    "kit_members": 56,
+    "new_biological_updates": 0,
+    "original_arm_trajectories": 12288,
+    "original_zips": 4,
+    "package_versions": {
+      "numpy": "2.3.5",
+      "psutil": "7.2.2",
+      "scipy": "1.17.1",
+      "threadpoolctl": "3.8.0"
+    },
+    "python": "3.11.18",
+    "source_commit": "92b90059e1039eb6cf62bc0b08924a56173c726e",
+    "source_hashes": {
+      "data/design/model3_ch2_bridge_20260927.json": "0ca971aa9a453ab00a6e36fa9f2a99df3b36a8b13cda1cb48ea420556d3ff18a",
+      "data/design/model3_joint_syndrome_finite_followup_20261004.json": "25532595d6e90c66b51ba4cbff2d27c6bc25c0b58cfa1755da139423172236de",
+      "data/results/model3_joint_syndrome_finite_frozen_20261004.json": "be9d0ea0497b2d47682093899faebf1abbf68d9037eb0d52110f9b7d4560e8c7"
+    },
+    "status": "PORTABLE_MATCHED_AI_ALL_ENDPOINT_STATISTICS_PASS",
+    "submission_ready": false
+  },
+  "source_preflight": {
+    "anonymous_reviewer_access_verified": false,
+    "bridge_source_pins_verified": true,
+    "git_checkout_required": false,
+    "kit_members": 56,
+    "new_biological_updates": 0,
+    "original_bridge_executed": false,
+    "original_raw_q1_executed": false,
+    "package_versions": {
+      "numpy": "2.3.5",
+      "psutil": "7.2.2",
+      "scipy": "1.17.1",
+      "threadpoolctl": "3.8.0"
+    },
+    "python": "3.11.18",
+    "q1_declared_tasks": 1088,
+    "q1_source_manifest_sha256": "e84c11ed68b5c267f5ea530371b056efd60bd148f85d8e2eaa9481a7e06414e0",
+    "status": "PORTABLE_Q1_BRIDGE_SOURCE_PREFLIGHT_PASS",
+    "submission_ready": false
+  },
+  "artifact": {
+    "id": 16029620152,
+    "bytes": 147652,
+    "sha256": "e5c3df7f3599d4f65a2d6a6c02ea0e2b4e738542ceadae36126093b67b9a61b7",
+    "expires_utc": "2027-03-07T04:21:00Z",
+    "private_library_saved": true,
+    "private_library_path": "/amnat-portable-q1-repeatability-20261207.zip",
+    "saved_copy_independent_hash_crc_verified": false
+  },
+  "scope": {
+    "fresh_founder_registered_aggregate_recomputed": true,
+    "fresh_founder_raw_1088_readback_executed_in_this_kit": false,
+    "historical_24576_bridge_readback_executed_in_this_kit": false,
+    "prior_original_private_custody_and_readbacks_separate": true,
+    "matched_12288_endpoint_readback_executed": true,
+    "raw_and_bridge_sources_preflight_passed": true,
+    "local_compute_unavailable_this_turn": true,
+    "private_raw_data_not_uploaded": true,
+    "source_and_package_runtime_versions_verified": true,
+    "not_full_anonymous_deposit": true
+  },
+  "temporary_ci_job_removed": true,
+  "restored_ci_git_blob": "4d37d0d9cfada5312bbb27c5f08e4c5f5f03e722",
+  "new_biological_updates": 0,
+  "submission_ready": false,
+  "external_deposit": false,
+  "anonymous_reviewer_access_verified": false
+}
