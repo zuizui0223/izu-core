@@ -1,0 +1,45 @@
+name: AmNat 7 December revised author-review export
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+    paths:
+      - 'scripts/build_chapter2_amnat_revised_export_20261207.py'
+      - '.github/workflows/build-amnat-revised-author-review.yml'
+permissions:
+  contents: read
+jobs:
+  render:
+    if: github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.head.ref == 'docs/three-paper-claim-ledger-20261207'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          ref: ${{ github.event.pull_request.head.sha }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install author review tools
+        run: |
+          sudo apt-get update -qq
+          sudo DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends fonts-dejavu-core fonts-dejavu-extra poppler-utils
+          python -m pip install 'reportlab>=4.4,<5' 'pypdf>=6.0'
+      - name: Export exact revised source and six unchanged figures
+        run: |
+          python scripts/build_chapter2_amnat_revised_export_20261207.py --out "$RUNNER_TEMP/amnat-revised-review"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: amnat-revised-author-review-only
+          path: |
+            ${{ runner.temp }}/amnat-revised-review/review_files
+            ${{ runner.temp }}/amnat-revised-review/AUTHOR_EXPORT_RECEIPT.json
+          if-no-files-found: error
+          retention-days: 30
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: amnat-revised-page-qa
+          path: ${{ runner.temp }}/amnat-revised-review/author_qa
+          if-no-files-found: warn
+          retention-days: 14
