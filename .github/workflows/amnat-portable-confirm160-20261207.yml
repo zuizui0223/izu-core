@@ -1,0 +1,68 @@
+name: AmNat portable confirm160 readback (temporary)
+on:
+  pull_request:
+    branches: [main]
+jobs:
+  readback:
+    if: github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'archive/amnat-portable-confirm160-20261207'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    permissions:
+      contents: read
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build source-only portable kit twice
+        run: |
+          set -eu
+          mkdir "$RUNNER_TEMP/confirm-output"
+          python -m scripts.build_amnat_portable_confirm160_20261207 --out "$RUNNER_TEMP/confirm-output/amnat-portable-confirm160-20261207.zip" | tee "$RUNNER_TEMP/confirm-output/build.json"
+          python -m scripts.build_amnat_portable_confirm160_20261207 --out "$RUNNER_TEMP/confirm-repeat.zip"
+          cmp "$RUNNER_TEMP/confirm-output/amnat-portable-confirm160-20261207.zip" "$RUNNER_TEMP/confirm-repeat.zip"
+      - name: Retrieve 33 already-preserved original Actions ZIPs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          mkdir "$RUNNER_TEMP/confirm-originals"
+          python - <<'PY'
+          import concurrent.futures,hashlib,json,os,pathlib,subprocess
+          p=pathlib.Path(os.environ["RUNNER_TEMP"])/"confirm-originals"
+          rows=json.load(open("docs/deposit/chapter2_confirm160_original_actions_preservation_20261202.json"))["source_actions_artifacts"]
+          def fetch(r):
+              dest=p/r["name"]
+              with dest.open("xb") as f:
+                  subprocess.run(["gh","api",f"repos/{os.environ['GITHUB_REPOSITORY']}/actions/artifacts/{r['id']}/zip"],stdout=f,check=True)
+              with dest.open("rb") as f:
+                  assert dest.stat().st_size==r["bytes"] and hashlib.file_digest(f,"sha256").hexdigest()==r["sha256"],dest.name
+              print("verified "+dest.name,flush=True)
+          with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+              list(pool.map(fetch,rows))
+          PY
+      - name: Isolated original genotype endpoint reaggregation
+        run: |
+          set -eu
+          mkdir "$RUNNER_TEMP/confirm-kit"
+          python -m zipfile -e "$RUNNER_TEMP/confirm-output/amnat-portable-confirm160-20261207.zip" "$RUNNER_TEMP/confirm-kit"
+          python -m venv "$RUNNER_TEMP/confirm-venv"
+          "$RUNNER_TEMP/confirm-venv/bin/python" -m pip install -r "$RUNNER_TEMP/confirm-kit/requirements.txt"
+          "$RUNNER_TEMP/confirm-venv/bin/python" -m pip check
+          cd "$RUNNER_TEMP/confirm-kit"
+          test ! -e .git
+          "$RUNNER_TEMP/confirm-venv/bin/python" -B verify.py --archives "$RUNNER_TEMP/confirm-originals" --out "$RUNNER_TEMP/confirm-output/RECEIPT.json" --jobs 4
+          "$RUNNER_TEMP/confirm-venv/bin/python" -m pip freeze --all > "$RUNNER_TEMP/confirm-output/environment.txt"
+      - name: Retain source-only kit and compact receipts
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: amnat-portable-confirm160-20261207
+          path: ${{ runner.temp }}/confirm-output/
+          if-no-files-found: error
+          retention-days: 90
