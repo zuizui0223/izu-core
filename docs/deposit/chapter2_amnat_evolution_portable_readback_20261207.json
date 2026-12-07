@@ -1,0 +1,106 @@
+{
+  "schema": "amnat_portable_historical_evolution_receipt_v1",
+  "date_jst": "2026-12-07",
+  "status": "PASS_PORTABLE_BOTH_HISTORICAL_SUMMARIES_EXACT",
+  "source_head": "d8d6f5b76b67f41ec6973918631c434d25a8c70c",
+  "workflow_run": 47730406394,
+  "job_id": 146338238607,
+  "build": {
+    "members": 46,
+    "new_biological_updates": 0,
+    "source_counts": {
+      "assurance_generality": 19,
+      "confirmatory": 21
+    },
+    "source_members": 40,
+    "status": "EVOLUTION_PORTABLE_SOURCE_KIT_BUILT",
+    "zip_bytes": 93716,
+    "zip_sha256": "e7a6badceca5bae84c763052f4ff03f4a2ab488d7b8f0059ce1524e3df762cb0"
+  },
+  "duplicate_build_byte_identical": true,
+  "readback": {
+    "anonymous_reviewer_access_verified": false,
+    "campaigns": {
+      "assurance_generality": {
+        "adjudication": "all_four_confirmed",
+        "cases": 8448,
+        "exact_bytes": true,
+        "figure2": [
+          {
+            "bootstrap95": [
+              -0.3304668622606291,
+              -0.3073469098015144
+            ],
+            "mean": -0.31934810946086467,
+            "setting": "delayed_control"
+          },
+          {
+            "bootstrap95": [
+              -0.3406965934607362,
+              -0.32230020599675213
+            ],
+            "mean": -0.331631067600059,
+            "setting": "prior_selfing"
+          },
+          {
+            "bootstrap95": [
+              -0.3445588798205342,
+              -0.32454156231730724
+            ],
+            "mean": -0.3347342602636082,
+            "setting": "pollen_discount"
+          },
+          {
+            "bootstrap95": [
+              -0.3257255666098675,
+              -0.3031553073824159
+            ],
+            "mean": -0.3145668892391059,
+            "setting": "assurance_cost"
+          }
+        ],
+        "shards": 32,
+        "summary_sha256": "d8812507a78264351f72326311f88625a9e01b4ea91c1ec922f8061daf777055"
+      },
+      "confirmatory": {
+        "adjudication": "confirmed",
+        "cases": 4096,
+        "exact_bytes": true,
+        "shards": 16,
+        "summary_sha256": "1951af2f2d5a8be883eae514aa84dce7d6a40407201c9a8cce501d4502773900"
+      }
+    },
+    "cases": 12544,
+    "fresh_full_case_source_audit": false,
+    "git_required_for_readback": false,
+    "historical_bootstrap_recomputed": true,
+    "new_biological_updates": 0,
+    "original_inner_sha256": "ed44adff9ae3833d2257d690f9b7654f0e54b4904751a3b96163d190613f78f8",
+    "original_outer_sha256": "a1cb9c780cec8ea61e60b76a42a36a22ba304fa85fdb5fc4249856c7cf7f0ec6",
+    "original_zip_members_crc_read": 25236,
+    "original_zips": 50,
+    "packages": {
+      "numpy": "2.4.6",
+      "psutil": "7.0.0",
+      "scipy": "1.17.0",
+      "threadpoolctl": "3.6.0"
+    },
+    "python": "3.11.18",
+    "source_kit_members": 46,
+    "status": "PASS_PORTABLE_EVOLUTION_BOTH_FULL_SUMMARIES_EXACT",
+    "submission_ready": false
+  },
+  "artifact": {
+    "id": 16020244882,
+    "bytes": 90186,
+    "sha256": "c623b94805308ed9a81e52ffd495d4d2d013b20df741a9a358eaae059a37011b",
+    "library_saved": true,
+    "library_path": "/amnat-evolution-portable-author-20261207.zip",
+    "saved_copy_independent_hash_crc_verified": false
+  },
+  "scope": "Static historical Python import closures and exact designs in two distinct source trees. Both full historical summaries and the original bootstrap are reproduced outside any checkout in the recorded fresh environment. No new biological updates or separate fresh full case/source audit. No original raw ZIP uploaded. Historical journal-route strings are preserved evidence, not current publication decisions. Identifying author provenance remains.",
+  "temporary_workflow_removed": true,
+  "external_deposit": false,
+  "anonymous_reviewer_access_verified": false,
+  "submission_ready": false
+}
