@@ -1,0 +1,69 @@
+name: AmNat portable confirm160 readback (temporary)
+on:
+  pull_request:
+    branches: [main]
+jobs:
+  portable:
+    if: github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'archive/amnat-confirm160-portable-20261207'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    permissions:
+      contents: read
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build exact source kit
+        run: |
+          set -eu
+          mkdir -p "$RUNNER_TEMP/portable-output"
+          python -m scripts.build_amnat_confirm160_portable_20261207 --out "$RUNNER_TEMP/portable-output/amnat-confirm160-portable-20261207.zip" | tee "$RUNNER_TEMP/portable-output/build.json"
+          python -m scripts.build_amnat_confirm160_portable_20261207 --out "$RUNNER_TEMP/repeat.zip"
+          cmp "$RUNNER_TEMP/repeat.zip" "$RUNNER_TEMP/portable-output/amnat-confirm160-portable-20261207.zip"
+      - name: Read exact existing original Actions ZIPs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          mkdir "$RUNNER_TEMP/confirm160-originals"
+          python - <<'PY'
+          import concurrent.futures, hashlib, json, os, subprocess
+          from pathlib import Path
+          rows=json.loads(Path("docs/deposit/chapter2_confirm160_original_actions_preservation_20261202.json").read_bytes())["source_actions_artifacts"]
+          dest=Path(os.environ["RUNNER_TEMP"])/"confirm160-originals"
+          repo=os.environ["GITHUB_REPOSITORY"]
+          def fetch(r):
+              p=dest/r["name"]
+              with p.open("xb") as f:
+                  subprocess.run(["gh","api",f"repos/{repo}/actions/artifacts/{r['id']}/zip"],stdout=f,check=True)
+              with p.open("rb") as f: digest=hashlib.file_digest(f,"sha256").hexdigest()
+              if p.stat().st_size!=r["bytes"] or digest!=r["sha256"]:raise ValueError("original mismatch "+p.name)
+              print("original authenticated:",p.name,flush=True)
+          with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+              list(pool.map(fetch,rows))
+          PY
+      - name: Run exact archived endpoint reader outside any checkout
+        run: |
+          set -eu
+          mkdir "$RUNNER_TEMP/kit"
+          python -m zipfile -e "$RUNNER_TEMP/portable-output/amnat-confirm160-portable-20261207.zip" "$RUNNER_TEMP/kit"
+          python -m venv "$RUNNER_TEMP/venv"
+          "$RUNNER_TEMP/venv/bin/python" -m pip install -r "$RUNNER_TEMP/kit/requirements.txt"
+          "$RUNNER_TEMP/venv/bin/python" -m pip check
+          cd "$RUNNER_TEMP/kit"
+          test ! -e .git
+          "$RUNNER_TEMP/venv/bin/python" -B verify.py --actions "$RUNNER_TEMP/confirm160-originals" --out "$RUNNER_TEMP/results"
+          cp "$RUNNER_TEMP/results/PORTABLE_RECEIPT.json" "$RUNNER_TEMP/portable-output/"
+      - name: Retain only source code and compact receipt
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: amnat-confirm160-portable-author-20261207
+          path: ${{ runner.temp }}/portable-output/
+          if-no-files-found: error
+          retention-days: 90
