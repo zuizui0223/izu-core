@@ -72,6 +72,17 @@ def check():
     total=0
     for name,row in k.items():
         require(row["name"]==name,"kit key mismatch")
+        rb=(ROOT/safe(row["receipt_path"])).read_bytes()
+        require(hashlib.sha1(f"blob {len(rb)}\0".encode()+rb).hexdigest()==row["receipt_git_blob"],
+            "historical receipt identity "+name)
+        prior=json.loads(rb);b=prior["build_receipt"];artifact=prior["artifact"]
+        runtime=prior.get("readback_receipt",prior.get("source_preflight"))
+        require(b.get("zip_bytes",b.get("bytes"))==row["bytes"] and
+            b.get("zip_sha256",b.get("sha256"))==row["sha256"] and b["members"]==row["members"] and
+            artifact["id"]==row["original_wrapper_id"] and artifact["sha256"]==row["original_wrapper_sha256"]
+            and artifact["bytes"]==row["original_wrapper_bytes"] and
+            runtime["python"]==row["python"] and runtime["package_versions"]==row["packages"],
+            "historical receipt/kit crosswalk "+name)
         total+=verify_inner((ROOT/safe(row["path"])).read_bytes(),row)
     require(total==173,"inner member total")
     require(set(m["routes"])=={"compact","evolution","confirm160","confirm160-parts","q1-aggregate",
@@ -81,7 +92,8 @@ def check():
 
 def run(m,task,python,input_path,out,jobs):
     route=m["routes"][task];row=m["kits"][route["kit"]]
-    python=python.resolve(strict=True)
+    # Keep the venv executable path; resolving its symlink selects the base interpreter.
+    python=python.absolute()
     out=out.resolve()
     require(python.is_file() and not out.exists() and ROOT not in (out,*out.parents),"fresh external output")
     if route["argument"] is None:require(input_path is None,"preflight takes no input")
