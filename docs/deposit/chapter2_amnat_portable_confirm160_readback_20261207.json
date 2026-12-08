@@ -1,0 +1,188 @@
+{
+  "schema": "amnat_portable_original_readback_execution_receipt_v1",
+  "date_jst": "2026-12-07",
+  "status": "PORTABLE_CONFIRM160_ALL_ORIGINAL_GENOTYPE_ENDPOINTS_PASS",
+  "verified_head": "ea6cc7e2dbf15ae29ceece3d4b0f8024fd554225",
+  "source_main": "c702514af4717997b4acc36277deddef148ddce1",
+  "workflow_run": 47736747624,
+  "job_id": 146358449346,
+  "build_receipt": {
+    "bytes": 45409,
+    "frozen_provenance_files": 11,
+    "members": 17,
+    "original_data_included": false,
+    "sha256": "7b144daeda7686af2fbb56334cd35e8ebe86d6afafdac9c6bbf1b9f928a30f4a",
+    "status": "PORTABLE_CONFIRM160_KIT_BUILT"
+  },
+  "duplicate_zip_build_byte_identical": true,
+  "readback_receipt": {
+    "all_annual_upper_lower_and_registered_inputs_match": true,
+    "anonymous_reviewer_access_verified": false,
+    "arms": {
+      "evolving_B4p5": {
+        "alive": 25118,
+        "alive_accessible": 9245,
+        "extinction_first": 337,
+        "genetic_first": 16018
+      },
+      "evolving_B8": {
+        "alive": 25600,
+        "alive_accessible": 9600,
+        "extinction_first": 0,
+        "genetic_first": 16000
+      },
+      "fixed_B4p5": {
+        "alive": 1385,
+        "alive_accessible": 140,
+        "extinction_first": 12564,
+        "genetic_first": 12896
+      },
+      "fixed_B8": {
+        "alive": 25600,
+        "alive_accessible": 11732,
+        "extinction_first": 0,
+        "genetic_first": 13868
+      }
+    },
+    "crossings": 25600,
+    "epsilon_counts": [
+      {
+        "epsilon": 0,
+        "evolving": 16000,
+        "fixed": 13868
+      },
+      {
+        "epsilon": 0.005,
+        "evolving": 14662,
+        "fixed": 12461
+      },
+      {
+        "epsilon": 0.01,
+        "evolving": 13047,
+        "fixed": 10877
+      },
+      {
+        "epsilon": 0.02,
+        "evolving": 11589,
+        "fixed": 9457
+      },
+      {
+        "epsilon": 0.05,
+        "evolving": 11393,
+        "fixed": 9257
+      }
+    ],
+    "full_pedigree_origin_rng_audit_repeated": false,
+    "git_checkout_required": false,
+    "historical_summary_sha256": "6a1ede3caa62a13f1c3be8b38c66d5d6985000f2f0a4369a6f1f89c7c8bb91c6",
+    "kit_members": 17,
+    "new_biological_updates": 0,
+    "original_actions_bytes": 1603755584,
+    "original_actions_zips": 33,
+    "package_versions": {
+      "numpy": "2.2.6",
+      "scipy": "1.15.3"
+    },
+    "primary": {
+      "both_exceed_margin": false,
+      "endpoints": [
+        {
+          "classification": "positive",
+          "estimate": 0.08328125,
+          "exceeds_positive_margin": false,
+          "interval": [
+            0.06693910160566967,
+            0.09962339839433033
+          ],
+          "name": "genetic_loss",
+          "variance": 0.0000521573534011838,
+          "within_equivalence_band": true
+        },
+        {
+          "classification": "positive",
+          "estimate": 0.9270703125,
+          "exceeds_positive_margin": true,
+          "interval": [
+            0.9204959170569141,
+            0.933644707943086
+          ],
+          "name": "survival_interaction",
+          "variance": 0.000008441291391849066,
+          "within_equivalence_band": false
+        }
+      ],
+      "joint_positive": true
+    },
+    "python": "3.12.16",
+    "release_outer_zip_retrieved": false,
+    "saved_states": 6553600,
+    "snapshot_files": 153600,
+    "source_files": {
+      "docs/protocols/CHAPTER2_CONFIRM160_EXECUTION_20261019.json": "d8c42c0edd67e8b7d6547090c8cfe05f89bc116b9bb31d5ad971c4d48ad50ab3",
+      "scripts/chapter2_q3_balanced_assurance_founders_20261018.py": "e3522e629e3b94f49e0095fe5702e44a68f0b3e50e85c11cd2641a20d5625c08",
+      "scripts/model3_island/__init__.py": "f7e55e36abb6fbc720e3413505a2a2ea8ff784e9e5715fb097058a1b24956b16",
+      "scripts/model3_island/history.py": "28d22c7fde81d9be6a604fa9dd4cb6b48d78d388d4db85f798a935cf81415488",
+      "scripts/model3_island/population.py": "c959d18816da6666dbfb4e91bd9582c94af5453b25498d033f5747305b05fe0f",
+      "scripts/model3_island/randomness.py": "63522ae3c5ff8e11f114b5649a989945fa4ba2480fdca0f74857601b0e4b211f",
+      "scripts/model3_island/reproduction.py": "885957edb8a165ee8528781ed1d2574c44143c608496b505f9663cbfac2c4081",
+      "scripts/model3_island/types.py": "a572e1e7f4fded181585871a63582b16f40292bd07b13e8efc9d6b6234eb21c5",
+      "scripts/q3_joint_inference_20261019.py": "f6322a715d6353fb6816e3dde64e68f8345323539cd973a077c36cd314649183",
+      "scripts/q3_native_runner_20261019.py": "f31b0b9baa8762135bc41ed6e636edf998ba413012de0eb2278b559f488cbe92",
+      "scripts/q3_production160_20261019.py": "6e2a4f5b5ed238ed83a19f2edfcff9021b246ef11095230d3123c4e9812a33a1"
+    },
+    "status": "PORTABLE_CONFIRM160_ALL_ORIGINAL_GENOTYPE_ENDPOINTS_PASS",
+    "submission_ready": false,
+    "unique_updates_in_original": 6400000,
+    "zip_members_crc_read": 153761
+  },
+  "artifact": {
+    "id": 16023674564,
+    "bytes": 46461,
+    "sha256": "89c1d46a8bac4295e59bce550dd07f7714809426b91ca12c93fd4c8fb16d3a20",
+    "expires_utc": "2027-03-07T02:36:28Z",
+    "private_library_saved": true,
+    "private_library_path": "/amnat-portable-confirm160-20261207.zip",
+    "saved_copy_independent_hash_crc_verified": false
+  },
+  "ci_diagnosis": {
+    "run": 47736747519,
+    "conclusion": "failure",
+    "failed_tests": [
+      {
+        "job": "tests (3.12)",
+        "id": 146358448889,
+        "failed_tests": [
+          "tests/test_workflow_trigger_policy.py::test_pull_request_signal_is_limited_to_current_ci_surfaces - AssertionError: ('amnat-portable-confirm160-20261207.yml', {'pull_request'})"
+        ]
+      },
+      {
+        "job": "tests (3.11)",
+        "id": 146358449112,
+        "failed_tests": [
+          "tests/test_workflow_trigger_policy.py::test_pull_request_signal_is_limited_to_current_ci_surfaces - AssertionError: ('amnat-portable-confirm160-20261207.yml', {'pull_request'})"
+        ]
+      },
+      {
+        "job": "tests (3.10)",
+        "id": 146358449226,
+        "failed_tests": [
+          "tests/test_workflow_trigger_policy.py::test_pull_request_signal_is_limited_to_current_ci_surfaces - AssertionError: ('amnat-portable-confirm160-20261207.yml', {'pull_request'})"
+        ]
+      }
+    ],
+    "reason": "Temporary pull_request workflow not permitted by existing trigger policy; dedicated original genotype readback succeeded. Remove temporary workflow without changing tests or production workflow."
+  },
+  "scope": {
+    "original_data_external": true,
+    "original_actions_zip_route_verified": true,
+    "eight_part_author_bundle_adapter_not_executed_in_this_run": true,
+    "original_release_outer_zip_not_retrieved": true,
+    "full_origin_pedigree_rng_audit_not_repeated": true,
+    "registered_effects_reproduced": true
+  },
+  "temporary_workflow_removed_in_final_commit": true,
+  "new_biological_updates": 0,
+  "external_deposit": false,
+  "anonymous_reviewer_access_verified": false,
+  "submission_ready": false
+}
