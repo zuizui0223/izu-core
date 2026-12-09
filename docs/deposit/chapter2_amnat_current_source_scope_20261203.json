@@ -401,5 +401,22 @@
     "independent_saved_copy_hash_crc_verified": false,
     "complete_archive": false,
     "anonymous_reviewer_access_verified": false
+  },
+  "latest_unified_author_reproduction_20261209": {
+    "receipt": "docs/deposit/chapter2_amnat_unified_author_reproduction_20261208.json",
+    "source_suite_bytes": 967242,
+    "source_kits": 4,
+    "inner_members": 173,
+    "routes": 9,
+    "dispatcher_routes_passed": [
+      "q1-aggregate",
+      "q1-preflight"
+    ],
+    "previous_large_readbacks_reused": true,
+    "private_saved_copies_sha_crc_verified": 6,
+    "private_saved_copies_bytes": 2897411,
+    "complete_archive": false,
+    "anonymous_reviewer_access_verified": false,
+    "submission_ready": false
   }
 }
