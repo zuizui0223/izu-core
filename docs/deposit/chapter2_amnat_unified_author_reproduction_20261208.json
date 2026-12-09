@@ -1,0 +1,170 @@
+{
+  "schema": "amnat_unified_author_suite_execution_v1",
+  "date_jst": "2026-12-09",
+  "status": "PASS_UNIFIED_AUTHOR_SUITE_AND_SIX_SAVED_COPY_READBACKS",
+  "verified_head": "615817789a36e5216607c75487835feea6dc8ffb",
+  "base": "542980be6bbe1b128f77b08c8cac10f6159e1303",
+  "run": 48028867232,
+  "job": 147348408383,
+  "ordinary_ci": "success",
+  "scientific_gate": {
+    "run": 48028867245,
+    "conclusion": "success"
+  },
+  "build_receipt": {
+    "bytes": 967242,
+    "inner_members": 173,
+    "kits": 4,
+    "members": 11,
+    "original_raw_data_included": false,
+    "routes": 9,
+    "sha256": "1693ec8b27c42ef38fb64668e8e95f9801a24c17c340eef17887cf7e885bdb58",
+    "status": "UNIFIED_AUTHOR_SUITE_BUILT"
+  },
+  "duplicate_build_byte_identical": true,
+  "integrity_receipt": {
+    "inner_members": 173,
+    "kits": 4,
+    "new_biological_updates": 0,
+    "no_route_executed_by_check": true,
+    "prior_receipts_verified": 4,
+    "routes": 9,
+    "status": "UNIFIED_SOURCE_KITS_INTEGRITY_PASS",
+    "submission_ready": false
+  },
+  "dispatcher_receipts": [
+    {
+      "child_receipt_sha256": "80004c8696e1ce59740b0924a022cfa1b4d7fb238cf6b30b25efcb7d5bf3da53",
+      "child_status": "AGGREGATE_ARITHMETIC_REPRODUCED_ONLY",
+      "kit_sha256": "6a26bd239f12884b183b568526261cec96ffa4399da17b02cbcf9ed80498978c",
+      "new_biological_updates": 0,
+      "route": "q1-aggregate",
+      "runtime": {
+        "packages": {
+          "numpy": "2.3.5",
+          "psutil": "7.2.2",
+          "scipy": "1.17.1",
+          "threadpoolctl": "3.8.0"
+        },
+        "python": "3.11.18"
+      },
+      "status": "UNIFIED_ROUTE_PASS",
+      "submission_ready": false
+    },
+    {
+      "child_receipt_sha256": "af26ce5243f97aa8c88aae7d5998000ce4ef6b691606ef4680b97d07e883f0ca",
+      "child_status": "PORTABLE_Q1_BRIDGE_SOURCE_PREFLIGHT_PASS",
+      "kit_sha256": "6a26bd239f12884b183b568526261cec96ffa4399da17b02cbcf9ed80498978c",
+      "new_biological_updates": 0,
+      "route": "q1-preflight",
+      "runtime": {
+        "packages": {
+          "numpy": "2.3.5",
+          "psutil": "7.2.2",
+          "scipy": "1.17.1",
+          "threadpoolctl": "3.8.0"
+        },
+        "python": "3.11.18"
+      },
+      "status": "UNIFIED_ROUTE_PASS",
+      "submission_ready": false
+    }
+  ],
+  "artifact": {
+    "id": 16154015462,
+    "bytes": 974564,
+    "sha256": "79e1dfa349d6ddb21adf20b74806ff5e8772df23d8be06b7ac9ef7a49eccb622",
+    "expires_utc": "2027-03-08T09:23:15Z",
+    "library_saved": true,
+    "standalone_inner_library_saved": true
+  },
+  "private_library_readback": {
+    "date_jst": "2026-12-09",
+    "copies": 6,
+    "bytes": 2897411,
+    "immediate_crc_members": 37,
+    "inner_crc_members": 184,
+    "all_size_sha256_crc_pass": true,
+    "files": [
+      {
+        "name": "amnat-unified-author-reproduction-artifact-20261208.zip",
+        "bytes": 974564,
+        "sha256": "79e1dfa349d6ddb21adf20b74806ff5e8772df23d8be06b7ac9ef7a49eccb622",
+        "crc_members": 8,
+        "inner_bytes": 967242,
+        "inner_sha256": "1693ec8b27c42ef38fb64668e8e95f9801a24c17c340eef17887cf7e885bdb58",
+        "inner_crc_members": 11,
+        "actual_private_copy_readback": true
+      },
+      {
+        "name": "amnat-portable-evolution-20261207.zip",
+        "bytes": 138526,
+        "sha256": "a4402bdc1f03a73039ba166d94edccddbb7e757538222efb4be34b735bd73507",
+        "crc_members": 4,
+        "inner_bytes": 145180,
+        "inner_sha256": "b26f2708f0693db73a41eb592edd9a33623124b4a1f8ec6fb19ae3e33123d4a6",
+        "inner_crc_members": 64,
+        "actual_private_copy_readback": true
+      },
+      {
+        "name": "amnat-portable-confirm160-20261207.zip",
+        "bytes": 46461,
+        "sha256": "89c1d46a8bac4295e59bce550dd07f7714809426b91ca12c93fd4c8fb16d3a20",
+        "crc_members": 4,
+        "inner_bytes": 45409,
+        "inner_sha256": "7b144daeda7686af2fbb56334cd35e8ebe86d6afafdac9c6bbf1b9f928a30f4a",
+        "inner_crc_members": 17,
+        "actual_private_copy_readback": true
+      },
+      {
+        "name": "amnat-portable-q1-repeatability-20261207.zip",
+        "bytes": 147652,
+        "sha256": "e5c3df7f3599d4f65a2d6a6c02ea0e2b4e738542ceadae36126093b67b9a61b7",
+        "crc_members": 6,
+        "inner_bytes": 163290,
+        "inner_sha256": "6a26bd239f12884b183b568526261cec96ffa4399da17b02cbcf9ed80498978c",
+        "inner_crc_members": 56,
+        "actual_private_copy_readback": true
+      },
+      {
+        "name": "amnat-portable-author-readback-20261207.zip",
+        "bytes": 622966,
+        "sha256": "0cd4bf74f9cf8dce15a548115cca4d409e58848657afb809c723c484216f40f1",
+        "crc_members": 4,
+        "inner_bytes": 623948,
+        "inner_sha256": "84e22d467b4bf4e256d6d7b0c28ce0269998b1b1cbf681a3571a3b9e3f1a98fe",
+        "inner_crc_members": 36,
+        "actual_private_copy_readback": true
+      },
+      {
+        "name": "amnat-unified-author-reproduction-20261208.zip",
+        "bytes": 967242,
+        "sha256": "1693ec8b27c42ef38fb64668e8e95f9801a24c17c340eef17887cf7e885bdb58",
+        "crc_members": 11,
+        "actual_private_copy_readback": true
+      }
+    ]
+  },
+  "previous_failure": {
+    "run": 47977030798,
+    "job": 147176832285,
+    "reason": "Resolving virtualenv executable symlink selected base interpreter; package metadata probe failed. Added temporary CI job also violated existing CI job topology tests.",
+    "repair": "Preserve executable path with absolute(); verify historical receipt crosswalk; use existing 3.11 CI matrix only, then restore exact original CI blob. No gate or model changes."
+  },
+  "restored_ci_git_blob": "4d37d0d9cfada5312bbb27c5f08e4c5f5f03e722",
+  "scope": {
+    "all_four_previously_executed_kits_retained_byte_identically": true,
+    "all_173_inner_members_checked": true,
+    "nine_routes_registered": true,
+    "two_routes_exercised_through_dispatcher": true,
+    "raw_q1_and_bridge_portable_execution_pending": true,
+    "confirm160_alternate_eight_part_adapter_pending": true,
+    "prior_large_readbacks_not_repeated": true,
+    "original_private_raw_data_not_uploaded": true,
+    "remaining_supplementary_dependencies": true,
+    "anonymous_access_verified": false
+  },
+  "new_biological_updates": 0,
+  "external_deposit": false,
+  "submission_ready": false
+}

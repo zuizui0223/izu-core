@@ -12,9 +12,6 @@ concurrency:
 jobs:
   tests:
     runs-on: ubuntu-latest
-    permissions:
-      contents: read
-      actions: read
     strategy:
       fail-fast: false
       matrix:
@@ -49,69 +46,6 @@ jobs:
         with:
           name: amnat-author-review-current
           path: amnat-review-current/
-          if-no-files-found: error
-          retention-days: 90
-      - name: Retrieve four exact existing source-only kit wrappers
-        if: >-
-          github.event_name == 'pull_request' &&
-          github.event.pull_request.head.repo.full_name == github.repository &&
-          github.head_ref == 'archive/amnat-unified-reproduction-20261208' &&
-          matrix.python-version == '3.11'
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          set -euo pipefail
-          mkdir "$RUNNER_TEMP/suite-wrappers" "$RUNNER_TEMP/suite-output"
-          for item in compact:16011684601 evolution:16023708809 confirm160:16023674564 q1-repeatability:16029620152; do
-            name=${item%:*}
-            id=${item#*:}
-            gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > "$RUNNER_TEMP/suite-wrappers/$name.zip"
-          done
-      - name: Assemble exact previously executed kits twice
-        if: >-
-          github.event_name == 'pull_request' &&
-          github.event.pull_request.head.repo.full_name == github.repository &&
-          github.head_ref == 'archive/amnat-unified-reproduction-20261208' &&
-          matrix.python-version == '3.11'
-        run: |
-          set -euo pipefail
-          python -m scripts.build_amnat_unified_author_reproduction_20261208 --wrappers "$RUNNER_TEMP/suite-wrappers" --out "$RUNNER_TEMP/suite-output/amnat-unified-author-reproduction-20261208.zip" | tee "$RUNNER_TEMP/suite-output/build.json"
-          python -m scripts.build_amnat_unified_author_reproduction_20261208 --wrappers "$RUNNER_TEMP/suite-wrappers" --out "$RUNNER_TEMP/suite-repeat.zip"
-          cmp "$RUNNER_TEMP/suite-output/amnat-unified-author-reproduction-20261208.zip" "$RUNNER_TEMP/suite-repeat.zip"
-      - name: Verify suite and exercise actual dispatcher in isolated environment
-        if: >-
-          github.event_name == 'pull_request' &&
-          github.event.pull_request.head.repo.full_name == github.repository &&
-          github.head_ref == 'archive/amnat-unified-reproduction-20261208' &&
-          matrix.python-version == '3.11'
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          set -euo pipefail
-          mkdir "$RUNNER_TEMP/suite"
-          python -m zipfile -e "$RUNNER_TEMP/suite-output/amnat-unified-author-reproduction-20261208.zip" "$RUNNER_TEMP/suite"
-          cd "$RUNNER_TEMP/suite"
-          python -B run.py --check | tee "$RUNNER_TEMP/suite-output/check.json"
-          python -B run.py --plan > "$RUNNER_TEMP/suite-output/plan.json"
-          python -B run.py --requirements q1-repeatability > "$RUNNER_TEMP/suite-q1-requirements.txt"
-          python -m venv "$RUNNER_TEMP/suite-venv"
-          "$RUNNER_TEMP/suite-venv/bin/python" -m pip install -r "$RUNNER_TEMP/suite-q1-requirements.txt"
-          "$RUNNER_TEMP/suite-venv/bin/python" -m pip check
-          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/12026417015/zip" > "$RUNNER_TEMP/suite-original-aggregate.zip"
-          python -B run.py --task q1-aggregate --python "$RUNNER_TEMP/suite-venv/bin/python" --input "$RUNNER_TEMP/suite-original-aggregate.zip" --out "$RUNNER_TEMP/suite-aggregate" | tee "$RUNNER_TEMP/suite-output/dispatch.json"
-          cp "$RUNNER_TEMP/suite-aggregate/receipt.json" "$RUNNER_TEMP/suite-output/aggregate-receipt.json"
-          python -B run.py --task q1-preflight --python "$RUNNER_TEMP/suite-venv/bin/python" --out "$RUNNER_TEMP/suite-preflight" | tee "$RUNNER_TEMP/suite-output/preflight-dispatch.json"
-          cp "$RUNNER_TEMP/suite-preflight/receipt.json" "$RUNNER_TEMP/suite-output/preflight-receipt.json"
-      - name: Retain only source suite and compact receipts
-        if: >-
-          github.event_name == 'pull_request' &&
-          github.event.pull_request.head.repo.full_name == github.repository &&
-          github.head_ref == 'archive/amnat-unified-reproduction-20261208' &&
-          matrix.python-version == '3.11'
-        uses: actions/upload-artifact@v4
-        with:
-          name: amnat-unified-author-reproduction-20261208
-          path: ${{ runner.temp }}/suite-output/
           if-no-files-found: error
           retention-days: 90
       - name: Run pytest
