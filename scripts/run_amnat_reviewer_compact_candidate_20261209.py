@@ -39,6 +39,12 @@ def compare(a,b,path="",stats=None):
         require(type(a) in (int,float) and math.isfinite(a) and abs(a-b)<=1e-12,
                 "numerical mismatch "+path)
         stats["float_leaves"]+=1;stats["max_abs_difference"]=max(stats["max_abs_difference"],abs(a-b))
+    elif type(b) is int:
+        # JSON 8 and 8.0 encode the same exact numeric value. Preserve strict
+        # integer equality, never accept boolean coercion or a tolerance here.
+        require(type(a) in (int,float) and a==b,"integer value "+path)
+        if type(a) is float:stats.setdefault("exact_numeric_representation_only",[]).append(path)
+        stats["exact_leaves"]+=1
     else:
         require(type(a) is type(b) and a==b,"value "+path);stats["exact_leaves"]+=1
     return stats
@@ -187,7 +193,15 @@ def run(out):
         "figure4_matched":matched,"figure4_prediction":pred,
         "figure5":confirm_result,"figure6":transfer_result}
     # The historical inference scope text is retained; all displayed counts and estimates must agree.
-    stats=compare(actual,ref)
+    # Diagnose every display before failing; all scientific checks remain mandatory.
+    require(actual.keys()==ref.keys(),"display reference inventory")
+    stats={"exact_leaves":0,"float_leaves":0,"max_abs_difference":0.,
+           "exact_numeric_representation_only":[]}
+    errors=[]
+    for k in ref:
+        try:compare(actual[k],ref[k],"/"+k,stats)
+        except ValueError as exc:errors.append(str(exc))
+    require(not errors,"display reference mismatch: "+"; ".join(errors))
     receipt={"status":"PASS_ALL_SIX_MAIN_DISPLAY_COMPACT_READBACKS","files_verified":n,
         "comparison":stats,"main_generality_cases":8192,"structural_comparisons":128,
         "paired_onset_paths":64,"common_cohort_paths":256,"matched_arm_endpoints":12288,
