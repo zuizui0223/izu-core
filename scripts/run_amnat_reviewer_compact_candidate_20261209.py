@@ -146,20 +146,20 @@ def transfer():
     require(len(c)==len(cohorts)==64 and len(groups)==320,"transfer inventory")
     lookup={}
     for g in groups:
-        k=tuple(g["key"]);require(k[:4] in c and k not in lookup and k[4] in range(5),"transfer group")
+        k=tuple(g["key"]);require(len(k)==6 and k[:4] in c and k not in lookup and k[4] in range(5) and k[5]==.5,"transfer group and original fixed future cost")
         values=g["assay_changes_by_repeat"]
         require(len(values)==32 and sum(x is not None for x in values)==g["occupied"],"transfer occupancy")
         require(all(x is None or isinstance(x,(float,int)) and math.isfinite(x) for x in values),"assay values")
         require(type(g["initial_I_support"]) is bool,"initial support")
         lookup[k]=g
-    require(set(lookup)=={k+(d,) for k in c for d in range(5)},"all destinations")
+    require(set(lookup)=={k+(d,.5) for k in c for d in range(5)},"all destinations")
     entry={}
     tables=[]
     for policy in POLICIES:
         keys=[k for k in c if k[2]==policy];require(len(keys)==32,"32 cohorts per policy")
-        for k in keys:require(len({lookup[k+(d,)]["initial_I_support"] for d in range(5)})==1,"entry support invariant")
+        for k in keys:require(len({lookup[k+(d,.5)]["initial_I_support"] for d in range(5)})==1,"entry support invariant")
         entry[policy]={"polymI":sum(c[k][1]>1 for k in keys),
-            "polymA":sum(c[k][2]>1 for k in keys),"supportI":sum(lookup[k+(0,)]["initial_I_support"] for k in keys)}
+            "polymA":sum(c[k][2]>1 for k in keys),"supportI":sum(lookup[k+(0,.5)]["initial_I_support"] for k in keys)}
         for dest in range(5):
             selected=[g for g in groups if g["key"][2]==policy and g["key"][4]==dest]
             v=[x for g in selected for x in g["assay_changes_by_repeat"] if x is not None]
