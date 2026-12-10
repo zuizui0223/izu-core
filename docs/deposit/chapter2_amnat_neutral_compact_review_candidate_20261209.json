@@ -1,0 +1,97 @@
+{
+  "schema": "amnat_neutral_compact_review_candidate_execution_v1",
+  "date": "2026-12-10",
+  "status": "PASS_SIX_DISPLAY_COMPACT_SCIENTIFIC_READBACK_NOT_FULL_DEPOSIT",
+  "verified_head": "3a84591a73714ba4dab775f1d9535770dc395c3b",
+  "base": "0a75ce7de57fae8c99f1fa98d007ce3b84f91a73",
+  "workflow_run": 48312229937,
+  "job_id": 148332304307,
+  "ordinary_ci": "success",
+  "scientific_gate": {
+    "run": 48312229932,
+    "conclusion": "success"
+  },
+  "build_receipt": {
+    "bytes": 744479,
+    "explicit_identifier_screen_pass": true,
+    "files": 17,
+    "new_biological_updates": 0,
+    "raw_original_archives_included": false,
+    "sha256": "bc9d37062b31a241340af25627ab37143c7a44aa19f46d2aec5406e49a2374c6",
+    "source_pins_verified": 19,
+    "status": "NEUTRAL_COMPACT_CANDIDATE_BUILT",
+    "submission_ready": false
+  },
+  "readback_receipt": {
+    "anonymous_access_verified": false,
+    "common_cohort_paths": 256,
+    "comparison": {
+      "exact_leaves": 459,
+      "exact_numeric_representation_only": [
+        "/figure3_bridge/1/budget"
+      ],
+      "float_leaves": 294,
+      "max_abs_difference": 0
+    },
+    "files_verified": 17,
+    "full_original_raw_archive": false,
+    "main_generality_cases": 8192,
+    "matched_arm_endpoints": 12288,
+    "new_biological_updates": 0,
+    "paired_onset_paths": 64,
+    "registered_crossings": 25600,
+    "status": "PASS_ALL_SIX_MAIN_DISPLAY_COMPACT_READBACKS",
+    "structural_comparisons": 128,
+    "submission_ready": false,
+    "transfer_cohorts": 64,
+    "transfer_groups": 320
+  },
+  "runtime": {
+    "python": "3.12.16",
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "pip_check": "success"
+  },
+  "artifact": {
+    "id": 16291231321,
+    "bytes": 735405,
+    "sha256": "e51276cfdd6526ddd9f62849722e9b6c416a473add1b2fc3ca27084266225789",
+    "expires_utc": "2027-03-09T13:26:03Z",
+    "private_library_saved": true,
+    "private_library_path": "/amnat-compact-review-candidate-artifact-20261209.zip",
+    "independent_saved_copy_hash_crc_verified": false
+  },
+  "previous_failures": [
+    {
+      "run": 48310308586,
+      "job": 148325391889,
+      "reason": "Transfer group key omitted fixed future cost when constructing expected keys.",
+      "repair": "Preserve original six-field group key and require cost=0.5."
+    },
+    {
+      "run": 48311255347,
+      "job": 148328882339,
+      "reason": "Exact numerical equality of integer 8 and floating 8.0 was rejected by type-only check.",
+      "repair": "Admit exactly equal numeric representations without boolean coercion or tolerance for integer-valued reference leaves; retain all value, inventory and scientific checks."
+    }
+  ],
+  "scope": {
+    "six_main_display_compact_recalculations": true,
+    "explicit_identifier_screen_passed_at_build": true,
+    "complete_anonymity_proven": false,
+    "raw_archives_excluded": true,
+    "original_full_model_and_supplementary_dependency_closure": false,
+    "author_side_provenance_kept_separately": true,
+    "full_original_annual_genome_replay": false,
+    "full_fresh_founder_raw_reaggregation_in_this_candidate": false,
+    "registered_fresh_founder_conjunction": "inconclusive",
+    "no_new_biology": true,
+    "local_saved_copy_readback_unavailable": true,
+    "anonymous_reviewer_access_verified": false,
+    "rights_and_author_approval_pending": true
+  },
+  "restored_ci_git_blob": "4d37d0d9cfada5312bbb27c5f08e4c5f5f03e722",
+  "external_deposit": false,
+  "new_biological_updates": 0,
+  "submission_ready": false
+}

@@ -12,9 +12,6 @@ concurrency:
 jobs:
   tests:
     runs-on: ubuntu-latest
-    permissions:
-      contents: read
-      actions: read
     strategy:
       fail-fast: false
       matrix:
@@ -49,57 +46,6 @@ jobs:
         with:
           name: amnat-author-review-current
           path: amnat-review-current/
-          if-no-files-found: error
-          retention-days: 90
-      - name: Stage existing authenticated original source archives for compact projection
-        if: >-
-          github.event_name == 'pull_request' &&
-          github.event.pull_request.head.repo.full_name == github.repository &&
-          github.head_ref == 'archive/amnat-neutral-review-candidate-20261209' &&
-          matrix.python-version == '3.12'
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          set -euo pipefail
-          mkdir "$RUNNER_TEMP/review-input" "$RUNNER_TEMP/review-output"
-          python - <<'PY'
-          import json,os,pathlib,subprocess,concurrent.futures
-          root=pathlib.Path(os.environ["RUNNER_TEMP"])/"review-input"
-          rows=[("evolution.zip",11700689052),("confirm160-summary.zip",12161199381),("r5.zip",12168641903)]
-          rows += [(pathlib.Path(x["relative_path"]).name,x["artifact_id"]) for x in json.load(open("docs/deposit/chapter2_amnat_expiring_sources_readback_20261201.json"))["files"]]
-          def fetch(row):
-              with (root/row[0]).open("xb") as f:
-                  subprocess.run(["gh","api",f"repos/{os.environ['GITHUB_REPOSITORY']}/actions/artifacts/{row[1]}/zip"],stdout=f,check=True)
-              print("staged "+row[0],flush=True)
-          with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:list(pool.map(fetch,rows))
-          PY
-      - name: Build compact scientific reviewer candidate and read it in an isolated environment
-        if: >-
-          github.event_name == 'pull_request' &&
-          github.event.pull_request.head.repo.full_name == github.repository &&
-          github.head_ref == 'archive/amnat-neutral-review-candidate-20261209' &&
-          matrix.python-version == '3.12'
-        run: |
-          set -euo pipefail
-          python -m venv "$RUNNER_TEMP/review-env"
-          "$RUNNER_TEMP/review-env/bin/python" -m pip install numpy==2.2.6 scipy==1.15.3
-          "$RUNNER_TEMP/review-env/bin/python" -m pip check
-          "$RUNNER_TEMP/review-env/bin/python" -m scripts.build_amnat_reviewer_compact_candidate_20261209 --source "$RUNNER_TEMP/review-input" --out "$RUNNER_TEMP/review-output/compact-review-candidate.zip" | tee "$RUNNER_TEMP/review-output/build.json"
-          "$RUNNER_TEMP/review-env/bin/python" -m zipfile -e "$RUNNER_TEMP/review-output/compact-review-candidate.zip" "$RUNNER_TEMP/review-kit"
-          cd "$RUNNER_TEMP/review-kit"
-          test ! -e .git
-          "$RUNNER_TEMP/review-env/bin/python" -B verify.py --out "$RUNNER_TEMP/review-result" | tee "$RUNNER_TEMP/review-output/check.json"
-          "$RUNNER_TEMP/review-env/bin/python" -c 'import sys,numpy,scipy,json;print(json.dumps(dict(python=sys.version.split()[0],numpy=numpy.__version__,scipy=scipy.__version__)))' > "$RUNNER_TEMP/review-output/runtime.json"
-      - name: Retain compact candidate and compact verification receipts only
-        if: >-
-          github.event_name == 'pull_request' &&
-          github.event.pull_request.head.repo.full_name == github.repository &&
-          github.head_ref == 'archive/amnat-neutral-review-candidate-20261209' &&
-          matrix.python-version == '3.12'
-        uses: actions/upload-artifact@v4
-        with:
-          name: amnat-compact-review-candidate-20261209
-          path: ${{ runner.temp }}/review-output/
           if-no-files-found: error
           retention-days: 90
       - name: Run pytest
