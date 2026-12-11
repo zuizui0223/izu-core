@@ -418,5 +418,23 @@
     "complete_archive": false,
     "anonymous_reviewer_access_verified": false,
     "submission_ready": false
+  },
+  "latest_neutral_compact_review_candidate_20261210": {
+    "receipt": "docs/deposit/chapter2_amnat_neutral_compact_review_candidate_20261209.json",
+    "guide": "docs/deposit/AMNAT_NEUTRAL_COMPACT_REVIEW_CANDIDATE_20261209.md",
+    "source_pins": 19,
+    "files": 17,
+    "inner_zip_bytes": 744479,
+    "all_six_main_displays_pass": true,
+    "exact_leaves": 459,
+    "float_leaves": 294,
+    "max_abs_difference": 0,
+    "explicit_identifier_screen_pass": true,
+    "private_library_saved": true,
+    "independent_saved_copy_hash_crc_verified": false,
+    "full_original_raw_archive": false,
+    "supplementary_dependency_closure": false,
+    "anonymous_reviewer_access_verified": false,
+    "submission_ready": false
   }
 }
